@@ -146,8 +146,8 @@ Bốn câu hỏi nghiên cứu:
    kế toán và tỉ lệ ảo giác.
 3. **So sánh định lượng** phương pháp truyền thống và AI đầu-cuối trên cả độ chính xác lẫn chi phí phần cứng phổ thông, đặc
    biệt với người bán chưa từng gặp.
-4. **Phương pháp kết hợp** dùng ràng buộc kế toán làm "trọng tài" giữa kết quả của luật và của mô hình ngôn ngữ, và một ứng
-   dụng web cho phép tải PDF lên, xem kết quả trích xuất cùng các cảnh báo ràng buộc.
+4. **Phương pháp kết hợp** dùng ràng buộc kế toán làm chuẩn giữa kết quả của luật và của mô hình ngôn ngữ, và một ứng
+   dụng web tải PDF lên, xem kết quả trích xuất cùng các cảnh báo ràng buộc.
 
 ## 1.7. Cấu trúc báo cáo
 
