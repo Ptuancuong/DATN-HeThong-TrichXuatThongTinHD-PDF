@@ -7,9 +7,9 @@
 
 ## Context
 
-- Đề tài tốt nghiệp ngành AI. Dữ liệu GV cấp: `Hoadondauvaocac nam/` — hóa đơn đầu vào GTGT 2022–2026 của 1 công ty (người mua cố định: CÔNG TY TNHH TIN HỌC NHẤT NAM, MST 0102775246).
+- Dữ liệu GV cấp: `Hoadondauvaocac nam/` — hóa đơn đầu vào GTGT 2022–2026 của 1 công ty (người mua cố định: CÔNG TY TNHH TIN HỌC NHẤT NAM, MST 0102775246).
 - Khảo sát dữ liệu: 456 PDF (442 unique, 14 trùng); **452/456 là PDF số có text layer**, chỉ 2 file scan; 330 file 1 trang / 118 file 2 trang / 6 file 3 trang; >30 PDF generator, ≥8 nhà cung cấp HĐĐT (FPT, MISA, BKAV, Viettel, EasyInvoice, VNPT…); ~116 người bán, 61 người bán chỉ có 1 hóa đơn (long-tail); ~15 file ZIP/XML theo chuẩn TT78 (`HDon/NBan/NMua/DSHHDVu/TToan`) = ground truth sẵn; vài file không phải hóa đơn (sao kê ngân hàng mã hóa, vận đơn).
-- Chốt với người dùng: **PDF-based**, độ phức tạp vừa phải; **< 3 tháng**; **laptop GPU ≤ 8GB** (Colab/Kaggle dự phòng); XML từ cổng thuế: **chưa biết, sẽ hỏi GV**.
+- Chốt với người dùng: **PDF-based**, độ phức tạp vừa phải; **laptop GPU ≤ 8GB** (Colab/Kaggle dự phòng).
 - Yêu cầu của GV: so sánh PP truyền thống ("cắt và gán frame") vs AI end-to-end (bỏ bớt 1 giai đoạn — nhưng đổi lại gì?); đánh giá bằng số đo (accuracy + performance device), không cảm tính; nhiều kịch bản, đặc biệt **hóa đơn mới chưa từng xuất hiện**; chỉ ra research gap và trade-off.
 
 ## Câu hỏi nghiên cứu
@@ -33,9 +33,9 @@
 | M1a     | Truyền thống – template ("cắt & gán frame") | PyMuPDF lấy text+bbox; mỗi layout phổ biến (~8–10 mẫu) có file YAML định nghĩa vùng tọa độ cho từng trường; nhận diện mẫu qua từ khóa/nhà cung cấp                       | P1                       |
 | M1b     | Truyền thống – anchor + regex               | Luật chung không phụ thuộc mẫu: tìm nhãn ("Mã số thuế", "Tổng tiền thanh toán"…) → lấy giá trị theo vị trí tương đối; pdfplumber cho bảng                                | P1                       |
 | M2      | AI end-to-end (text)                        | Text layer → LLM local (Ollama, Qwen ~3–4B và ~7–8B bản Q4) → JSON theo schema; zero-shot vs few-shot                                                                    | P1                       |
-| M4      | Hybrid (đóng góp đề xuất)                   | Chạy M1 → kiểm tra ràng buộc (Σ thành tiền = tiền trước thuế; thuế = thuế suất × tiền; tổng = trước thuế + thuế; checksum MST; ngày hợp lệ) → trường nào fail thì gọi M2 | P1 (từ 03/12)            |
+| M4      | Hybrid (đóng góp đề xuất)                   | Chạy M1 → kiểm tra ràng buộc (Σ thành tiền = tiền trước thuế; thuế = thuế suất × tiền; tổng = trước thuế + thuế; checksum MST; ngày hợp lệ) → trường nào fail thì gọi M2 | P1           |
 
-Chọn model cụ thể mới nhất vừa 8GB VRAM tại thời điểm làm; model lớn hơn chạy trên Colab/Kaggle làm tham chiếu. API cloud (Gemini/GPT) chỉ dùng nếu GV cho phép gửi dữ liệu thật lên cloud.
+Chọn model cụ thể mới nhất vừa 8GB VRAM tại thời điểm làm; model lớn hơn chạy trên Colab/Kaggle làm tham chiếu. 
 
 ## Dữ liệu & gán nhãn
 
@@ -75,7 +75,7 @@ Thư viện: PyMuPDF, pdfplumber, pydantic, rapidfuzz, scipy, pandas, ollama, st
 
 | Tuần  | Việc                                                                                                                                    |
 | ----- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| 1     | Gửi GV hướng đề tài + RQ + kịch bản để chốt; hỏi XML cổng thuế & quyền dùng API cloud; đọc tài liệu liên quan; setup môi trường, Ollama |
+| 1     | Gửi GV đề tài + RQ + kịch bản để chốt, đọc tài liệu liên quan; setup môi trường, Ollama |
 | 2     | Ingest + EDA (thống kê nhà cung cấp, người bán, số trang, thuế suất); schema Pydantic; parse 15 XML                                     |
 | 3     | Gán nhãn (XML hoặc bán tự động); chia split theo người bán; viết Chương 1–2 song song                                                   |
 | 4–5   | M1b anchor+regex, M1a template cho ~8–10 mẫu phổ biến; chuẩn hóa giá trị                                                                |
@@ -86,7 +86,6 @@ Thư viện: PyMuPDF, pdfplumber, pydantic, rapidfuzz, scipy, pandas, ollama, st
 | 10–11 | Viết Chương 3–6, hoàn thiện bảng biểu                                                                                                   |
 | 12    | Dự phòng, slide, tập bảo vệ                                                                                                             |
 
-Mốc an toàn: hết tuần 7 phải có kết quả M1 vs M2 trên seen/unseen — đủ trả lời RQ1–RQ3 dù M4 chưa xong (đã đạt 26/11).
 
 ## Khung báo cáo
 
