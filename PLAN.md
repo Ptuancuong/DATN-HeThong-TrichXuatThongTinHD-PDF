@@ -95,7 +95,7 @@ Mốc an toàn: hết tuần 7 phải có kết quả M1 vs M2 trên seen/unseen
 3. Dữ liệu & phương pháp (dataset, gán nhãn, schema, M1a, M1b, M2, M4)
 4. Thực nghiệm & đánh giá (setup phần cứng, độ đo, kết quả theo kịch bản, trade-off, phân tích lỗi)
 5. Hệ thống demo
-6. Kết luận & hướng phát triển (mở rộng mẫu, fine-tune mô hình nhỏ; scan/OCR chỉ nêu một câu nếu GV đồng ý)
+6. Kết luận & hướng phát triển (mở rộng mẫu, fine-tune mô hình nhỏ; scan/OCR)
 
 ## Kiểm chứng (verification)
 
