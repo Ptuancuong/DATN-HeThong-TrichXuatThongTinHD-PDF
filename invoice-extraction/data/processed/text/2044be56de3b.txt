@@ -1,0 +1,47 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial) : 1C22TMH
+Số (No) : 2137 (VAT INVOICE)
+
+Ngày (Date) 07 tháng (month) 10 năm (year) 2022
+
+Đơn vị bán hàng (Seller) : CÔNG TY TNHH CỬU MỸ HỒ
+Mã số thuế (Tax code) : 0106772743
+
+Địa chỉ (Address) : Số 133 Bùi Thị Xuân, Phường Nguyễn Du, Quận Hai Bà Trưng, Thành phố Hà Nội.
+
+Điện thoại (Tel) : 02462537839
+
+Số tài khoản (A/c No.) : 21110000858154 Tại NH TMCP Đầu tư và Phát triển Việt Nam (BIDV) - CN Hà Nội
+
+Họ tên người mua hàng (Customer's name) :
+Tên đơn vị (Company) : Công ty TNHH tin học Nhất Nam
+Mã số thuế (Tax code) : 0102775246
+Địa chỉ (Address) : Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội
+Hình thức thanh toán (Payment method) : Tiền mặt/Chuyển khoản Số tài khoản (A/C no.) :
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+No. Description Unit Quantity Unit Price Amount
+1 2 3 4 5 6 = 4 x 5
+1 Buffet 349k Suất 2 349.000 698.000
+2 Sprite Lon 2 25.000 50.000
+
+Cộng tiền hàng (Total) 748.000
+
+Thuế suất GTGT (VAT rate) : 8% Tiền thuế GTGT (VAT amount) 59.840
+
+Tổng cộng tiền thanh toán (Total payment) 807.840
+
+Số tiền viết bằng chữ (Amount in words) : Tám trăm lẻ bảy nghìn tám trăm bốn mươi đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+(Chữ ký điện tử, chữ ký số) (Chữ ký điện tử, chữ ký số)
+
+Signature Valid
+
+Ký bởi: CÔNG TY TNHH CỬU MỸ HỒ
+
+Ký ngày 7 tháng 10 năm 2022
+
+Mã nhận hóa đơn: 22N744641127 Tra cứu tại website: https://tracuuhd.smartsign.com.vn/
+Mã của cơ quan thuế: 00CB8C725515E24A139686F65E8130F227
+
+Cung cấp giải pháp HĐĐT: Công Ty CP Chữ Ký Số Vi Na, MST:0309612872, website: ehd.smartsign.com.vn, hotline:19006276 - 19006676

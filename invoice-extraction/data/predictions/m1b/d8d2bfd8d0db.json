@@ -1,0 +1,27 @@
+{
+  "template_code": "01GTKT0/001",
+  "series": "HB/21E",
+  "number": "0006437",
+  "issue_date": "2022-05-02",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY CỔ PHẦN XÂY DỰNG VÀ ĐẦU TƯ THƯƠNG MẠI HOÀNG HÀ",
+  "seller_tax_code": "0106713191",
+  "seller_address": "Số 26 Phù Đổng Thiên Vương, Phường Phạm Đình Hổ, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 4172727.0,
+  "total_tax": 417273.0,
+  "total_discount": null,
+  "total_payment": 4590000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 4172727.0,
+      "tax_amount": 417273.0
+    }
+  ],
+  "items": []
+}

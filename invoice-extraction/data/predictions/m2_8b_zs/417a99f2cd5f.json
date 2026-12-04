@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "K22TAA",
+  "number": "34877",
+  "issue_date": "2022-04-07",
+  "tax_authority_code": "0102516308",
+  "seller_name": "CÔNG TY CỔ PHẦN MEDIAMART VIỆT NAM",
+  "seller_tax_code": "0102775246",
+  "seller_address": "Số 29F Hai Bà Trưng, Phường Tràng Tiền, Quận Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102516308",
+  "buyer_address": "Số 72, đường Trường Chinh, Phường Phương Mai, Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 900000.0,
+  "total_tax": 90000.0,
+  "total_discount": null,
+  "total_payment": 990000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 900000.0,
+      "tax_amount": 90000.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Bếp từ cảm ứng Kangaroo KG415i siêu mỏng (kèm lẩu)",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 900000.0,
+      "amount": 900000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 2,
+      "name": "Tặng bộ PMH (eVoucher) trị giá 2,8 triệu",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

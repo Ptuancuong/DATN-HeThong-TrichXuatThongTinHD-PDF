@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C23MSL",
+  "number": "00000333",
+  "issue_date": "2023-05-18",
+  "tax_authority_code": "M1-23-XBR2W-00000000333",
+  "seller_name": "CÔNG TY TNHH SLZ VIỆT NAM",
+  "seller_tax_code": "0108167942",
+  "seller_address": "Số 1 N4, ngõ 13 phố Khuất Duy Tiến, Phường Thanh Xuân Bắc, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 740000.0,
+  "total_tax": 74000.0,
+  "total_discount": null,
+  "total_payment": 814000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 740000.0,
+      "tax_amount": 74000.0
+    }
+  ],
+  "items": []
+}

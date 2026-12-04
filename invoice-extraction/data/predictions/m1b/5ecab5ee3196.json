@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C22TVP",
+  "number": "00001845",
+  "issue_date": "2022-06-10",
+  "tax_authority_code": "00C4C4CA1102684418A4118A9943C5810E",
+  "seller_name": "CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS",
+  "seller_tax_code": "0313168515-003",
+  "seller_address": "Số 11B Ngõ Bảo Khánh, Phường Hàng Trống - Hoàn Kiếm - Thành phố Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 613000.0,
+  "total_tax": 49040.0,
+  "total_discount": null,
+  "total_payment": 662040.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 613000.0,
+      "tax_amount": 49040.0
+    }
+  ],
+  "items": []
+}

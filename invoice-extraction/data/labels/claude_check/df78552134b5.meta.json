@@ -1,0 +1,14 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [],
+  "notes": "Số lượng in dạng '2,000' / '1,700' = dấu phẩy thập phân (1,7 × 580.000 = 986.000). Cột ĐVT trống. HĐ thay thế cho HĐ số 245.",
+  "reviewed": false,
+  "doc_id": "df78552134b5",
+  "created_at": "2026-11-25T16:19:34",
+  "updated_at": "2026-11-25T16:19:34",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

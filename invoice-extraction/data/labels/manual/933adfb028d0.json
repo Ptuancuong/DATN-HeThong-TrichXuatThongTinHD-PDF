@@ -1,0 +1,178 @@
+{
+  "template_code": "1",
+  "series": "C23TNT",
+  "number": "00002607",
+  "issue_date": "2023-02-11",
+  "tax_authority_code": "00F3B8340F9C714E76BC79B88D98CAA8E0",
+  "seller_name": "CÔNG TY CỔ PHẦN SOM TUM THAI",
+  "seller_tax_code": "0315847456",
+  "seller_address": "180 Pasteur, Phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1192000.0,
+  "total_tax": 119200.0,
+  "total_discount": null,
+  "total_payment": 1311200.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 1192000.0,
+      "tax_amount": 119200.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Aquafina",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 21000.0,
+      "amount": 21000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Coke",
+      "unit": "Lon",
+      "quantity": 2.0,
+      "unit_price": 21000.0,
+      "amount": 42000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Cơm trái thơm",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 162000.0,
+      "amount": 162000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Gỏi bò nướng trộn thính",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 119000.0,
+      "amount": 119000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Gỏi cá hồi ngó sen",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 139000.0,
+      "amount": 139000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Gỏi cá trê chiên xù",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 99000.0,
+      "amount": 99000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Gỏi đu đủ tôm khô",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Heo một nắng",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Nọng heo nướng với nước chấm đặc biệt",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 93000.0,
+      "amount": 93000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Soup Tôm Tomyum béo",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 151000.0,
+      "amount": 151000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "Tôm sống sốt hải sản",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 139000.0,
+      "amount": 139000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "Trà Sữa Thái Đỏ",
+      "unit": "Ly",
+      "quantity": 1.0,
+      "unit_price": 51000.0,
+      "amount": 51000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "Trà Sữa Thái Xanh",
+      "unit": "Ly",
+      "quantity": 1.0,
+      "unit_price": 51000.0,
+      "amount": 51000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "Trứng lòng đào sốt me",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 47000.0,
+      "amount": 47000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "Xôi xoài",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 78000.0,
+      "amount": 78000.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

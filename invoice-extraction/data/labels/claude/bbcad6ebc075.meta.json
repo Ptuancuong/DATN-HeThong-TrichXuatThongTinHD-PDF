@@ -1,0 +1,16 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [
+    "tax_breakdown"
+  ],
+  "issues": [],
+  "notes": "Chiết khấu in theo cột từng dòng (schema không có trường CK dòng): giữ thành tiền như in (trước CK), tổng CK vào total_discount.",
+  "reviewed": false,
+  "doc_id": "bbcad6ebc075",
+  "created_at": "2026-11-25T16:31:19",
+  "updated_at": "2026-11-25T16:31:19",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

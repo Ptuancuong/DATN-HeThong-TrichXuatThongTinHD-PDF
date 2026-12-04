@@ -1,0 +1,16 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [
+    "items.tax_rate"
+  ],
+  "issues": [],
+  "notes": "Bỏ cột mã hàng (BBG001997HOG24). Thuế suất in một lần cho cả HĐ.",
+  "reviewed": false,
+  "doc_id": "1838fa610497",
+  "created_at": "2026-11-25T16:25:53",
+  "updated_at": "2026-11-25T16:25:53",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

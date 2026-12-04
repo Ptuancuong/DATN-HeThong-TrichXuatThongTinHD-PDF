@@ -1,0 +1,64 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số - Ký hiệu (Serial No.): 1C23MGS
+Số (Invoice No.): 00002369
+(VAT INVOICE)
+
+Ngày (day) 02 tháng (month) 12 năm (year) 2023
+
+Mã của Cơ quan thuế: M1-23-YQUOR-00000002369
+
+Đơn vị bán(Seller): CÔNG TY TNHH GOLDEN SHARK
+
+Mã số thuế(Tax Code): 0108995939
+
+Địa chỉ(Address): Số Nhà 27, Ngõ 1295, Đường Giải Phóng, Phường Thịnh Liệt , Quận Hoàng
+Mai, Hà Nội
+
+Điện thoại(Tel.): 0352426866
+
+Số tài khoản(Account No.):
+
+Họ tên người mua hàng(Buyer):
+
+Tên đơn vị(Co. name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế(Tax Code): 0102775246
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng,
+Thành phố Hà Nội, Việt Nam
+
+Hình thức thanh toán(Pay. method): Tiền mặt/Chuyển khoản
+
+Số tài khoản(Account No.):
+
+Đơn vị Số
+STT Tên hàng hóa, dịch vụ Đơn giá Thành tiền Thuế suất Tiền thuế
+tính lượng
+(No.) (Description) (Unit Price) (Amount) (Tax Rate) (Tax Amount)
+(Unit) (Quantity)
+
+1 2 3 4 5 6 = 4 x 5 7 8 = 6 x 7
+
+1 Lòng bò nướng kg 0,75 900.000 675.000 8% 54.000
+
+Cộng tiền hàng (Sub total): 675.000
+
+Cộng tiền thuế GTGT (VAT amount): 54.000
+
+Tổng cộng tiền thanh toán (Total payment): 729.000
+
+Số tiền viết bằng chữ (Amount in words): Bảy trăm hai mươi chín nghìn đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+
+(Signed digitally by)
+
+CÔNG TY TNHH GOLDEN SHARK
+
+Ngày: 02/12/2023
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: T853TJDIKD6

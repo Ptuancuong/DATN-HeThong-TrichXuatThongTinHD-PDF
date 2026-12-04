@@ -1,0 +1,75 @@
+CÔNG TY TNHH MÁY TÍNH NGUYỄN CÔNG
+
+Mã số thuế(Tax code): 0107568451
+
+Địa chỉ(Address): Số 17 phố Hà Kế Tấn, Phường Phương Liệt, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam
+
+Website: https://nguyencongpc.vn
+
+Email: ketoan@nguyencongpc.vn
+
+Số tài khoản (Bank account): 1023754518- Ngân hàng TMCP Ngoại thương Việt Nam - CN Hội Sở
+
+Số tài khoản (Bank account): 0991112129999 - Ngân hàng TMCP Quân Đội (MB Bank) - Chi nhánh Thăng Long
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C24TYY
+(VAT INVOICE) Số(No.): 00003936
+
+Ngày (Date) 01 tháng (month) 04 năm (year) 2024
+
+Mã CQT cấp (Code's Tax Office): 004C572D19FDCC45CFAD053C6C83082D14
+
+Họ tên người mua hàng (Buyer):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế(Tax code): 0102775246
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt
+
+Nam
+
+Hình thức thanh toán (Payment Method): TM/CK Số tài khoản (Bank account):
+
+Đồng tiền thanh toán (Payment Currency): VND
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+(No) (Name of goods and services) (Unit) (Quantity) (Unit price) (Amount)
+
+Màn hình của máy vi tính hiệu AOC 27"W - CURVE
+1 Chiếc 2,00 3.572.727,20 7.145.454
+MONITOR , MODEL : C27G2Z/74
+
+NGUỒN ASUS ROG-THOR-850P2-GAMING 850W
+2 Chiếc 2,00 4.763.636,36 9.527.273
+PLATINUM
+
+Cộng tiền hàng (Total amount excl. VAT): 16.672.727
+
+Thuế suất GTGT (VAT rate): 10% Tiền thuế GTGT (VAT amount): 1.667.273
+
+Tổng tiền thanh toán (Total amount): 18.340.000
+
+Số tiền viết bằng chữ(Total amount in words): Mười tám triệu ba trăm bốn mươi nghìn đồng chẵn.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Chữ ký số (nếu có)) (Chữ ký điện tử, Chữ ký số)
+
+(Digital signature (if any)) (E-signature, Digital signature)
+
+Signature Valid
+
+Ký bởi (Signed By): CÔNG TY TNHH
+
+MÁY TÍNH NGUYỄN
+
+CÔNG
+
+Ký ngày (Signing Date): 01/04/2024
+
+Tra cứu tại Website (Search in website): https://www.meinvoice.vn/tra-cuu - Mã tra cứu hóa đơn (Invoice code): EGCNH33MP4A0
+
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn) (You need to check invoice when issuing, delivering and receiving)
+
+Phát hành bởi phần mềm MISA meInvoice - Công ty Cổ phần MISA (www.misa.com.vn) - MST 0101243150

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><TBao><DLTBao Id="d4932764-f730-4d12-909e-55e7e8d926ed"><PBan>2.0.1</PBan><MSo>04/SS-HĐĐT</MSo><Ten>THÔNG BÁO HÓA ĐƠN ĐIỆN TỬ CÓ SAI SÓT</Ten><Loai>1</Loai><So/><NTBCCQT/><MCQT>10107</MCQT><TCQT>Chi cục Thuế Quận Hai Bà Trưng</TCQT><TNNT>CÔNG TY TNHH TIN HỌC NHẤT NAM</TNNT><MST>0102775246</MST><MDVQHNSach/><DDanh>Hà Nội</DDanh><NTBao>2023-05-15</NTBao><DSHDon><HDon><STT>1</STT><MCCQT>000B678609A89542F6992EB426EAC3269B</MCCQT><KHMSHDon>1</KHMSHDon><KHHDon>C23TNN</KHHDon><SHDon>98</SHDon><Ngay>2023-05-12</Ngay><LADHDDT>1</LADHDDT><TCTBao>1</TCTBao><LDo>Khách hàng hủy hợp đồng</LDo></HDon></DSHDon></DLTBao><DSCKS><NNT><Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="seller"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#d4932764-f730-4d12-909e-55e7e8d926ed"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>p4zb1cnDEYEy3TH3FyMp3puBkE0=</DigestValue></Reference><Reference URI="#TimeStamp"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>VxiA/xpvWeBA9BF7BA4uQVN2Cy4=</DigestValue></Reference></SignedInfo><SignatureValue>Bqb5ombVcO5Om2JrXK/5E98A4lAac7NsYF5P4znkdGdKH3MaGRpol7WYBqh0WRKBZ3crLj4t0SyA
+5xflxg8L8LCkVmXoAIlSsjZee2oBPSTq68tR9hY3PfadJ4wC04CWVoez5Wsa32ybT8QWuB5YJcqX
+ygdafgjqefjy4ccneLE=</SignatureValue><KeyInfo><X509Data><X509SubjectName>1.2.840.113549.1.9.1=#161c62696e68647662696e68647634407669657474656c2e636f6d2e766e,UID=MST:0102775246,CN=CÔNG TY TNHH TIN HỌC NHẤT NAM,L=HÀ NỘI,C=VN</X509SubjectName><X509Certificate>MIIEIDCCAwigAwIBAgIQVAT//rcDP7MW1nIgG4nUXjANBgkqhkiG9w0BAQUFADBOMQswCQYDVQQG
+EwJWTjESMBAGA1UEBwwJSMOgIE7hu5lpMRYwFAYDVQQKEw1WaWV0dGVsIEdyb3VwMRMwEQYDVQQD
+EwpWaWV0dGVsLUNBMB4XDTIxMTIwMTEzMjIwOFoXDTI0MDEwMjEzMjIwOFowgZsxCzAJBgNVBAYT
+AlZOMRIwEAYDVQQHDAlIw4AgTuG7mEkxKzApBgNVBAMMIkPDlE5HIFRZIFROSEggVElOIEjhu4xD
+IE5I4bqkVCBOQU0xHjAcBgoJkiaJk/IsZAEBDA5NU1Q6MDEwMjc3NTI0NjErMCkGCSqGSIb3DQEJ
+ARYcYmluaGR2YmluaGR2NEB2aWV0dGVsLmNvbS52bjCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkC
+gYEAksKbBhyI7PTLrHX48e7YjSHIPvDKkh3VGHelp1IJfpzh3fNOo0tuYlUyOrNt+H5bJ/0eKeat
+jDM1ZiIP9Woz5J42mE6ie71CsflaHWWCKKteocfMbmIoDmPuCMqlJQY2yDYA+s3dOIF0TBQ2DOay
+jpCQrXSNsqZJnw6MzPwuOJECAwEAAaOCAS4wggEqMDUGCCsGAQUFBwEBBCkwJzAlBggrBgEFBQcw
+AYYZaHR0cDovL29jc3AudmlldHRlbC1jYS52bjAdBgNVHQ4EFgQUj68R+eAIVpzkKU6Jg13pBR9z
+lc8wDAYDVR0TAQH/BAIwADAfBgNVHSMEGDAWgBT+y0EU6V2n2TIN5LIIXPFc7LaytTCBkgYDVR0f
+BIGKMIGHMIGEoC6gLIYqaHR0cDovL2NybC52aWV0dGVsLWNhLnZuL1ZpZXR0ZWwtQ0EtdjMuY3Js
+olKkUDBOMRMwEQYDVQQDDApWaWV0dGVsLUNBMRYwFAYDVQQKDA1WaWV0dGVsIEdyb3VwMRIwEAYD
+VQQHDAlIw6AgTuG7mWkxCzAJBgNVBAYTAlZOMA4GA1UdDwEB/wQEAwIF4DANBgkqhkiG9w0BAQUF
+AAOCAQEAE+26JUw8BCzyZAMkinsz6tFfnOkljGMuZrLQHczVSNI3MTVcWlilDc45i4TSPxURGfG1
+evexXnPJVto5BHJa0sbRsJK0Flm8APgq/wHki+M1S8VQbmdFhGsAfLj5Q4BBE1t8YtmxzuBGOD6n
+ff3EwbY6csyo7no59ZabBwdfk0+cIQ/Df66PXY1LJGA9W2TKhq0d1oizqY/3oOhQKYGJtLQewQ/x
+YnqycMubkaRHoursHkiG5HyFG5Rq7ivMIt/BifO04ToM7IJSfzD/10VIGkKTIoAGS3NQVAUsT4k0
+ezjq0ccEW8qvJHt46u6/qBPFCtyN36bqb0ZcJW6N6AIeiw==</X509Certificate></X509Data></KeyInfo><Object Id="TimeStamp"><SignatureProperties Id="id1"><SignatureProperty Id="id" Target="#seller"><SigningTime>2023-05-15T16:01:46</SigningTime></SignatureProperty></SignatureProperties></Object></Signature></NNT><CCKSKhac/></DSCKS></TBao>

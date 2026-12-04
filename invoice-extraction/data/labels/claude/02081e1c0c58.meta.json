@@ -1,0 +1,14 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [],
+  "notes": "Mẫu cũ TT32. Họ tên người mua in 'Nguyễn Đắc Hiếu'; buyer_name lấy tên đơn vị. Text layer lẫn chữ dọc lề (EInvoice) — đã bỏ. Dòng 'Theo phiếu thanh toán (ticket) …' → kind 4. Tên hàng in không dấu, giữ nguyên.",
+  "reviewed": false,
+  "doc_id": "02081e1c0c58",
+  "created_at": "2026-11-25T16:38:07",
+  "updated_at": "2026-11-25T16:38:07",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

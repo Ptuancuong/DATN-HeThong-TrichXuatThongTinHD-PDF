@@ -1,0 +1,73 @@
+{
+  "template_code": "1",
+  "series": "C26MTH",
+  "number": "00067299",
+  "issue_date": "2026-08-16",
+  "tax_authority_code": "M1-26-0MZK5-00100067299",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ SEN",
+  "seller_tax_code": "0101469983",
+  "seller_address": "Số 614 Lạc Long Quân, Phường Tây Hồ, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, TP Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 4536060.0,
+  "total_tax": 363940.0,
+  "total_discount": null,
+  "total_payment": 4900000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 4483333.0,
+      "tax_amount": 358667.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 52727.0,
+      "tax_amount": 5273.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Trà Nhài / Jasmine tea",
+      "unit": "Cốc",
+      "quantity": 1.0,
+      "unit_price": 18519.0,
+      "amount": 18519.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Suất ăn Buffet người lớn",
+      "unit": "Suất",
+      "quantity": 9.0,
+      "unit_price": 472222.0,
+      "amount": 4249999.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Nước ngọt CoCa",
+      "unit": "Lon",
+      "quantity": 2.0,
+      "unit_price": 26364.0,
+      "amount": 52727.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Nước Khoáng",
+      "unit": "Chai",
+      "quantity": 8.0,
+      "unit_price": 26852.0,
+      "amount": 214815.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

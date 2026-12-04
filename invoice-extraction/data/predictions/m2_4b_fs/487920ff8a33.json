@@ -1,0 +1,48 @@
+{
+  "template_code": "0",
+  "series": "AA/21E",
+  "number": "0770690",
+  "issue_date": "2022-02-24",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY CỔ PHẦN MEDIAMART VIỆT NAM",
+  "seller_tax_code": "0102516308",
+  "seller_address": "Số 72, đường Trường Chinh, Phường Phương Tên, Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 627273.0,
+  "total_tax": 62727.0,
+  "total_discount": null,
+  "total_payment": 690000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 627273.0,
+      "tax_amount": 62727.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Máy sưởi điện 4 bóng Halogen ROLER RH-2113",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 627273.0,
+      "amount": 627273.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 2,
+      "name": "Tặng bộ PMH (eVoucher) ĐẠI TIỆC CUỐI THÁNG trị giá 1 triệu",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "0%"
+    }
+  ]
+}

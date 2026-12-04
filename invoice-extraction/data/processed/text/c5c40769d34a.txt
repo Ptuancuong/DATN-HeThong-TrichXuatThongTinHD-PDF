@@ -1,0 +1,55 @@
+CHI NHÁNH CÔNG TY TNHH MUJI RETAIL (VIỆT NAM) TẠI HÀ NỘI
+Mã số thuế (Tax code): 0315855270-002
+Địa chỉ (Add): Lô B1-03, tầng B1 & Lô L1-01A1-A2, tầng L1, TTTM Vincom Center
+Metropolis, số 29 phố Liễu Giai, phường Ngọc Hà, Thành phố Hà Nội, Việt Nam
+Điện thoại (Tel): (028) 710 88 3 88 - Fax:
+
+Ký hiệu (Serial): 1C26MRC
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Số (No.): 64110
+VAT INVOICE
+Bản thể hiện của hóa đơn điện tử
+(Electronic invoice display)
+Ngày (date) 30 tháng (month) 08 năm (year) 2026
+Họ tên người mua hàng (Customer's name):
+Căn cước công dân (ID):
+Đơn vị (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, TP Hà Nội, Việt Nam
+Mã số thuế (Tax code): 0102775246
+Mã đơn vị quan hệ ngân sách (Budget Unit Code):
+Hình thức thanh toán (Payment method): TM/CK
+Thuế Thành tiền đã Đơn Số Thành tiềnSTT Mã hàng hóa Tên hàng hóa, dịch vụ Đơn giá suất có thuế GTGT
+vị tính lượng (Amount(No.) (Item's Code) (Description) (Unit price) (VAT (Amount (Unit) (Quantity) excluded VAT) rate) included VAT)
+
+1 2 3 4 5 6 7 = 5 x 6 8 9 = 7 + (7 x 8)
+
+1 4550723145008 Ba lô trượt nước thiết kế giảm mỏi vai CÁI 1 726.852 726.852 8% 785.000
+
+Dâu Sấy Phủ Sô Cô La Sữa Milk Chocolate 2 8936215245160 GÓI 1 53.704 53.704 8% 58.000 Coated Strawberry
+
+Thành tiền chưa thuế GTGT Thuế GTGT Thành tiền có thuế GTGT
+(Total Amount excluded VAT) (VAT Amount) (Total Amount included VAT)
+
+Loại không tính thuế (Amount at nontaxable)
+
+Loại thuế suất 0% (Amount at tax rate 0%)
+
+Loại thuế suất: 5% (Amount at tax rate 5%)
+
+Loại thuế suất 8% (Amount at tax rate 8%) 780.556 62.444 843.000
+
+Loại thuế suất 10% (Amount at tax rate 10%)
+
+Tổng cộng tiền thanh toán (Grand total) 780.556 62.444 843.000
+
+Số tiền viết bằng chữ (In words): Tám trăm bốn mươi ba nghìn đồng
+Người mua hàng (Customer) Người bán hàng (Seller)
+Ký, ghi rõ họ tên Ký, ghi rõ họ tên
+(Sign and full name) (Sign and full name)
+
+Ký bởi CHI NHÁNH CÔNG TY TNHH
+MUJI RETAIL (VIỆT NAM) TẠI HÀ NỘI
+Ký ngày 30/08/2026
+
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn)
+Đơn vị cung cấp dịch vụ Hóa đơn điện tử: Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel), MST: 0100109106
+Tra cứu hóa đơn điện tử tại Website: https://vinvoice.viettel.vn/utilities/invoice-search . Mã số bí mật: AUUA473F6LE4WMX. Mã của cơ quan thuế: M1-26-WLC5F-00000832943

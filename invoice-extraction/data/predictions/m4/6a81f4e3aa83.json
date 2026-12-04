@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "K26DAA",
+  "number": "54961639",
+  "issue_date": "2026-03-30",
+  "tax_authority_code": null,
+  "seller_name": "TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI",
+  "seller_tax_code": "0100109106",
+  "seller_address": null,
+  "buyer_name": "Công Ty Tnhh Tin Học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 Ngách 41/82 Phố Vọng, Phường Bạch Mai, Thành Phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 436364.0,
+  "total_tax": 43636.0,
+  "total_discount": null,
+  "total_payment": 480000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 436364.0,
+      "tax_amount": 43636.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Cước dịch vụ Camera 01",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 436364.0,
+      "amount": 436364.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

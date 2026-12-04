@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MAM",
+  "number": "00047100",
+  "issue_date": "2026-09-03",
+  "tax_authority_code": "M1-26-MHB1M-00800047100",
+  "seller_name": "CÔNG TY CỔ PHẦN HỒNG HÀ CAM RANH",
+  "seller_tax_code": "4201597640",
+  "seller_address": "Lô D2C - Khu 1 - Khu Du lịch Bắc bán đảo",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM Lobby Lounge",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 89250.0,
+  "total_tax": 7140.0,
+  "total_discount": null,
+  "total_payment": 96390.0,
+  "tax_breakdown": [],
+  "items": []
+}

@@ -1,0 +1,74 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số - Ký hiệu (Serial No.): 1C25MGG
+Số (Invoice No.): 00000247
+(VAT INVOICE)
+
+Ngày (day) 21 tháng (month) 06 năm (year) 2025
+
+Mã của Cơ quan thuế: M1-25-JY3BL-00000000247
+
+Đơn vị bán(Seller): CÔNG TY TNHH ĐẦU TƯ TRƯƠNG GIA GROUP
+
+Mã số thuế(Tax Code): 0110391349
+
+Địa chỉ(Address): Số 20 đường Nguyễn Hữu Huân, Phường Lý Thái Tổ, Quận Hoàn Kiếm,
+Thành phố Hà Nội, Việt Nam
+
+Điện thoại(Tel.): 0968085786
+
+Số tài khoản(Account No.):
+
+Họ tên người mua hàng(Buyer):
+
+Tên đơn vị(Co. name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế(Tax Code): 0102775246
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng,
+Thành phố Hà Nội, Việt Nam
+
+Hình thức thanh toán(Pay. method): Tiền mặt/Chuyển khoản
+
+Số tài khoản(Account No.):
+
+Đơn vị Số
+STT Tên hàng hóa, dịch vụ Đơn giá Thành tiền Thuế suất Tiền thuế
+tính lượng
+(No.) (Description) (Unit Price) (Amount) (Tax Rate) (Tax Amount)
+(Unit) (Quantity)
+
+1 2 3 4 5 6 = 4 x 5 7 8 = 6 x 7
+
+Mì cay yokohama iekei tonkotsu
+1 suất 1 180.000 180.000 8% 14.400
+shoyu ramen
+
+2 Mì Shio Ramen Suất 1 150.000 150.000 8% 12.000
+
+3 Mì Hakata Tonkotu Shoyu Ramen Suất 1 140.000 140.000 8% 11.200
+
+4 Khoai Tây Chiên Suất 1 60.000 60.000 8% 4.800
+
+5 coca-cola Lon 1 30.000 30.000 10% 3.000
+
+Cộng tiền hàng (Sub total): 560.000
+
+Cộng tiền thuế GTGT (VAT amount): 45.400
+
+Tổng cộng tiền thanh toán (Total payment): 605.400
+
+Số tiền viết bằng chữ (Amount in words): Sáu trăm lẻ năm nghìn bốn trăm đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+
+(Signed digitally by)
+
+CÔNG TY TNHH ĐẦU TƯ TRƯƠNG GIA GROUP
+
+Ngày: 21/06/2025
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: PINPZOM10UA

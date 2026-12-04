@@ -1,0 +1,68 @@
+{
+  "template_code": "1",
+  "series": "K26TNN",
+  "number": "1382863",
+  "issue_date": "2026-03-18",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY TNHH S-RETAIL VN",
+  "seller_tax_code": "0316606823",
+  "seller_address": "Tầng 24, Tòa nhà Saigon Centre 2, 67 Lê Lợi, Phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Bạch Mai, Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 805555.0,
+  "total_tax": 64445.0,
+  "total_discount": null,
+  "total_payment": 870000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 805555.0,
+      "tax_amount": 64445.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Quần Áo Bé Yêu 4,1kg/túi:Chính Sản phẩm",
+      "unit": "chiếc",
+      "quantity": 2.0,
+      "unit_price": 211111.0,
+      "amount": 422222.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Bọt Tuyết Siêu Mạnh Tẩy Bồn Cầu và Nhà Vệ Sinh Vim | Diệt Thái",
+      "unit": "chiếc",
+      "quantity": 3.0,
+      "unit_price": 41358.0,
+      "amount": 124074.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Nước Xả Vải Comfort Dịu Nhẹ Túi 3,6L:Thơm Dịu Êm",
+      "unit": "chiếc",
+      "quantity": 1.0,
+      "unit_price": 225926.0,
+      "amount": 225926.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Bọt tuyết lau bếp Sunlight POWERFOAM - Đánh bay dầu mỡ 100%, siêu tiện trong 5 giây",
+      "unit": "chiếc",
+      "quantity": 1.0,
+      "unit_price": 33333.0,
+      "amount": 33333.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

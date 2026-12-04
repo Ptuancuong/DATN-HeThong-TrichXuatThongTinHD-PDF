@@ -1,0 +1,82 @@
+{
+  "template_code": "1",
+  "series": "C24TVP",
+  "number": "00004215",
+  "issue_date": "2024-11-03",
+  "tax_authority_code": "0007E2DC7CC31F4456860C01E8810951B5",
+  "seller_name": "CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS",
+  "seller_tax_code": "0313168515-003",
+  "seller_address": "Số 11B Ngõ Bảo Khánh, Phường Hàng Trống - Hoàn Kiếm - Thành phố Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 826200.0,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dịch vụ ăn uống theo bill số 181192 - 03/11/2024 (H) Pizza Sashimi cá hồi kèm phô mai Ricotta và xốt hành",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 144000.0,
+      "amount": null,
+      "tax_rate": "144.001%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "(H) Pizza Bò với dầu tỏi",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 142000.0,
+      "amount": null,
+      "tax_rate": "142.001%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Phô mai Burrata kèm thịt nguội và trái cây nhiệt đới",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 129000.0,
+      "amount": null,
+      "tax_rate": "129.001%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Mì Ý xốt kem với cua và xốt cà chua",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 254000.0,
+      "amount": null,
+      "tax_rate": "254.001%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Dưa hấu",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 57000.0,
+      "amount": null,
+      "tax_rate": "57.0008%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Coca Cola Giải pháp Hóa đơn Điện tử Hóa đơn Điện tử (HĐĐT)",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 39000.0,
+      "amount": null,
+      "tax_rate": "39.0008%"
+    }
+  ]
+}

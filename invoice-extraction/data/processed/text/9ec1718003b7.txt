@@ -1,0 +1,137 @@
+CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG
+Mã số thuế(Tax code): 0100956381
+Tên chi nhánh/ Siêu thị :
+Mã số thuế(Tax code):
+Địa chỉ(Address): 222 đường Trần Duy Hưng, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam
+Điện thoại (Tel) : 0932322622 Fax: 0243.784.85.57
+Số tài khoản (Account): 002-001915-001
+Ngân hàng (Bank): Ngân hàng TNHH Một thành Viên HSBC Việt Nam - Chi nhánh Hà Nội
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+
+Mã của CQT: M1-25-EYKQA-00004929466
+Ngày(Date): 27 / 07 / 2025
+Ký hiệu (Serial): 1C25MLT
+(BẢN THỂ HIỆN CỦA HÓA ĐƠN ĐIỆN TỬ)
+(EINVOICE DISPLAY VERSION) Số(No.): 360624
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị(Company's name): Công ty TNHH tin học Nhất Nam
+Mã số thuế(Tax indentification number) : 0102775246
+CCCD (ID) : Số hộ chiếu (Passport number) :
+Mã đơn vị quan hệ ngân sách (Budgetary unit code):
+Địa chỉ(Address) : Số 18 ngách 41/82 phố Vọng, Phường Bạch Mai, Thành phố Hà Nội
+Hình thức thanh toán (Payment method): TM/CK
+Thời hạn thanh toán (Payment term): Ngày thanh toán (Due date):
+
+Thành tiền chưa có
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thuế suất thuế GTGT www.einvoice.vn)(No.) (Description) (Unit) (Quantity) (Unit price) (VAT rate) -
+(Amount excluding VAT)
+1 B BANH MI 400G Cái 1 6.944,44 6.944 8%
+2 SCU PROBI VIET QUAT 65ML*5 Lốc 1 23.055,56 23.056 8% 0101300842
+3 SC M.SONG PROBI D.GANG 65ML*5 Lốc 1 23.055,56 23.056 8%
+4 SUA VNM ADM SOCOLA 110ML*4 Lốc 1 18.148,15 18.148 8% MST:-
+SUA TRAI CAY VNM HERO CAM
+5 Lốc 1 16.574,07 16.574 8% Sơn
+110ML*4
+Thái
+6 SUA TRAI CAY VNM HERO DAU 110ML*4 Lốc 1 16.574,07 16.574 8%
+7 SUA BICH VNM 100% KD 220ML Hộp 6 8.148,15 48.889 8% nghệ
+8 SUA VNM ADM DAU 110ML*4 Lốc 1 18.148,15 18.148 8% công
+9 SDN BICH FAMI NGUYEN CHAT 200ML Bịch 5 3.240,74 16.204 8% triển
+10 GUM MENTOS FRESH MINT HU 61.25G Hộp 1 23.148,15 23.148 8% Phát
+11 MI BO CAY HAN QUOC KRF 100GR Gói 1 11.296,3 11.296 8%
+12 MI KHO GA CAY CARBORANA 130G Gói 1 33.888,89 33.889 8% TNHH
+MI TRON TUONG DEN CAY SACHUN ty
+13 Gói 1 23.148,15 23.148 8%
+137G Công
+14 MI KHO GA CAY HOA HONG 140G - VTP Gói 1 33.888,89 33.889 8%
+15 SUA BICH VNM SOCOLA 220ML Bịch 6 6.388,89 38.333 8% EInvoice,
+16 MI GAU DO GA SOI PHO HANH PHI 63G Gói 5 2.407,41 12.037 8%
+mềm 17 SAU RIENG RI 6 Kg 2,308 65.714,29 151.669 5%
+DG DUOC LIEU THAI DUONG 7 HOA phần
+18 Chai 1 283.333,33 283.333 8%
+BUOI TAY 500ML bởi
+19 DX THAI DUONG 7NGAY 200ML Chai 1 101.851,85 101.852 8% (Xuất
+20 NRT LIFEBUOY 180G SUA DUONG AM Chai 1 32.407,41 32.407 8%
+SNACK RONG BIEN SEASON LAVER CAY
+21 Gói 1 37.962,96 37.963 8%
+4G*3GOI
+SNACK RONG BIEN SEASON LAVER
+22 Gói 1 37.962,96 37.963 8%
+TRUYEN THONG 4G*3GOI
+23 VI 5 CAY TL079 XANH Vỉ 1 23.148,15 23.148 8%
+BANH QUE CALCHEESE PHO MAI
+24 Hộp 1 24.351,85 24.352 8%
+12GOI*15.5G
+25 BANH GAO NUONG AN TU NHIEN 226.8G Gói 1 24.537,04 24.537 8%
+
+Theo phiếu thanh toán (ticket) số 019331104
+ngày 27/07/2025
+
+Trang 1/2CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG
+Mã số thuế(Tax code): 0100956381
+Tên chi nhánh/ Siêu thị :
+Mã số thuế(Tax code):
+Địa chỉ(Address): 222 đường Trần Duy Hưng, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam
+Điện thoại (Tel) : 0932322622 Fax: 0243.784.85.57
+Số tài khoản (Account): 002-001915-001
+Ngân hàng (Bank): Ngân hàng TNHH Một thành Viên HSBC Việt Nam - Chi nhánh Hà Nội
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+
+Mã của CQT: M1-25-EYKQA-00004929466
+Ngày(Date): 27 / 07 / 2025
+Ký hiệu (Serial): 1C25MLT
+(BẢN THỂ HIỆN CỦA HÓA ĐƠN ĐIỆN TỬ)
+(EINVOICE DISPLAY VERSION) Số(No.): 360624
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị(Company's name): Công ty TNHH tin học Nhất Nam
+Mã số thuế(Tax indentification number) : 0102775246
+CCCD (ID) : Số hộ chiếu (Passport number) :
+Mã đơn vị quan hệ ngân sách (Budgetary unit code):
+Địa chỉ(Address) : Số 18 ngách 41/82 phố Vọng, Phường Bạch Mai, Thành phố Hà Nội
+Hình thức thanh toán (Payment method): TM/CK
+Thời hạn thanh toán (Payment term): Ngày thanh toán (Due date):
+
+Thành tiền chưa có
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thuế suất thuế GTGT www.einvoice.vn)(No.) (Description) (Unit) (Quantity) (Unit price) (VAT rate) -
+(Amount excluding VAT)
+0101300842
+MST:
+
+-
+Sơn
+Thái
+nghệ
+Theo phiếu thanh toán (ticket) số 019331104 công
+ngày 27/07/2025 triển
+Cộng tiền hàng chưa có thuế GTGT (Total amount excluding VAT): 1.080.557 Phát
+Trị giá thanh toán
+Tổng hợp Thuế suất Trị giá chưa có thuế GTGT Tiền thuế GTGT (Amount including TNHH
+(In Summary) (VAT rate) (Amount excluding VAT) (Amount VAT) ty VAT)
+Hàng hóa không phải kê khai và tính thuế GTGT Công
+Hàng hóa không chịu thuế GTGT
+Hàng hóa chịu thuế suất: 0% EInvoice,
+Hàng hóa chịu thuế suất: 5% 151.669 7.583 159.252
+mềm
+Hàng hóa chịu thuế suất: 8% 928.888 74.312 1.003.200
+Hàng hóa chịu thuế suất: 10% phần
+bởiTổng cộng tiền thanh toán (Total of payment) 1.080.557 81.895 1.162.452
+Số tiền viết bằng chữ(Amount in words): Một triệu một trăm sáu mươi hai nghìn bốn trăm năm mươi hai đồng (Xuất
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+(Sign & full name) (Sign & full name)
+
+Signature Valid
+Ký bởi: CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ
+VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG
+Ký ngày: 27/07/2025
+
+Mã nhận hóa đơn (Code for checking): DB4928CD8E tra cứu tại (Tracking): https://hddt.centralretail.com.vn/
+(Cần kiểm tra, đối chiếu khi lập, giao nhận hóa đơn / Need to check and compare when making and delivering invoices)
+tiếp theo trang trước - trang 2/2

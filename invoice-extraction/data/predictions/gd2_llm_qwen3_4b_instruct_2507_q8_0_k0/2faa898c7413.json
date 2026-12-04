@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "K23THN",
+  "number": "963011",
+  "issue_date": "2023-05-17",
+  "tax_authority_code": null,
+  "seller_name": "CỬA HÀNG CHI NHÁNH CÔNG TY CỔ PHẦN THẾ GIỚI DI ĐỘNG",
+  "seller_tax_code": "0303217354-001",
+  "seller_address": "số 146, phố Kim Mã, Phường Kim Mã, Quận Ba Đình, Thành phố Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 456 - 456A - 458A, đường Bạch Mai, Phường Mã số thuế:0102775246 Trương Đinh, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam Đia chi: Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "CK / TM / Cấn trừ công nợ",
+  "currency": "VND",
+  "total_before_tax": 48390909.0,
+  "total_tax": 4839091.0,
+  "total_discount": null,
+  "total_payment": 53230000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 48390909.0,
+      "tax_amount": 4839091.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Điện thoại iPhone 14 Pro Max 128GB Space Black",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 24036364.0,
+      "amount": 24036364.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Điện thoại iPhone 14 Pro Max 128GB Deep Purple",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 24354545.0,
+      "amount": 24354545.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

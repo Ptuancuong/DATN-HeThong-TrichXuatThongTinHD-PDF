@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "C25MAA",
+  "number": "90",
+  "issue_date": "2025-04-23",
+  "tax_authority_code": "M1-25-5TDX7-01000000085",
+  "seller_name": "ĐỊA ĐIỂM KINH DOANH CÔNG TY TNHH STR TSUITERU - CỬA HÀNG ITTONKEN",
+  "seller_tax_code": "0312645652-002",
+  "seller_address": "18A Phạm Huy Thông, Phường Ngọc Khánh, Quận Ba Đình, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 258000.0,
+  "total_tax": 20640.0,
+  "total_discount": null,
+  "total_payment": 278640.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 258000.0,
+      "tax_amount": 20640.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Cơm cuộn cá hồi (Samon roru)",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 120000.0,
+      "amount": 120000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Mì (Akamaru ramen)",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 138000.0,
+      "amount": 138000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

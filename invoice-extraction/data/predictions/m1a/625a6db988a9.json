@@ -1,0 +1,42 @@
+{
+  "template_code": "1",
+  "series": "C24THN",
+  "number": "6429",
+  "issue_date": "2024-07-10",
+  "tax_authority_code": "00B7567761F8064E38BBB38990757CF6FB",
+  "seller_name": "CÔNG TY CỔ PHẦN XÂY DỰNG VÀ ĐẦU TƯ THƯƠNG MẠI HOÀNG HÀ",
+  "seller_tax_code": "0106713191",
+  "seller_address": "Số 89 đường Tam Trinh, Phường Mai Động, Quận Hoàng Mai, Thành Phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": null,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Bút cảm ứng Apple Pencil Pro_MX2D3ZP/A RT661FGPNF",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 3081818.0,
+      "amount": 3.0818181030818234e+21,
+      "tax_rate": null
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Apple iPad Pro M4 11inch (2024) Wifi 256GB - Space MVV83ZA/A NYQP202FJP",
+      "unit": "Black - Bộ",
+      "quantity": 1.0,
+      "unit_price": 24990909.0,
+      "amount": 2.499090910249909e+24,
+      "tax_rate": null
+    }
+  ]
+}

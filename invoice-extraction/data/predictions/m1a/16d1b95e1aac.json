@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "K26DAA",
+  "number": "54961639",
+  "issue_date": null,
+  "tax_authority_code": null,
+  "seller_name": null,
+  "seller_tax_code": "0100109106",
+  "seller_address": null,
+  "buyer_name": "Công Ty Tnhh Tin Học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 Ngách 41/82 Phố Vọng, Phường Bạch Mai, Thành Phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": null,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": []
+}

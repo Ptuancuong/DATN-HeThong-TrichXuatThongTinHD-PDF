@@ -1,0 +1,58 @@
+{
+  "template_code": "1",
+  "series": "C22TNT",
+  "number": "144",
+  "issue_date": "2022-04-08",
+  "tax_authority_code": "00F548929ADD9B4C069760E630E76F9F89",
+  "seller_name": "CHI NHÁNH 3 CÔNG TY CỔ PHẦN V LOTUS HOLDINGS",
+  "seller_tax_code": "0312225168-003",
+  "seller_address": "L2-13-14-15 , Tầng L2 TTTM Vincom Center, 29 Liễu Giai, Phường Ngọc Khánh, Quận Ba Đình, TP Hà Nội, Việt Nam.",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam.",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 196000.0,
+  "total_tax": 15680.0,
+  "total_discount": null,
+  "total_payment": 211680.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 196000.0,
+      "tax_amount": 15680.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Mì Udon CàRi Thịt Heo Tẩm",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 85000.0,
+      "amount": 85000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Mì Udon Bò Trứng Bukkake",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 89000.0,
+      "amount": 89000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Tempura Chả cá Nhật",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 22000.0,
+      "amount": 22000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "template_code": "1",
+  "series": "C26MBE",
+  "number": "63399768",
+  "issue_date": "2026-07-28",
+  "tax_authority_code": "M1-26-CPN7O-07046411403",
+  "seller_name": "Chi nhánh Hà Nội - Công ty Cổ phần Dịch vụ Thương mại Tổng hợp Wincommerce",
+  "seller_tax_code": "0104918404-002",
+  "seller_address": "Tầng 6, Tòa nhà Trung tâm Quốc tế, số 17 Ngô Quyền, phường Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM, CK, Khác",
+  "currency": "VND",
+  "total_before_tax": 891406.0,
+  "total_tax": 69194.0,
+  "total_discount": null,
+  "total_payment": 960600.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "KKKNT",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "KCT",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "0%",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 93333.0,
+      "tax_amount": 4667.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 34182.0,
+      "tax_amount": 3418.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 763891.0,
+      "tax_amount": 61109.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "ACECOOK Mì Siukay vị bò 127g",
+      "unit": "G1",
+      "quantity": 2.0,
+      "unit_price": 12778.0,
+      "amount": 25556.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "CEST BON Bánh b.lan sợi thịt gà 5P",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 16389.0,
+      "amount": 16389.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "CEST BON Bánh bông lan nhân phô mai 5P",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 16389.0,
+      "amount": 16389.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "CESTBON Bánh sợi gàkemtrứng lava 162.4g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 33704.0,
+      "amount": 33704.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "CHIN-SU Tương ớt 250g",
+      "unit": "CHA",
+      "quantity": 1.0,
+      "unit_price": 17407.0,
+      "amount": 17407.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "COCOL bánh dừa 80g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 23889.0,
+      "amount": 23889.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "CON BÒ CƯỜI Phô mai 8M 112g",
+      "unit": "HOP",
+      "quantity": 1.0,
+      "unit_price": 35000.0,
+      "amount": 35000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "CP Xúc xích Đức 450g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 86111.0,
+      "amount": 86111.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "FAMI Sữa đ.nành nchất ít đường G200ml",
+      "unit": "G1",
+      "quantity": 2.0,
+      "unit_price": 3889.0,
+      "amount": 7778.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "FRISTI Sữa chua uống hương nho 80ml",
+      "unit": "G6",
+      "quantity": 1.0,
+      "unit_price": 23611.0,
+      "amount": 23611.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "LA VIE Nước khoáng 1.5L",
+      "unit": "CHA",
+      "quantity": 3.0,
+      "unit_price": 8704.0,
+      "amount": 26111.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "LIFEBUOY ST trà xanh khổ qua 850G/800G",
+      "unit": "CHA",
+      "quantity": 1.0,
+      "unit_price": 195000.0,
+      "amount": 195000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "Me ngọt Thái Lan hộp 400g",
+      "unit": "HOP",
+      "quantity": 1.0,
+      "unit_price": 93333.0,
+      "amount": 93333.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "MINH CHÂU Cơm sấy truyền thống 95g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 18426.0,
+      "amount": 18426.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "NIVA Bông tai Túi zipper 100 que-AZ2",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 10370.0,
+      "amount": 10370.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "NIVEA 83754 LKM nữ t.mát sức sống 50ml",
+      "unit": "CAI",
+      "quantity": 1.0,
+      "unit_price": 57315.0,
+      "amount": 57315.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "NVY Bông tắm tròn các loại",
+      "unit": "CAI",
+      "quantity": 1.0,
+      "unit_price": 22407.0,
+      "amount": 22407.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 18,
+      "kind": 1,
+      "name": "OISHI Snack bắp ngọt gói 68g/ 73g t12",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 11019.0,
+      "amount": 11019.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 19,
+      "kind": 1,
+      "name": "Oishi Snack Bí Đỏ Vị Bò Nướng 34gr",
+      "unit": "G1",
+      "quantity": 2.0,
+      "unit_price": 5093.0,
+      "amount": 10186.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 20,
+      "kind": 1,
+      "name": "Oishi Snack Chay Da Heo Martys 32gr",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 5093.0,
+      "amount": 5093.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 21,
+      "kind": 1,
+      "name": "Oishi Snack Cua Lắc Phô Mai 34gr",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 5000.0,
+      "amount": 5000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 22,
+      "kind": 1,
+      "name": "Oishi Snack Phồng Mực indochip 34gr",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 5093.0,
+      "amount": 5093.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 23,
+      "kind": 1,
+      "name": "RED BULL Nước tăng lực 150ml",
+      "unit": "CHA",
+      "quantity": 1.0,
+      "unit_price": 9000.0,
+      "amount": 9000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 24,
+      "kind": 1,
+      "name": "RED BULL Nước tăng lực nắp đỏ 150ml",
+      "unit": "CHA",
+      "quantity": 1.0,
+      "unit_price": 9000.0,
+      "amount": 9000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 25,
+      "kind": 1,
+      "name": "STING Nc tăng lực vị nhân sâm chai 330ml",
+      "unit": "CHA",
+      "quantity": 2.0,
+      "unit_price": 8091.0,
+      "amount": 16182.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 26,
+      "kind": 1,
+      "name": "TRƯỜNG FOODS-Thịt chua heo ăn chay 180g",
+      "unit": "HOP",
+      "quantity": 1.0,
+      "unit_price": 74074.0,
+      "amount": 74074.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 27,
+      "kind": 1,
+      "name": "VISSAN Xúc xích heo gói 90g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 9259.0,
+      "amount": 9259.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 28,
+      "kind": 1,
+      "name": "VNM TUSTC vị cam Hero 180ml",
+      "unit": "G4",
+      "quantity": 1.0,
+      "unit_price": 28704.0,
+      "amount": 28704.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

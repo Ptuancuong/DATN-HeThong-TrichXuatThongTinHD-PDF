@@ -1,0 +1,58 @@
+HÓA ĐƠN Ký hiệu (Serial No): 1C23TTP
+Số (Invoice No): 83
+GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+Ngày (date) 15 tháng (month) 01 năm (year) 2023
+
+Mã CQT: 0064AF6A973F6246119C3475D18B4EEB45
+
+Đơn vị bán hàng (Seller): CÔNG TY CỔ PHẦN THƯƠNG MẠI ĐIỆN MÁY TÍN PHÁT
+
+Mã số thuế (Tax Code): 0108753753
+
+Địa chỉ (Address): Số 52 đường Khuyến Lương, tổ 6, Phường Trần Phú, Quận Hoàng Mai, Thành phố Hà Nội, Việt Nam
+
+Điện thoại (Tel): 0865111833 Email: tinphatelectric.jsc@gmail.com Website:
+
+Số tài khoản (A/C No): Tại (At):
+
+Họ tên người mua hàng (Buyer):
+
+Tên đơn vị (Company name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế (Tax code): 0102775246
+
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Số tài khoản (A/C No):
+
+STT Tên hàng hóa dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount)
+
+(1) (2) (3) (4) (5) (6) = (4) x (5)
+
+1 Tivi Sony KD-55X75K VN3 Chiếc 1 11,818,182 11,818,182
+
+Cộng tiền hàng (Subtotal): 11,818,182
+
+Thuế suất GTGT (VAT rate): 10% Tiền thuế GTGT (VAT amount): 1,181,818
+
+Tổng cộng tiền thanh toán (Amount total): 13,000,000
+
+Số tiền viết bằng chữ (In words): Mười ba triệu đồng.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+(Signature & fullname) (Signature & fullname)
+
+Signature Valid
+
+Ký bởi: CÔNG TY CỔ PHẦN THƯƠNG MẠI
+ĐIỆN MÁY TÍN PHÁT
+Ký ngày: 15/01/2023
+
+Tra cứu hóa đơn tại website: https://newinvoice.com.vn Mã tra cứu: AD3095F50108753753
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hoá đơn)
+(Công ty Cổ phần Hóa Đơn Điện Tử NEW-INVOICE - MST: 0105937449 - Hotline: 1900 633 651)

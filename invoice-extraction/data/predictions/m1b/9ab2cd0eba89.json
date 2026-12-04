@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MAC",
+  "number": "00001632",
+  "issue_date": "2026-03-07",
+  "tax_authority_code": "M1-26-RRAJL-00000117474",
+  "seller_name": "CÔNG TY CỔ PHẦN ẨM THỰC MẶT TRỜI VÀNG",
+  "seller_tax_code": "0108951120",
+  "seller_address": "Số 1 đường 4, KTT F361, ngõ 32 Phố An Dương, Phường Hồng Hà, Thành phố Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 1112000.0,
+  "total_tax": 88960.0,
+  "total_discount": null,
+  "total_payment": 1200960.0,
+  "tax_breakdown": [],
+  "items": []
+}

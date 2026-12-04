@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C25MWN",
+  "number": "5613",
+  "issue_date": "2025-11-27",
+  "tax_authority_code": "M1-25-1IWCA-00000281088",
+  "seller_name": "CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN",
+  "seller_tax_code": "0107742477",
+  "seller_address": "Số 16, ngách 145/49, phố Quan Nhân, Phường Thanh Xuân, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 668000.0,
+  "total_tax": 53440.0,
+  "total_discount": null,
+  "total_payment": 721440.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 668000.0,
+      "tax_amount": 53440.0
+    }
+  ],
+  "items": []
+}

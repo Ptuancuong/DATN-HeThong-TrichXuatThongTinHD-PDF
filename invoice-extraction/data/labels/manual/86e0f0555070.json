@@ -1,0 +1,98 @@
+{
+  "template_code": "1",
+  "series": "C26MYY",
+  "number": "00001260",
+  "issue_date": "2026-09-05",
+  "tax_authority_code": "M1-26-UVAVN-10002001222",
+  "seller_name": "CÔNG TY TNHH TOÀN THẮNG CAM LÂM",
+  "seller_tax_code": "4202003258",
+  "seller_address": "Đường Cao Minh Phi, Tổ Dân Phố Hòa Do 6A, Phường Bắc Cam Ranh, Tỉnh Khánh Hòa, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 734000.0,
+  "total_tax": 58720.0,
+  "total_discount": null,
+  "total_payment": 792720.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 734000.0,
+      "tax_amount": 58720.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Rau muống xào tỏi",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 50000.0,
+      "amount": 50000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Tôm xào chua ngọt",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 250000.0,
+      "amount": 250000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Canh cải nấu tôm",
+      "unit": "Tô",
+      "quantity": 1.0,
+      "unit_price": 120000.0,
+      "amount": 120000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Khoai tây chiên lắc phô mai",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 60000.0,
+      "amount": 60000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Thịt rang cháy cạnh",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 180000.0,
+      "amount": 180000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Cơm trắng lá dứa",
+      "unit": "Tô",
+      "quantity": 2.0,
+      "unit_price": 25000.0,
+      "amount": 50000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Soda Schweppes",
+      "unit": "Lon",
+      "quantity": 2.0,
+      "unit_price": 12000.0,
+      "amount": 24000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

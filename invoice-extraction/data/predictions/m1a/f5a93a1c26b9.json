@@ -1,0 +1,222 @@
+{
+  "template_code": "1",
+  "series": "C25MLT",
+  "number": "369411",
+  "issue_date": "2025-08-01",
+  "tax_authority_code": "M1-25-EYKQA-00005051117",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "222 đường Trần Duy Hưng, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 519815.0,
+  "total_tax": 41585.0,
+  "total_discount": null,
+  "total_payment": 561400.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "BÁNH NHO DÀI *2 200G",
+      "unit": "Lô",
+      "quantity": 1.0,
+      "unit_price": 16666.67,
+      "amount": null,
+      "tax_rate": "16.6678%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "BANH QUY MACH NHA COOKIE CHOICE 50G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 14351.85,
+      "amount": null,
+      "tax_rate": "14.3528%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "PATE GAN HA LONG 90G",
+      "unit": "Lon",
+      "quantity": 1.0,
+      "unit_price": 20277.78,
+      "amount": null,
+      "tax_rate": "20.2788%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "KEO ALPENLIEBE 2CHEW DAU&NHO GOI 84G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 11574.07,
+      "amount": null,
+      "tax_rate": "11.5748%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "HAT NEM KNORR HEO 170G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 16851.85,
+      "amount": null,
+      "tax_rate": "16.8528%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "SNACK KTC LAY'S TU NHIEN 95G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 19629.63,
+      "amount": null,
+      "tax_rate": "19.6308%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "MUOI CHAM HAO HAO TOM CHUA 120G - ACV",
+      "unit": "CAY Hũ",
+      "quantity": 1.0,
+      "unit_price": 13703.7,
+      "amount": null,
+      "tax_rate": "13.7048%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "SNACK POCA CUA VI TAO BIEN 60G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 7314.81,
+      "amount": null,
+      "tax_rate": "7.3158%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "SNACK POCA BO LUC LAC 60G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 7314.81,
+      "amount": null,
+      "tax_rate": "7.3158%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "SNACK OISHI BI DO BO NUONG 73G/68G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 9166.67,
+      "amount": null,
+      "tax_rate": "9.1678%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "DG REJOICE 3IN1 900G",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 172222.22,
+      "amount": null,
+      "tax_rate": "172.223%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "THACH TR.CAY ONG VTRACOM MAGIC 240G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 26574.07,
+      "amount": null,
+      "tax_rate": "26.5748%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "THACH VTRACOM TR.CAY CA VOI",
+      "unit": "300G Gói",
+      "quantity": 1.0,
+      "unit_price": 26574.07,
+      "amount": null,
+      "tax_rate": "26.5748%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "SCU MEN SONG PROBI DUA 65ML*5",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 17870.37,
+      "amount": null,
+      "tax_rate": "17.8708%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "SC MEN SONG PROBI DAU 65ML*5",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 17870.37,
+      "amount": null,
+      "tax_rate": "17.8708%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "SCU MEN SONG YAKULT LIGHT ID 65ML*5",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 24074.07,
+      "amount": null,
+      "tax_rate": "24.0748%"
+    },
+    {
+      "line_no": 18,
+      "kind": 1,
+      "name": "SUA TRAI CAY VNM HERO CAM 110ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 16574.07,
+      "amount": null,
+      "tax_rate": "16.5748%"
+    },
+    {
+      "line_no": 19,
+      "kind": 1,
+      "name": "STC LOF KUN CAM CO THACH 170ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 31296.3,
+      "amount": null,
+      "tax_rate": "31.2968%"
+    },
+    {
+      "line_no": 20,
+      "kind": 1,
+      "name": "SUA VNM 100% SOCOLA110ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 20370.37,
+      "amount": null,
+      "tax_rate": "20.3708%"
+    },
+    {
+      "line_no": 21,
+      "kind": 1,
+      "name": "SUA TRAI CAY VNM HERO DAU Theo phiếu thanh toán (ticket) số 019331826 ngày 01/08/2025",
+      "unit": "110ML*4 Lốc",
+      "quantity": 1.0,
+      "unit_price": 16574.07,
+      "amount": null,
+      "tax_rate": "16.5748%"
+    }
+  ]
+}

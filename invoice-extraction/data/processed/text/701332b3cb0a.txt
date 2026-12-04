@@ -1,0 +1,45 @@
+HÓA ĐƠN
+GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C22TLD
+(VAT INVOICE) Số(No.): 599
+(Bản thể hiện của hóa đơn điện tử)
+Ngày(Date) 23 tháng(Month) 03 năm(Year) 2022
+
+Mã của CQT:005F7C079CC4C645448F1594615C306511
+Đơn vị bán hàng (Seller): CÔNG TY TNHH THƯƠNG MẠI VÀ SẢN XUẤT LỢI ĐÔNG
+Mã số thuế(Tax code): 0 1 0 1 1 5 6 8 0 7
+Địa chỉ(Address) : Số 38A phố Đại Cồ Việt, Phường Lê Đại Hành, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Điện thoại (Phone) : 0243.8217330 Fax: 0243.9740486
+Tài khoản (A/C No) : 049 100 256 6668 Ngân hàng (Bank): Vietcombank - CN Thăng Long - Hà Nội
+
+Người mua hàng (Buyer):
+Tên đơn vị(Company): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế(Tax code): 0 1 0 2 7 7 5 2 4 6
+Địa chỉ(Address) : Số 18 ngách 41/82 phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội
+Hình thức thanh toán (Payment method): TM/CK
+Tài khoản (A/C No) : Ngân hàng (Bank):
+
+STT Tên hàng hóa, dịch vụ ĐVT SL Đơn giá Thành tiền
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount)
+
+1 2 3 4 5 6 = 4 x 5
+1 Ghế lưới cao cấp Cái 1 2.222.222 2.222.222
+
+Cộng tiền hàng (Total): 2.222.222
+
+Thuế suất GTGT (VAT rate): 8% Tiền thuế GTGT (VAT amount): 177.778
+
+Tổng tiền thanh toán (Grand total): 2.400.000
+
+Số tiền viết bằng chữ(By words) : Hai triệu bốn trăm nghìn đồng
+
+Người mua hàng Người bán hàng
+(Buyer) (Seller)
+
+Signature Valid
+Ký bởi: CÔNG TY TNHH THƯƠNG MẠI VÀ SẢN
+XUẤT LỢI ĐÔNG
+Ký ngày: 23/03/2022
+
+Mã nhận hóa đơn (Code for checking): D5ADACC243 tra cứu tại (Tracking): http://einvoice.vn/tra-cuu
+(Cần kiểm tra, đối chiếu khi lập, giao nhận hóa đơn / Need to check and compare when making and delivering invoices)
+Xuất bởi phần mềm EInvoice, Công ty TNHH Phát triển công nghệ Thái Sơn - MST: 0101300842 - www.einvoice.vn

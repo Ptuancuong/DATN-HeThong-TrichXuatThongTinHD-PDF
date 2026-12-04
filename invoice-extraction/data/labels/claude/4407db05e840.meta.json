@@ -1,0 +1,14 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [],
+  "notes": "Số tiền in kiểu EN (dấu phẩy ngăn nghìn, chấm thập phân). Dòng 2 là ưu đãi, đơn giá/thành tiền in '/' → kind 2. Text layer đan cột tiêu đề — đã tách.",
+  "reviewed": false,
+  "doc_id": "4407db05e840",
+  "created_at": "2026-11-25T16:42:50",
+  "updated_at": "2026-11-25T16:42:50",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

@@ -1,0 +1,108 @@
+{
+  "template_code": "1",
+  "series": "C26MXH",
+  "number": "00000066",
+  "issue_date": "2026-04-30",
+  "tax_authority_code": "M1-26-RLRGB-00000000068",
+  "seller_name": "CHI NHÁNH CÔNG TY TNHH THƯƠNG MẠI TỔNG HỢP XANH HÀ TẠI THANH HÓA",
+  "seller_tax_code": "2300241641-001",
+  "seller_address": "Tổ dân phố Đông Hải, Phường Tĩnh Gia, Thanh Hóa, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, TP Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt",
+  "currency": "VND",
+  "total_before_tax": 1407409.0,
+  "total_tax": 112591.0,
+  "total_discount": null,
+  "total_payment": 1520000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1407409.0,
+      "tax_amount": 112591.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Mực Trứng Hấp/Nấu/Chiên/Nướng",
+      "unit": "Đĩa",
+      "quantity": 2.0,
+      "unit_price": 250000.0,
+      "amount": 500000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Trứng chưng/rán",
+      "unit": "Đĩa",
+      "quantity": 2.0,
+      "unit_price": 46297.0,
+      "amount": 92593.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Canh Cua/Rạm Mồng Tơi",
+      "unit": "Bát",
+      "quantity": 2.0,
+      "unit_price": 46297.0,
+      "amount": 92593.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Cơm Trắng",
+      "unit": "Bát",
+      "quantity": 2.0,
+      "unit_price": 46297.0,
+      "amount": 92593.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Khoai Tây Chiên",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 74074.0,
+      "amount": 74074.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "TÔM NƯỚNG",
+      "unit": "Đĩa",
+      "quantity": 2.0,
+      "unit_price": 250000.0,
+      "amount": 500000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Coca",
+      "unit": "Chai",
+      "quantity": 3.0,
+      "unit_price": 13889.0,
+      "amount": 41667.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Cam Lon",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 13889.0,
+      "amount": 13889.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

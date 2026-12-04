@@ -1,0 +1,72 @@
+{
+  "template_code": "1",
+  "series": "C24THT",
+  "number": "00001404",
+  "issue_date": "2024-04-13",
+  "tax_authority_code": "00B7F210311DAC4E8FB662D7228817590C",
+  "seller_name": "CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS",
+  "seller_tax_code": "0313168515-003",
+  "seller_address": "Số 11B Ngõ Bảo Khánh, Phường Hàng Trống - Hoàn Kiếm - Thành phố Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 878040.0,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dịch vụ ăn uống theo bill số 179466 - 13/04/2024 Coca Cola",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 36000.0,
+      "amount": null,
+      "tax_rate": "36.0008%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Thơm",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 55000.0,
+      "amount": null,
+      "tax_rate": "55.0008%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Súp bí hạt đậu hữu cơ và trà sữa hoa nhài Hồ Tây",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 78000.0,
+      "amount": null,
+      "tax_rate": "78.0008%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Mì Ý xốt kem với cua và xốt cà chua",
+      "unit": null,
+      "quantity": 2.0,
+      "unit_price": 248000.0,
+      "amount": null,
+      "tax_rate": "496.001%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Salad cá hồi, bơ và phô mai Ricotta kèm xốt đậu nành",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 148000.0,
+      "amount": null,
+      "tax_rate": "148.001%"
+    }
+  ]
+}

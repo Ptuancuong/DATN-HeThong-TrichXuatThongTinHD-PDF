@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C24TYY",
+  "number": "00003807",
+  "issue_date": "2024-03-29",
+  "tax_authority_code": "00EC8E02C6D38A4E298E48AE767741B562",
+  "seller_name": "CÔNG TY TNHH MÁY TÍNH NGUYỄN CÔNG",
+  "seller_tax_code": "0107568451",
+  "seller_address": "Số 17 phố Hà Kế Tấn, Phường Phương Liệt, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 17536364.0,
+  "total_tax": 1753636.0,
+  "total_discount": null,
+  "total_payment": 19290000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 17536364.0,
+      "tax_amount": 1753636.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Cạc màn hình máy tính OCPC RTX3060 LHR 192BIT D6",
+      "unit": "12GB Chiếc",
+      "quantity": 3.0,
+      "unit_price": 5845454.55,
+      "amount": 17536364.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

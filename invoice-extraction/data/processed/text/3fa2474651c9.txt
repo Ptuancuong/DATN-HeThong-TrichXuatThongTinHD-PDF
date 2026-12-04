@@ -1,0 +1,64 @@
+CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG
+Mã số thuế(Tax code): 0100956381
+Địa chỉ(Address): Số 222 Trần Duy Hưng, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam
+Điện thoại (Tel): 0243.784.85.89 Fax: 0243.784.85.57
+Số tài khoản (Account): 002-001915-001
+Ngân hàng (Bank): Ngân hàng TNHH Một thành Viên HSBC Việt Nam - Chi nhánh Hà Nội
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+
+Ngày(Date): 23 / 01 / 2022 Mẫu số(Form): 01GTKT0/003
+Ký hiệu (Serial): LT/21E(BẢN THỂ HIỆN CỦA HÓA ĐƠN ĐIỆN TỬ)
+(EINVOICE DISPLAY VERSION) Số(No.): 0384306
+
+Họ tên người mua hàng (Customer's name) : Nguyễn Đắc Hiếu
+Tên đơn vị(Company's name): Công ty TNHH tin học Nhất Nam
+Mã số thuế(Tax indentification number) : 0102775246
+Địa chỉ(Address) : Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội
+Hình thức thanh toán (Payment method) : TM/CK
+Thời hạn thanh toán (Payment term) : Ngày thanh toán (Due date):
+
+Thành tiền chưa có
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thuế suất
+thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price) (VAT rate)
+(Amount excluding VAT)
+1 LA KIM CUON COM MIWON 10G Gói 1 18.909,09 18.909 10% 2 CHANH DAY MOC CHAU Kg 0,558 36.094,9 20.141 5% www.einvoice.vn)
+-
+3 VU SUA Kg 0,506 48.475,44 24.529 5%
+4 BANH MANDU THIT CJ BIBIGO 350G Gói 1 31.727,27 31.727 10% 5 SCU MEN SONG YAKULT 65ML*5 Lốc 1 21.545,45 21.545 10% 0101300842
+6 NKTN LA VIE 6L Chai 1 20.818,18 20.818 10% MST:
+7 SCU LEN MEN BETAGEN CAM 140ML Chai 1 7.818,18 7.818 10% -
+8 SC VNM IT DUONG 100G Hũ 2 4.636,36 9.273 10% Sơn
+9 LO6 NN COCA COLA LON 320ML Cái 1 40.909,09 40.909 10% Thái
+10 S MIT GIONG THAI CAT MIENG Kg 1 26.571,43 26.571 5% nghệ
+11 NG OMO MATIC COMFORT HOA HONG TUI 2KG Bịch 1 109.727,27 109.727 10% công
+12 BAP NGOT/ NGO NGOT Cái 1 7.142,86 7.143 5%
+triển Theo phiếu thanh toán (ticket) số 007031873 ngày
+23/01/2022 Phát
+Cộng tiền hàng chưa có thuế GTGT (Total amount excluding VAT): 339.110 TNHH
+Tổng hợp Thuế suất Trị giá chưa có thuế GTGT Tiền thuế GTGT Trị giá thanh toán ty
+(In Summary) (VAT rate) (Amount excluding VAT) (Amount VAT) (Amount including VAT) Công
+Hàng hóa không phải kê khai và tính thuế GTGT
+Hàng hóa không chịu thuế GTGTHàng hóa chịu thuế suất: 0% EInvoice,
+Hàng hóa chịu thuế suất: 5% 78.384 3.919 82.303 mềm
+Hàng hóa chịu thuế suất: 10% 260.726 26.074 286.800 phần
+Tổng cộng tiền thanh toán (Total of payment) 339.110 29.993 369.103 bởi
+Số tiền viết bằng chữ(Amount in words): Ba trăm sáu mươi chín nghìn một trăm linh ba đồng (Xuất
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+(Sign & full name) (Sign & full name)
+
+Signature Valid
+
+Ký bởi: CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU
+
+THỊ BIG C THĂNG LONG
+
+Ký ngày: 23/01/2022
+
+Mã nhận hóa đơn (Code for checking): DB4F085CE1 tra cứu tại (Tracking): https://hddt.centralretail.com.vn/
+(Cần kiểm tra, đối chiếu khi lập, giao nhận hóa đơn / Need to check and compare when making and delivering invoices)
+Trang 1/1

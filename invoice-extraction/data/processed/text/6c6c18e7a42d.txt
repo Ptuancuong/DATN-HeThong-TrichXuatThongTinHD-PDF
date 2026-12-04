@@ -1,0 +1,137 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+(Bản thể hiện của hóa đơn điện tử) Ký hiệu (Serial No): 1C23MYY
+(Electronic invoice display) Số(No.): 1214
+
+Ngày (date) 25 tháng (month) 06 năm (year) 2023
+
+Mã của cơ quan thuế: M1-23-03OHQ-00000001214
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH BẢO TUẤN ANH
+
+Mã số thuế(Tax code): 0110060403
+
+Địa chỉ(Address): Số 109-110 K1 Phố Hào Nam, Phường Cát Linh, Quận Đống Đa, Thành phố Hà Nội, Việt Nam
+
+Điện thoại (Tel): Email: Thuydungle.2408@gmail.com
+
+Fax: Website:
+
+Số tài khoản (A/C No):
+
+Tên đơn vị mua (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Tên khách hàng (Customer's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành Phố Hà Nội
+
+Mã số thuế(Tax code): 0102775246
+
+Hình thức thanh toán (Payment method): Tiền mặt
+
+Căn cước công dân (Identity Card):
+
+Số điện thoại (Tel):
+
+Số tài khoản (A/C No): Tại (At):
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount)
+
+(1) (2) (3) (4) (5) (6) = (4) x (5)
+
+1 CoCa Lon 4 22.000 88.000
+
+2 Nước Suối Chai 2 20.000 40.000
+
+3 Khoai Lang Món 1 0 0
+
+4 Bộ Ăn Kèm (khoai+sốt tép) Món 1 0 0
+
+5 Thịt dẻ sườn ex 60 Món 6 0 0
+
+6 LÒNG LỢN 60 Món 2 0 0
+
+7 THỊT ƯỚP GUMIHO 150 Món 2 0 0
+
+8 LÒNG BÒ 50 Món 3 0 0
+
+9 BÌ LỢN EX 50 Món 1 0 0
+
+10 CANH KIMCHI EX Món 2 0 0
+
+11 CƠM RANG KIMCHI EX Món 3 0 0
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: Y14NJR1583GED3UQREU3
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - MST: 0106026495 - Hotline: 0901 80 16 18)
+Trang 1/2HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+(Bản thể hiện của hóa đơn điện tử) Ký hiệu (Serial No): 1C23MYY
+(Electronic invoice display) Số(No.): 1214
+
+Ngày (date) 25 tháng (month) 06 năm (year) 2023
+
+Mã của cơ quan thuế: M1-23-03OHQ-00000001214
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH BẢO TUẤN ANH
+
+Mã số thuế(Tax code): 0110060403
+
+Địa chỉ(Address): Số 109-110 K1 Phố Hào Nam, Phường Cát Linh, Quận Đống Đa, Thành phố Hà Nội, Việt Nam
+
+Điện thoại (Tel): Email: Thuydungle.2408@gmail.com
+
+Fax: Website:
+
+Số tài khoản (A/C No):
+
+Tên đơn vị mua (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Tên khách hàng (Customer's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành Phố Hà Nội
+
+Mã số thuế(Tax code): 0102775246
+
+Hình thức thanh toán (Payment method): Tiền mặt
+
+Căn cước công dân (Identity Card):
+
+Số điện thoại (Tel):
+
+Số tài khoản (A/C No): Tại (At):
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount)
+
+(1) (2) (3) (4) (5) (6) = (4) x (5)
+
+12 Buffet 199k/ng Món 4 199.000 796.000
+
+Cộng tiền hàng (Total amount): 924.000
+
+Thuế suất GTGT (VAT rate): 10% Tiền thuế GTGT (VAT amount): 92.400
+
+Tổng cộng tiền thanh toán (Total payment): 1.016.400
+
+Số tiền viết bằng chữ(In words):Một triệu không trăm mười sáu nghìn bốn trăm đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+
+(Sign, Fullname) (Sign, Fullname)
+
+Signature valid
+
+Được ký bởi: CÔNG TY TNHH BẢO TUẤN ANH
+
+Ngày ký: 25/06/2023 11:41 CH
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: Y14NJR1583GED3UQREU3
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - MST: 0106026495 - Hotline: 0901 80 16 18)
+Tiep theo trang truoc - trang 2/2

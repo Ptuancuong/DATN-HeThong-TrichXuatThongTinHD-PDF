@@ -1,0 +1,1149 @@
+
+<!-- saved from url=(0091)https://view-hddt.cps.onl/Viewer/HoaDonViewer.aspx?mhd=0724ea09-f2de-4d20-b2ff-3cbde81052d9 -->
+<html xmlns:hnx="http://www.w3.org/2000/09/xmldsig#" xmlns:exsl="http://exslt.org/common" xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>Hóa Đơn Điện Tử</title>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <style type="text/css">
+		@page{size:auto;margin:0;}
+		html{
+			width:750px;
+			
+			padding-right:20px;
+			padding-left:20px;
+			margin:auto!important
+		}
+		body{margin:0}
+		body.CO_HINH_ANH_VIEN{padding:15px}
+		body.CO_HINH_ANH_VIEN.NHIEU_TRANG{padding: 0 15px}
+		.background{height:0}
+		.container {	
+			font-family:"Time New Roman";
+			color:rgb(0, 0, 0);
+			line-height:20px;
+			font-size:14px;
+			position:relative;padding:0;margin:0
+		}
+		.CO_HINH_ANH_VIEN.TS_BEN_PHAI .container{width:700px}
+		.CO_HINH_ANH_VIEN.TS_BEN_DUOI .container{width:720px}
+		.KHONG_CO_HINH_ANH_VIEN.TS_BEN_PHAI .container{width:730px}
+		.KHONG_CO_HINH_ANH_VIEN.TS_BEN_DUOI .container{width:750px}
+		.MOT_TRANG .container{height:1076px}
+		.MOT_TRANG.CO_HINH_ANH_VIEN .container{height:1046px}
+		#invoice-data{
+			position:relative;height:calc(100% - 2 * 2px);
+			border-width:2px;
+			border-style:solid;
+			border-color:rgb(0, 0, 0)
+		}
+		.KHONG_CO_VIEN_KE #invoice-data{width:100%}
+		.container table{
+			color:rgb(0, 0, 0);
+			font-size:14px;
+			line-height:20px
+		}
+		.invoiceNameContainer{margin-bottom:2px}
+		.invName{font-size: 20px;line-height:24px;text-align:center;margin:0;text-transform:uppercase;font-weight:bold;white-space:pre-line;}
+		.invNameSN{font-size: 18px;line-height:19px;font-weight:bold}
+		.invNameDetail{margin-top:3px;font-style:italic;font-size:14px;line-height:14px}
+		.invNameDetailSN{font-style:italic;font-size:13px;line-height:13px}
+		.customInvName{font-size:17px;line-height:17px}
+		.eivNumber{font-size:22px;line-height:24px;color:red !important}
+
+		.maSoThue{font-weight:700;letter-spacing: 2px; font-size: 15px;}
+		.tableKhoi1, .tableKhoi2 {border-collapse:collapse}
+		.tableKhoi1, .tableKhoi2, .tableKhoi3{width:calc(100% + 4px); margin-left:-2px}
+		.tableKhoi3{border-collapse:collapse}
+
+		#anhLogo{margin:3px auto;max-width:197.5px}
+		#anhVienHoaDon{
+			height: 1056px;
+			width:750px;
+			left:-15px;
+			position:absolute;z-index:-4
+		}
+		#anhVienHoaDon{max-width:790px}
+		#anhNenHoaVan, #nenLogo{max-width:746px}
+		.TS_BEN_PHAI #anhNenHoaVan, #nenLogo{max-width:726px}
+		.MOT_TRANG #anhVienHoaDon{
+				height: 1076px;
+				margin-top:-15px
+		}
+		.TS_BEN_PHAI #anhVienHoaDon{width:730px}
+		img[src=""], img:not([src]), .KHONG_HIEN_LOGO #khungDiChuyenLogo, .KHONG_CO_HINH_ANH_VIEN #anhVienHoaDon, .KHONG_NEN_LOGO #khungNenLogo, .KHONG_NEN_HOA_VAN #khungNenHoaVan {display:none}
+
+		.KHONG_CO_VIEN_KE #invoice-data, .KHONG_CO_VIEN_KE .page-content{border:none!important}
+		.SONG_NGU{padding-left:3px}
+		.SONG_NGU:not(.invNameSN):not(.invNameDetailSN){font-size:13px}
+		.KHONG_SONG_NGU .SONG_NGU{display:none!important}
+		.table th{font-weight:normal}
+		.table th .SONG_NGU {padding:0}
+		.KHONG_SONG_NGU .haiCham {display:inline}
+		.CO_SONG_NGU .haiCham{display:none!important}
+		.KHONG_TRA_CUU .traCuu{display:none!important}
+
+		.textThaiSonRight{ 
+			font-size:13px;
+			line-height:19px;
+			right: -11px;
+			margin-top:115%;position:absolute;display:block;font-style:italic;width:0;
+		}
+		.CO_HINH_ANH_VIEN .textThaiSonRight{right:-26px}
+		.textThaiSonRight .text{transform:rotate(-90deg);-webkit-transform:rotate(-90deg);white-space:nowrap}
+		.textThaiSonBottom{font-style:italic;text-align:center}
+
+		.KE_DONG_BEN_MUA .buyer .dottedLine {border-bottom:1px dotted;position:absolute}
+		.KE_DONG_BEN_BAN .seller .dottedLine {border-bottom:1px dotted;position:absolute}
+		.KE_DONG_BANG_HANG .table .dottedLine {border-bottom:1px dotted;position:absolute}
+		.infoContainer{width:100%;float:left}
+		.colLabel{position:relative}
+		.colVal{float:none;box-sizing:border-box;position:relative;z-index:-1}
+
+		.khoiThangHang .colLabel{width:170px}	
+		.THONG_TIN_KHONG_THANG_HANG .khoiThangHang .colLabel {width:90px}
+		.khoiThangHang .colVal, .THONG_TIN_KHONG_THANG_HANG .khoiThangHang .colVal{float:left;width:calc(100% - 100px)}	
+		.THONG_TIN_KHONG_THANG_HANG.CO_SONG_NGU .khoiThangHang .colLabel{width:200px}
+		.CO_SONG_NGU .khoiThangHang .colLabel{width:200px;}	
+		.CO_SONG_NGU .khoiThangHang .colVal{width:calc(100% - 220px)}
+		.THONG_TIN_KHONG_THANG_HANG .colLabel{display:inline;float:left}
+		.THONG_TIN_KHONG_THANG_HANG .colVal, .THONG_TIN_KHONG_THANG_HANG .seller .colVal, .THONG_TIN_KHONG_THANG_HANG .buyer .colVal{display:block;float:none}
+		.THONG_TIN_KHONG_THANG_HANG .colLabel{height:19.5px}
+
+		.BEN_BAN_THANG_HANG .seller .colVal{float:left}
+		.BEN_BAN_THANG_HANG .seller .colLabel{width: 120px}
+		.BEN_BAN_THANG_HANG .seller .colVal{width: calc(100% - 130px)}
+		.BEN_BAN_THANG_HANG.CO_SONG_NGU .seller .colLabel{width: 140px}
+		.BEN_BAN_THANG_HANG.CO_SONG_NGU .seller .colVal{width:calc(100% - 150px);float:left}
+		.BEN_BAN_THANG_HANG .seller .dottedLine{left:0!important}
+
+		.BEN_BAN_THANG_HANG .seller.khungSmall .colLabel{width:80px}
+		.BEN_BAN_THANG_HANG .seller.khungSmall .colVal{width: 100%;float: left}
+		.KHONG_SONG_NGU.BEN_BAN_THANG_HANG .seller.khungSmall .colVal{width: calc(100% - 95px)}
+		.BEN_BAN_THANG_HANG.CO_SONG_NGU .seller.khungSmall .colLabel{width:145px}
+		.BEN_BAN_THANG_HANG.CO_SONG_NGU .seller.khungSmall .colVal{width:calc(100% - 160px)}
+		.BEN_BAN_THANG_HANG.CO_SONG_NGU.KE_DONG_BEN_BAN .seller.khungSmall .colVal{width:calc(100% - 155px)}
+
+		.BEN_MUA_THANG_HANG .buyer .colVal{float:left} 
+		.BEN_MUA_THANG_HANG .buyer .colLabel{width:120px}
+		.BEN_MUA_THANG_HANG .buyer .colVal{width:calc(100% - 130px)}
+		.BEN_MUA_THANG_HANG.CO_SONG_NGU .buyer .colLabel{width:177px}
+		.BEN_MUA_THANG_HANG.CO_SONG_NGU .buyer .colVal{width:calc(100% - 187px);float:left}
+		.BEN_MUA_THANG_HANG .buyer .dottedLine{left:0!important}
+
+		.BEN_MUA_THANG_HANG .buyer.khungSmall .colLabel{width:125px}
+		.BEN_MUA_THANG_HANG .buyer.khungSmall .colVal{width:100%;float:left}
+		.KHONG_SONG_NGU.BEN_MUA_THANG_HANG .buyer.khungSmall .colVal{width:calc(100% - 135px)}
+		.BEN_MUA_THANG_HANG.CO_SONG_NGU .buyer.khungSmall .colLabel{width:145px}
+		.BEN_MUA_THANG_HANG.CO_SONG_NGU .buyer.khungSmall .colVal{width:calc(100% - 160px)}
+		.BEN_MUA_THANG_HANG.CO_SONG_NGU.KE_DONG_BEN_MUA .buyer.khungSmall .colVal{width:calc(100% - 155px)}
+
+		.dongKhongThangHang .colLabel, .dongKhongThangHang .colVal{width:auto!important}
+
+		.tableContainer{margin:0 auto 10px auto;width:calc(100% - 10px);border:1px solid;border-collapse:collapse}
+		.table{width:100%;border-spacing:0;border-collapse:}
+		.table tbody tr td.donghang{border-top:1px solid}
+		.table thead tr th{border-bottom:1px solid;border-left:1px solid}
+		.table tbody tr td{border-bottom:none; border-left:1px solid}
+		.table thead tr th:first-child, .table tbody tr td:first-child{border-left:none}
+		#headerTemp table td.infoTemp, .header table td.infoTemp{padding:2px 5px 5px 5px}
+		.BANG_KHONG_COT_MA .table:not(.table-vat) tr th:nth-child(2), .BANG_KHONG_COT_MA .table:not(.table-vat) tr td:nth-child(2) {display:none}
+		.BANG_KHONG_COT_TIEN_THUE .table:not(.table-vat) tr th:nth-child(8), .BANG_KHONG_COT_TIEN_THUE .table:not(.table-vat) tr td:nth-child(8) {display:none}
+		.BANG_KHONG_COT_CHIET_KHAU .table:not(.table-vat) tr th:nth-child(9), .BANG_KHONG_COT_CHIET_KHAU .table:not(.table-vat) tr td:nth-child(9) {display:none}
+		.BANG_KHONG_TI_GIA [data-style=txt_exchangeRateContainer] {display:none}
+
+		.BANG_CO_TRAN_VIEN .tableContainer{width: 100%}
+		.BANG_KHONG_CO_VIEN_NGOAI .tableContainer{border: none}
+		.BANG_CO_TRAN_VIEN.CO_VIEN_KE .tableContainer{border-left:none; border-right:none}
+		.BANG_CO_BO_TRON_GOC .tableContainer{border-radius:10px}
+
+		.BANG_CO_NGAN_HEADER_BODY_MO .table thead tr th{border-bottom-color: #dddddd}
+		.BANG_KHONG_CO_NGAN_HEADER_BODY .table thead tr th{border-bottom: none}
+
+		.BANG_KHONG_CO_KE_COT .table thead tr th, .BANG_KHONG_CO_KE_COT .table tbody tr td{border-left:none}
+		.BANG_CO_KE_DONG_MO .table tbody tr td.donghang {border-top: 1px dotted black}
+
+		.BANG_KHONG_CO_KE_DONG .table tbody tr td, .table tbody tr:first-child td.donghang {border-top: none}
+		.BANG_CO_KE_COT_MO .table thead tr th, .BANG_CO_KE_COT_MO .table tbody tr td{border-left-color:#dddddd}
+
+
+		.phanCachKhoi1Khoi2 #invoiceData > tr:first-child table{border-bottom: 1px solid}
+		.phanCachKhoi2Khoi3 #invoiceData > tr:nth-child(2) table{border-bottom: 1px solid}
+		.phanCachKhoi3Khoi4 #invoiceData > tr:nth-child(3) table{border-bottom: 1px solid}
+
+		#headerTemp td, .header td{padding:0}
+		[data-temp=Template_Code_Series_invoiceNumber], [data-temp=emptyTemp], [data-temp=TemplateLogo]{width:23%}
+		[data-temp=TemplateInvoiceInformation]{padding:5px 0!important}
+		.CO_SONG_NGU [data-temp=Template_Code_Series_invoiceNumber], .CO_SONG_NGU [data-temp=emptyTemp], .CO_SONG_NGU [data-temp=TemplateLogo]{width:28%}
+		[data-temp=TemplateLogo]{padding:0 5px!important}
+		[data-temp=Template_Code_Series_invoiceNumber]{padding-left:5px!important}
+
+		.TS_BEN_DUOI .textThaiSonRight, .TS_BEN_PHAI .textThaiSonBottom{display: none}
+		.TS_BEN_DUOI .textThaiSonBottom{display: block}
+		.text-bottom-page{
+			bottom:2px;
+			line-height: 16px;
+			font-size: 13px;
+			width:100%;text-align:center!important;padding-top:10px;
+		}
+		.MOT_TRANG .text-bottom-page{position:absolute}
+
+		.page{ 
+			page-break-inside:avoid;
+			page-break-after:always;
+			padding-top:20px;
+			padding-bottom:20px
+		}
+		.page-number{text-align:right}
+		.CO_HINH_ANH_VIEN .page-number{margin-right:-15px}
+
+		.CO_VIEN_KE .page-content{
+			border-width:2px;
+			border-style:solid;
+			border-color:rgb(0, 0, 0)
+		}
+		.CO_HINH_ANH_VIEN .header{padding-top:15px}
+
+		.clearBoth{clear:both}
+		.centerContainer{display:flex;justify-content:center;align-items:center}
+		.w02o{width:2%}
+		.w05o{width:5%}
+		.w10o{width:10%}
+		.w15o{width:15%}
+		.w20o{width:20%}
+		.w23o{width:23%}
+		.w25o{width:25%}
+		.w27o{width:27%}
+		.w30o{width:30%}
+		.w35o{width:35%}
+		.w40o{width:40%}
+		.w43o{width:43%}
+		.w45o{width:45%}
+		.w50o{width:50%}
+		.w55o{width:55%}
+		.w60o{width:60%}
+		.w65o{width:65%}
+		.w70o{width:70%}
+		.w75o{width:75%}
+		.w80o{width:80%}
+		.w85o{width:85%}
+		.w90o{width:90%}
+		.w95o{width:95%}
+		.w99o{width:99%}
+		.w100o{width:100%}
+
+		.col1  {width: 5%}
+		.col2  {width: 10%}
+		.col3  {width: 15%}
+		.col4  {width: 20%}
+		.col5  {width: 25%}
+		.col6  {width: 30%}
+		.col7  {width: 35%}
+		.col8  {width: 40%}
+		.col9  {width: 45%}
+		.col10 {width: 50%}
+		.col11 {width: 55%}
+		.col12 {width: 60%}
+		.col13 {width: 65%}
+		.col14 {width: 70%}
+		.col15 {width: 75%}
+		.col16 {width: 80%}
+		.col17 {width: 85%}
+		.col18 {width: 90%}
+		.col19 {width: 95%}
+		.col20 {width: 100%}
+
+		.dbl{display:block!important}
+		.dib{display:inline-block}
+		.fl{float:left!important} .fr{float:right!important}
+		.ml5{margin-left:5px} .mr5{margin-right:5px} .pl5{padding-left:5px} .pr5{padding-right:5px} .pl7{padding-left:7px} .pr7{padding-right:7px} .pr3{padding-right:5px} .pd0{padding:0}
+		[class*=col]:not(.colVal){float:left}
+		.text-left{text-align:left!important}
+		.text-right{text-align:right!important}
+		.text-center{text-align:center!important}
+		.colon{padding-right:3px}
+		.text-center .colon{float:none}
+		p{margin:0}
+		.text-left{text-align:left !important}
+		.text-right{text-align:right !important}
+		.text-center{text-align:center !important}
+		.borderTop{border-top: 1px solid !important}
+		.borderLeft{border-left: 1px solid !important}
+		.borderRight{border-right: 1px solid !important}
+		.borderBot{border-bottom: 1px solid !important}
+		.borderAll{border: 1px solid !important}
+		.phathanh{position: absolute;top: 500px;left:calc(50% - 125px);width: 250px;height: auto;background:none;transform:rotate(-45deg);-webkit-transform:rotate(-45deg);opacity:0.8}
+		.xoabo{font-size:20px;color:red;text-transform:uppercase;font-weight: 700}
+		.splitLine{white-space:pre-line}
+		.sub-info{display:inline}
+
+		.printFlag{margin-top:3px;line-height:18px;font-size:13px}
+		.printFlag .SONG_NGU{font-size:12px!important}
+		.HOA_DON_GOC .hoaDonChuyenDoi {display:none}
+		#tblSignature{width:100%;line-height:16px}
+		#tblSignature .signature{height:18px}
+		#tblSignature .tdChuyenDoi{height:63px}
+		#tblSignature .hasDirector{display:none}
+		#tblSignature .br{display:none}
+		#kyso{ 
+			line-height:14px;
+			font-size:10px;
+			max-width:225.71428571428572px;
+			margin:0 auto;border:solid 1px red;padding:3px;color:red;position:relative;z-index:1;text-align:left
+		}
+
+		#tblSignature .cot1, #tblSignature .cot4{display:none}
+		#tblSignature th:nth-child(2){width:50%}
+		#tblSignature .tdChuyenDoi{vertical-align:bottom}
+		#tblSignature .tdChuyenDoi .cot1{position:relative;min-height:62px}
+		#tblSignature .chuyenDoiContainer{position: absolute;width: 350px;left: 15px;text-align: left;bottom:0}
+		.CO_CKS_THU_TRUONG #tblSignature .cot4{display:block}
+		.CO_CKS_THU_TRUONG #tblSignature th:nth-child(2), .CO_CKS_THU_TRUONG #tblSignature th:nth-child(3), .CO_CKS_THU_TRUONG #tblSignature th:nth-child(4){width:33%}
+
+		.HOA_DON_CHUYEN_DOI .hoaDonChuyenDoi {display:block}
+		.HOA_DON_CHUYEN_DOI #tblSignature th:nth-child(1), .HOA_DON_CHUYEN_DOI #tblSignature th:nth-child(2){width:33.3%}
+		.HOA_DON_CHUYEN_DOI.CO_SONG_NGU #tblSignature th:nth-child(1){width:40%}
+		.HOA_DON_CHUYEN_DOI.CO_SONG_NGU #tblSignature th:nth-child(2){width:25%}
+		.HOA_DON_CHUYEN_DOI .hoaDonGoc {display:none;}
+		.HOA_DON_CHUYEN_DOI #tblSignature .cot1{display:block}
+		.HOA_DON_CHUYEN_DOI.CO_CKS_THU_TRUONG #tblSignature th:nth-child(1), .HOA_DON_CHUYEN_DOI.CO_CKS_THU_TRUONG #tblSignature th:nth-child(4){width:28%}
+		.HOA_DON_CHUYEN_DOI.CO_CKS_THU_TRUONG #tblSignature th:nth-child(2), .HOA_DON_CHUYEN_DOI.CO_CKS_THU_TRUONG #tblSignature th:nth-child(3){width:22%}
+		.CO_CKS_THU_TRUONG #tblSignature .hasDirector{display:block}
+		.CO_CKS_THU_TRUONG #tblSignature .noDirector{display:none}
+		.CO_CKS_THU_TRUONG.HOA_DON_CHUYEN_DOI.CO_SONG_NGU #tblSignature .br {display:block}
+		.CO_CKS_THU_TRUONG #tblSignature #kysoContainer{float:right}
+		.HOA_DON_CHUYEN_DOI.AN_CHU_KY_SO #kysoContainer {display:none}
+
+		.NOT_SIGN_NOTE .signNote{display:none}
+		.NOT_SIGN_NOTE #tblSignature .signature{height:62px}
+		.HOA_DON_CHUYEN_DOI .signNote{display:table-row}
+			
+		.readAmountInWords{font-weight:;font-size:15px}
+		[page-size="A5"] [data-temp=Template_Code_Series_invoiceNumber], [page-size="A5"] [data-temp=emptyTemp], [page-size="A5"] [data-temp=TemplateLogo]{width:25%}
+		.CO_SONG_NGU[page-size="A5"] [data-temp=Template_Code_Series_invoiceNumber], .CO_SONG_NGU[page-size="A5"] [data-temp=emptyTemp], .CO_SONG_NGU[page-size="A5"] [data-temp=TemplateLogo]{width:30%}
+		[page-size="A5"] .tableKhoi3{margin-bottom:0}
+		.BEN_MUA_THANG_HANG[page-size="A5"] .buyer .colLabel, .BEN_BAN_THANG_HANG[page-size="A5"] .seller .colLabel{width:95px}
+		.BEN_MUA_THANG_HANG[page-size="A5"] .buyer .colVal, .BEN_BAN_THANG_HANG[page-size="A5"] .seller .colVal{width: calc(100% - 105px)}
+		.BEN_MUA_THANG_HANG.CO_SONG_NGU[page-size="A5"] .buyer .colLabel{width:175px}
+		.BEN_MUA_THANG_HANG.CO_SONG_NGU[page-size="A5"] .buyer .colVal{width:calc(100% - 185px)}
+		.BEN_BAN_THANG_HANG.CO_SONG_NGU[page-size="A5"] .seller .colLabel{width:110px}
+		.BEN_BAN_THANG_HANG.CO_SONG_NGU[page-size="A5"] .seller .colVal{width:calc(100% - 120px)}
+		</style>
+    <style>
+			.imgxoabo {width: 400px; height: auto; position: absolute; z-index: -2; top: 320px; left: 180px;}
+		</style><script>
+			function loadData() 
+			{
+				initDongKe(); 
+				var pageContainer = document.getElementsByClassName('container')[0];
+				var lineHeight = parseInt(pageContainer.getAttribute('data-line-height')); 
+				var defaultRows = pageContainer.getAttribute('data-default-rows'); 
+				var summaryList = document.getElementById("invoiceItems").getElementsByClassName("summary"); 	
+				var summaryHeight = 0; for(var i = 0; i < summaryList.length; i++) summaryHeight += summaryList[i].offsetHeight;
+				var emptyRowHTML = '<td class="text-center donghang">&#160;</td>\
+														<td class="donghang"></td>\
+														<td class="donghang"></td>\
+														<td class="donghang"></td>\
+														<td class="donghang"></td>\
+														<td class="donghang"></td>\
+														<td class="donghang"></td>\
+														<td class="donghang"></td>\
+														<td class="donghang"></td>';
+														
+				if(document.body.classList.contains('NHIEU_TRANG'))
+				{
+					//Tính maxContentHeight
+					var multiPageContainer = document.getElementById("multi-page");
+					var sizeAnhVien = document.body.classList.contains('CO_HINH_ANH_VIEN') ? parseFloat(pageContainer.getAttribute('data-size-vien-anh')) : 0;
+					var borderPageW = document.body.classList.contains('CO_VIEN_KE') ? parseFloat(pageContainer.getAttribute('data-border-width')) : 0;
+					var maxContentH = parseFloat(pageContainer.getAttribute('data-page-size-y'))
+							- parseFloat(pageContainer.getAttribute('data-top'))
+							- parseFloat(pageContainer.getAttribute('data-bottom')) 
+							- lineHeight - 2 * sizeAnhVien - 2 * borderPageW;
+							
+					// chuẩn bị phân trang
+					var header = document.getElementById("headerTemp");
+					var itemList = document.getElementById("invoiceItems").getElementsByClassName("item"); 
+					var cloneBangHang = createElement('div', 'content', document.getElementById('invoiceItems').innerHTML);
+					cloneBangHang.getElementsByTagName('tbody')[0].innerHTML = '';
+					var maxRowPerPage = 0; maxColTable = 6; beginPage = 1; currPage = beginPage; endPage = 0;
+					var itemCount = (currPage - 1) * maxRowPerPage; 
+					var maxTbodyH = maxContentH - header.offsetHeight;			
+					var pageHTML = "<div class='page-content'>\
+								<div class='background'>" + document.getElementsByClassName("background")[0].innerHTML + "</div>\
+								<div class='header'>"+ header.innerHTML + "</div>\
+								<div class='content'>"+ cloneBangHang.innerHTML + "</div>\
+							</div>\
+							<div class='page-number'></div>";
+					do{
+						// Tạo trang
+						var page = createElement('div', 'page', pageHTML);
+						page.setAttribute('id', 'page' + currPage);
+						multiPageContainer.appendChild(page);
+						var currPageContent = page.getElementsByClassName('page-content')[0];	
+						var content = currPageContent.getElementsByClassName('content')[0];
+						var tbody = content.getElementsByTagName('tbody')[0];
+						// add dòng hàng
+						if(maxRowPerPage === 0){
+							//Hóa đơn ko quy định số dòng 1 trang
+							while(itemCount < itemList.length){
+								tbody.appendChild(createElement('tr', itemList[itemCount].className, itemList[itemCount].innerHTML));
+								itemCount++;
+								if(currPageContent.offsetHeight > maxContentH){
+									tbody.removeChild(tbody.lastElementChild);
+									itemCount--;
+									break;
+								}
+							}
+						} 
+						else { 
+							//Hóa đơn quy định số dòng 1 trang		
+							var beginItem = (currPage - 1) * maxRowPerPage; endItem = currPage * maxRowPerPage < itemList.length ? currPage * maxRowPerPage : itemList.length;
+							for(var i = beginItem ; i < endItem; i++){
+								tbody.appendChild(createElement('tr', itemList[itemCount].className, itemList[i].innerHTML));
+								itemCount++;
+							}
+						}
+						currPage++;
+					} while(endPage !== 0 && currPage <= endPage || itemCount < itemList.length);
+					
+					currPage --;
+					var footer = document.getElementById("footerTemp");
+					var lastPageContent = document.getElementsByClassName('page-content')[currPage - 1];
+					var lastContent = lastPageContent.getElementsByClassName('content')[0];
+					var lastTbody = lastContent.getElementsByTagName('tbody')[0];
+					
+					//add dòng trống
+					while(currPage === 1){
+						lastTbody.appendChild(createElement('tr', 'dummy-item-js', emptyRowHTML));		
+						if(lastTbody.offsetHeight > defaultRows * (lineHeight + 3)){ //số dòng * height 1 dòng
+							if(lastTbody.getElementsByClassName('dummy-item-js').length)
+								lastTbody.removeChild(lastTbody.getElementsByClassName('dummy-item-js')[0]);
+							break;
+						}
+					}
+						
+					//add dòng summary	
+					for(var i = 0; i < summaryList.length; i++){
+						lastTbody.appendChild(createElement('tr', summaryList[i].className, summaryList[i].innerHTML))
+					}
+					
+					if(header.offsetHeight + lastContent.offsetHeight + footer.offsetHeight > maxContentH)
+					{
+						if(currPage === 1 && document.getElementsByClassName('phathanh').length)
+							alert('Mẫu phát hành dài quá 1 trang. Vui lòng chỉnh cỡ chữ hoặc độ dãn dòng bé hơn');
+							
+						//Xóa dòng summary vừa thêm ở trên
+						while(lastTbody.getElementsByClassName('summary').length > 0)
+							lastTbody.removeChild(lastTbody.getElementsByClassName('summary')[0]);
+							
+						//add dòng trống
+						while(true){
+							lastTbody.appendChild(createElement('tr', 'dummy-item-js', emptyRowHTML));		
+							if(header.offsetHeight + lastContent.offsetHeight > maxContentH){
+								lastTbody.removeChild(lastTbody.lastElementChild);
+								break;
+							}
+						}
+						// Tạo thêm 1 trang mới
+						currPage ++;
+						var newPage = createElement('div', 'page', pageHTML);
+						multiPageContainer.appendChild(newPage);
+						newPage.setAttribute('id', 'page' + currPage);
+						var newPageContent = newPage.getElementsByClassName('page-content')[0];	
+						lastPageContent = newPageContent;
+						lastContent = lastPageContent.getElementsByClassName('content')[0];
+						lastTbody = lastContent.getElementsByTagName('tbody')[0];
+						// add summary		
+						for(var i = 0; i < summaryList.length; i++){
+							lastTbody.appendChild(createElement('tr', summaryList[i].className, summaryList[i].innerHTML))
+						}
+					} 
+					
+					lastPageContent.appendChild(createElement('div','footer', footer.innerHTML));	
+					if(currPage === 1) {
+						var textBottom = lastPageContent.getElementsByClassName('text-bottom-page')[0];
+						textBottom.style.position = 'absolute';
+						textBottom.style.bottom = sizeAnhVien + 'px';
+						lastPageContent.style.position = 'relative';
+						lastPageContent.style.height = maxContentH + 'px';
+					} else {
+						lastPageContent.style.height = 'auto';
+						lastPageContent.style.height = lastPageContent.offsetHeight + sizeAnhVien + 'px';
+					}
+
+					// Đánh số trang
+					var pageNumbers = document.getElementsByClassName('page-number');
+					for(var i = 0; i < pageNumbers.length; i++) {
+						if(i == 0)
+							pageNumbers[i].textContent = "Trang 1/" + pageNumbers.length;
+						else
+							pageNumbers[i].textContent = "tiep theo trang truoc - trang " + (i + 1) + "/" + pageNumbers.length;
+					}
+					
+					if(lastPageContent.offsetHeight < maxContentH - footer.offsetHeight)
+						lastPageContent.getElementsByClassName('textThaiSonRight')[0].style.bottom = parseFloat(pageContainer.getAttribute('data-bottom')) + lineHeight + 'px';	
+					lastPageContent.getElementsByClassName('anhVienHoaDon')[0].style.height = lastPageContent.offsetHeight + 'px';
+					document.getElementById('invoice-data').style.display = 'none';
+				}
+				else{
+					var tbody = document.getElementById('invoiceItems').getElementsByTagName('tbody')[0];
+					var lastItem = tbody.getElementsByClassName('item')[tbody.getElementsByClassName('item').length - 1];
+					while(true){
+						insertAfter(lastItem, createElement('tr', 'dummy-item-js', emptyRowHTML));		
+						if(tbody.offsetHeight > defaultRows * (lineHeight + 3) + summaryHeight){
+							if(tbody.getElementsByClassName('dummy-item-js').length)
+								tbody.removeChild(tbody.getElementsByClassName('dummy-item-js')[0]);
+							break;
+						}
+					}
+					
+					if(document.getElementById("headerTemp").offsetHeight + document.getElementById("invoiceItems").offsetHeight 
+						+ document.getElementById("footerTemp").offsetHeight + document.getElementsByClassName("text-bottom-page")[0].offsetHeight
+						> parseFloat(pageContainer.getAttribute('data-page-size-y'))){
+							pageContainer.style.height = 'auto';
+							document.getElementById("invoice-data").style.height = 'auto';
+					}
+				}
+			}
+
+			function drawDongKe(colLabel){if(colLabel.getAttribute('onkeyup')) {
+					try {
+						var currLineHeight = parseFloat(window.getComputedStyle(colLabel,null).getPropertyValue('line-height')),
+						currFontSize = parseFloat(window.getComputedStyle(colLabel,null).getPropertyValue('font-size')),
+						isBenBanThangHang = document.body.classList.contains('BEN_BAN_THANG_HANG'),
+						isBenMuaThangHang = document.body.classList.contains('BEN_MUA_THANG_HANG'),
+						isRowBenBan = colLabel.parentNode.parentNode.classList.contains('seller'),
+						isRowBenMua = colLabel.parentNode.parentNode.classList.contains('buyer'),				
+						dauHaiCham = colLabel.nextElementSibling,
+						colVal = dauHaiCham.nextElementSibling,			
+						sumWidth = colLabel.parentNode.offsetWidth,
+						sumHeight = colLabel.offsetHeight > colVal.offsetHeight? colLabel.offsetHeight : colVal.offsetHeight,
+						currListDotLine = colVal.getElementsByClassName('dottedLineContainer')[0].children,
+						firstLine = currListDotLine.item(0),
+						lastLine = firstLine.parentNode.lastElementChild,	
+						topOfFirstLine	= currLineHeight/2 + currFontSize/2,				
+						lastLineIndex = currListDotLine.length - 1;
+						if(sumHeight == 0 || sumHeight < currLineHeight) sumHeight = currLineHeight;		
+						
+						while(currListDotLine.length * currLineHeight < sumHeight){	
+							var newDotLine = document.createElement("SPAN");
+									newDotLine.className = "dottedLine styleChange";
+									newDotLine.setAttribute("data-style",  firstLine.getAttribute("data-style") + (lastLineIndex + 1));				
+							insertAfter(lastLine, newDotLine);
+							lastLine = firstLine.parentNode.lastElementChild;
+							lastLineIndex++;
+						}
+						
+						for(var i = 0; i < currListDotLine.length; i++){
+							styleLine = '';
+							if(i == 0){
+								styleLine += "top:"+ topOfFirstLine +"px;";
+								styleLine += "width:"+ (colLabel.offsetWidth === sumWidth ? 0 : (sumWidth -  colLabel.offsetWidth - dauHaiCham.offsetWidth)) + "px;"; 
+								styleLine += "left:" + (colLabel.offsetWidth + dauHaiCham.offsetWidth) + "px;";
+							} else {
+								var topValue = topOfFirstLine + currLineHeight * i;
+								styleLine += "left:0;";
+								styleLine += "top:" +  topValue + "px;";
+								if(isRowBenBan && isBenBanThangHang || isRowBenMua && isBenMuaThangHang || isRowBenMua && isRowBenBan)
+									styleLine += "width:" + (sumWidth -  colLabel.offsetWidth - dauHaiCham.offsetWidth) + "px;";
+								else styleLine += "width:100%;";
+							}
+							currListDotLine.item(i).setAttribute('style', styleLine);
+						}
+						
+						while(lastLine.offsetTop > sumHeight){
+							lastLine.parentNode.removeChild(lastLine);
+							lastLine = firstLine.parentNode.lastElementChild;
+						}
+					}catch(ex){
+						console.log(colLabel);
+						console.log(ex);
+					}					
+				}
+			}
+
+			function createElement(nodeName, className, innerHTML){var element = document.createElement(nodeName);element.innerHTML = innerHTML;element.className = className;return element;}
+			function initDongKe(){var colLabel = document.getElementsByClassName('colLabel'); for(var i = colLabel.length - 1; i >= 0; i--){drawDongKe(colLabel[i]);}}
+			function insertAfter(target, newNodeAfter){target.parentNode.insertBefore(newNodeAfter, target.nextSibling);}
+				</script></head>
+  <body id="bodyHoaDon" onload="loadData()" version="2.0.0" page-size="A4" thong-tu="78" class="CO_VIEN_KE  
+					KHONG_CO_HINH_ANH_VIEN  
+					CO_SONG_NGU  
+					CO_TRA_CUU  
+					BANG_CO_TRAN_VIEN  
+					BANG_CO_VIEN_NGOAI  
+					BANG_KHONG_BO_TRON_GOC  
+					  
+					BANG_CO_KE_DONG_MO  
+					  
+					BEN_BAN_THANG_HANG BEN_MUA_THANG_HANG  
+					CO_HIEN_LOGO  
+					KHONG_NEN_LOGO  
+					KHONG_NEN_HOA_VAN  
+					TS_BEN_PHAI   
+					KE_DONG_BEN_MUA KE_DONG_BEN_BAN KE_DONG_BANG_HANG  
+					phanCachKhoi1Khoi2 phanCachKhoi2Khoi3    
+					NHIEU_TRANG  
+					HOA_DON_GOC  
+					  
+					BANG_CO_COT_MA  
+					BANG_CO_COT_CHIET_KHAU  
+					BANG_CO_COT_TIEN_THUE  
+					BANG_KHONG_TI_GIA  
+					  
+					  
+				">
+    <div class="container" style="
+						font-family:&quot;Time New Roman&quot;;
+						color:rgb(0, 0, 0);
+						line-height:20px;
+					" data-page-size-x="790" data-page-size-y="1116" data-border-style="solid" data-border-width="2" data-size-vien-anh="15" data-top="20" data-right="20" data-bottom="20" data-left="20" data-line-height="20" data-default-rows="10">
+      <div id="multi-page"><div class="page" id="page1"><div class="page-content" style="position: relative; height: 1052px;">								<div class="background">
+          <div class="textThaiSonRight">
+            <div class="text">(Xuất bởi phần mềm EInvoice, Công ty TNHH Phát triển công nghệ Thái Sơn  - MST: 0101300842 - www.einvoice.vn)</div>
+          </div>
+          <div id="khungNenLogo" class="khungNenLogo draggable" style="position:relative;z-index:-2;"><img id="nenLogo" data-src="anhNenLogo" class="resizable logo nenLogo" data-style="styleNenLogo" src="https://view-hddt.cps.onl/Viewer/HoaDonViewer.aspx?mhd=0724ea09-f2de-4d20-b2ff-3cbde81052d9" style="opacity:0.5;position:absolute;top:450px;left:calc(50% - 175px);width:350px"></div>
+          <div id="khungNenHoaVan" class="khungNenHoaVan draggable" style="position:relative;z-index:-3;"><img id="anhNenHoaVan" data-src="anhHoaVan" class="anhNenHoaVan resizable" data-style="styleNenHoaVan" data-ma-anh="" src="https://view-hddt.cps.onl/Viewer/HoaDonViewer.aspx?mhd=0724ea09-f2de-4d20-b2ff-3cbde81052d9" style="opacity:0.2;position:absolute;width:690px;top:215px;left:calc(50% - 345px)"></div><img id="anhVienHoaDon" class="anhVienHoaDon" data-src="anhVien" src="https://view-hddt.cps.onl/Viewer/HoaDonViewer.aspx?mhd=0724ea09-f2de-4d20-b2ff-3cbde81052d9" style="height: 1056px;"></div>								<div class="header">
+          <table class="w100o">
+            <tbody id="invoiceData" class="sortable">
+              <tr data-temp="tableKhoi1" class="">
+                <td>
+                  <table class="tableKhoi1">
+                    <tbody><tr id="trKhoi1" class="sortable">
+                      <td data-temp="TemplateLogo" class="">
+                        <div id="khungLogo" class="khungLogo draggable" style="position: relative;"><img data-src="anhLogo" id="anhLogo" data-style="styleLogo" reduced="" width="197.49098205566406" class="
+          logo resizable
+				" src="data:image/jpeg;base64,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" style="height: auto; margin: 3px 0px; resize: none; position: relative; zoom: 1; display: block; width: 197.491px; top: 0px; left: 0px;"></div>
+                      </td>
+                      <td class="text-center" data-temp="TemplateInvoiceInformation">
+                        <div class="invoiceNameContainer" data-style="txt_invoiceName">
+                          <div class="invName styleChange editable" data-style="txt-inv-name" data-label="txt-inv-name">HÓA ĐƠN GIÁ TRỊ GIA TĂNG</div>
+                          <div class="SONG_NGU invNameSN styleChange onlyChangeStyle" style="font-style:; font-weight: normal; font-size: " data-style="txt_invoiceName_SN">VAT INVOICE</div>
+                          <div class="customInvName styleChange editable" data-label="customInvName" data-style="customInvName" data-val="customInvName"></div>
+                          <div class="invNameDetail editable styleChange" data-label="invNameDetail" data-style="invNameDetail"></div>
+                          <div class="SONG_NGU invNameDetailSN editable styleChange" data-label="invNameDetailSN" data-style="invNameDetailSN"></div>
+                        </div>
+                        <div class="issuedDate-printFlag">
+                          <div class="printFlag">
+                            <div class="hoaDonChuyenDoi"><span class="styleChange editable fixFont" style="font-style:italic;" data-style="txt_HDCD" data-label="txt_HDCD">(HÓA ĐƠN CHUYỂN ĐỔI TỪ HÓA ĐƠN ĐIỆN TỬ)</span><span class="styleChange editable SONG_NGU fixFont dbl" style="font-style:italic;" data-style="txt_HDCD_SN" data-label="txt_HDCD_SN">(TRANSFORM INVOICE FROM E-INVOICE)</span></div>
+                            <div class="hoaDonGoc">&nbsp;
+					</div>
+                          </div>
+                          <div class="issuedDate"><span>Ngày</span><i class="SONG_NGU pd0">(Date)</i><span class="pl7 pr7" style="font-weight: bold;">21</span><span>tháng</span><i class="SONG_NGU pd0">(month)</i><span class="pl7 pr7" style="font-weight: bold;">12</span><span>năm</span><i class="SONG_NGU pd0">(year)</i><span class="pl7 pr7" style="font-weight: bold;">2024</span></div>
+                        </div>
+                      </td>
+                      <td data-temp="Template_Code_Series_invoiceNumber" class="">
+                        <div class="infoGroup">
+                          <div class="infoContainer" data-style="txt_invoiceSeriesContainer"><span class="editable styleChange" data-style="txt_invoiceSeries" data-label="txt_invoiceSeries">Ký hiệu</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_invoiceSeries_SN" data-label="txt_invoiceSeries_SN">(Serial)</span><span class="pr3">:</span><span style="font-weight:bold;" data-val="txt_invoiceSeries">1C24THT</span></div>
+                          <div class="infoContainer" data-style="txt_invoiceNumberContainer"><span class="editable styleChange" data-style="txt_invoiceNumber" data-label="txt_invoiceNumber">Số</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_invoiceNumber_SN" data-label="txt_invoiceNumber_SN">(No.)</span><span class="pr3">:</span><span class="eivNumber" data-val="txt_invoiceNumber">1097253</span></div>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td colspan="3" style="text-align:center;padding-bottom:3px;"><span class="editable" data-style="txt-maHoaDon" data-label="txt-maHoaDon">Mã của CQT: </span>&nbsp;00670020E2B6B149A3A135183C272E78CF</td>
+                    </tr>
+                  </tbody></table>
+                </td>
+              </tr>
+              <tr data-temp="tableKhoi2" class="">
+                <td>
+                  <table class="tableKhoi2">
+                    <tbody><tr id="trKhoi2">
+                      <td class="infoTemp" data-temp="TemplateSeller">
+                        <div class="infoGroup seller" data-group="seller">
+                          <div class="infoContainer" data-style="txt_sellerDisplayNameContainer">
+                            <div class="colLabel"><span class="editable styleChange" data-style="txt_sellerDisplayName" data-label="txt_sellerDisplayName">Đơn vị bán hàng</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_sellerDisplayName_SN" data-label="txt_sellerDisplayName_SN">(Seller)</span></div><span class="colon">:</span><div class="colVal"><span class="styleChange onlyChangeStyle" style="font-weight:bold;" data-style="sellerLegalNameStyle" data-val="txt_sellerLegalName">Công ty TNHH Thương Mại Tổng hợp HTV</span></div>
+                          </div>
+                          <div class="infoContainer" data-style="txt_sellerTaxCodeContainer">
+                            <div class="colLabel"><span class="editable styleChange" data-style="txt_sellerTaxCode" data-label="txt_sellerTaxCode">Mã số thuế</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_sellerTaxCode_SN" data-label="txt_sellerTaxCode_SN">(VAT code)</span></div><span class="colon">:</span><div class="colVal"><span class="maSoThue" style="font-weight:bold;" data-val="txt_sellerTaxCode">0108075931</span></div>
+                          </div>
+                          <div class="infoContainer" data-style="txt_sellerAddressLineContainer">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_sellerAddressLine" data-label="txt_sellerAddressLine">Địa chỉ</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_sellerAddressLine_SN" data-label="txt_sellerAddressLine_SN">(Address)</span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_sellerAddressLine">Số 543 Đường Nguyễn Trãi - Phường Thanh Xuân Nam - Quận Thanh Xuân - TP Hà Nội - Việt Nam</span><div class="dottedLineContainer" data-line="sellerAddress_Line"><span class="dottedLine styleChange" data-style="sellerAddress_Line" style="top:17px;width:569px;left:147px;"></span><span class="dottedLine styleChange" data-style="sellerAddress_Line1" style="left:0;top:37px;width:569px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer sys extension styleChange" style="display:none;" data-style="txt_sellerWebsiteContainer" data-type="4">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_sellerWebsite" data-label="txt_sellerWebsite">Website</span><span class="SONG_NGU editable styleChange" style="font-style:italic;padding-left:0;" data-style="txt_sellerWebsite_SN" data-label="txt_sellerWebsite_SN"></span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_sellerWebsite"></span><div class="dottedLineContainer" data-line="sellerWebsite_Line"><span class="dottedLine styleChange" data-style="sellerWebsite_Line" style="top:17px;width:0px;left:0px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer styleChange" style="width:100%;" data-style="txt_sellerPhoneNumberContainer" data-type="4">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_sellerPhoneNumber" data-label="txt_sellerPhoneNumber">Điện thoại</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_sellerPhoneNumber_SN" data-label="txt_sellerPhoneNumber_SN">(Tel)</span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_sellerPhoneNumber">18002044</span><div class="dottedLineContainer" data-line="sellerPhoneNumber_Line"><span class="dottedLine styleChange" data-style="sellerPhoneNumber_Line" style="top:17px;width:569px;left:147px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer styleChange dongKhongThangHang" style="width:50%; display: none;" data-style="txt_sellerFaxNumberContainer" data-type="4">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_sellerFaxNumber" data-label="txt_sellerFaxNumber">Fax</span><span class="SONG_NGU editable styleChange" style="font-style:italic;padding-left:0;" data-style="txt_sellerFaxNumber_SN" data-label="txt_sellerFaxNumber_SN"></span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_sellerFaxNumber"></span><div class="dottedLineContainer" data-line="sellerFaxNumber_Line"><span class="dottedLine styleChange" data-style="sellerFaxNumber_Line" style="top:17px;width:0px;left:0px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer styleChange" data-style="txt_sellerBankAccountContainer" data-type="4">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_sellerBankAccount" data-label="txt_sellerBankAccount">Số tài khoản</span><span><i class="SONG_NGU editable styleChange" data-style="txt_sellerBankAccount_SN" data-label="txt_sellerBankAccount_SN">(A/C No.)</i></span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_sellerBankAccount"></span><div class="dottedLineContainer" data-line="sellerBank_Line"><span class="dottedLine styleChange" data-style="sellerBank_Line" style="top:17px;width:569px;left:147px;"></span></div>
+                            </div>
+                          </div>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody></table>
+                </td>
+              </tr>
+              <tr data-temp="tableKhoi3" class="">
+                <td>
+                  <table class="tableKhoi3">
+                    <tbody><tr>
+                      <td class="infoTemp" data-temp="TemplateBuyer">
+                        <div class="infoGroup buyer" data-group="buyer">
+                          <div class="infoContainer" data-style="txt_buyerDisplayNameContainer">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_buyerDisplayName" data-label="txt_buyerDisplayName">Họ tên người mua hàng</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_buyerDisplayName_SN" data-label="txt_buyerDisplayName_SN">(Buyer)</span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_buyerDisplayName">.</span><div class="dottedLineContainer" data-line="buyerDisplayName_Line"><span class="dottedLine styleChange" data-style="buyerDisplayName_Line" style="top:17px;width:532px;left:184px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer" data-style="txt_buyerLegalNameContainer">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_buyerLegalName" data-label="txt_buyerLegalName">Tên đơn vị</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_buyerLegalName_SN" data-label="txt_buyerLegalName_SN">(Company's name)</span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_buyerLegalName">CÔNG TY TNHH TIN HỌC NHẤT NAM</span><div class="dottedLineContainer" data-line="buyerLegalName_Line"><span class="dottedLine styleChange" data-style="buyerLegalName_Line" style="top:17px;width:532px;left:184px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer" data-style="txt_buyerTaxCodeContainer" style="width:55%;">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_buyerTaxCode" data-label="txt_buyerTaxCode">Mã số thuế</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_buyerTaxCode_SN" data-label="txt_buyerTaxCode_SN">(Tax code)</span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_buyerTaxCode">0102775246</span><div class="dottedLineContainer" data-line="buyerTaxCode_Line"><span class="dottedLine styleChange" data-style="buyerTaxCode_Line" style="top:17px;width:210px;left:184px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer sys extension styleChange dongKhongThangHang" style="width:45%;" data-style="txt_paymentMethodNameContainer" data-type="4">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_paymentMethodName" data-label="txt_paymentMethodName">Hình thức thanh toán</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_paymentMethodName_SN" data-label="txt_paymentMethodName_SN">(Payment method)</span></div><span class="colon">:</span><div class="colVal"><span data-val="Hình thức thanh toán" data-path="paymentMethodName">TM, CK</span><div class="dottedLineContainer" data-line="paymentMethodName_Line"><span class="dottedLine styleChange" data-style="paymentMethodName_Line" style="top:17px;width:98px;left:224px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer" data-style="txt_buyerAddressLineContainer">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_buyerAddressLine" data-label="txt_buyerAddressLine">Địa chỉ</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_buyerAddressLine_SN" data-label="txt_buyerAddressLine_SN">(Address)</span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_buyerAddressLine">Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam</span><div class="dottedLineContainer" data-line="buyerAddress_Line"><span class="dottedLine styleChange" data-style="buyerAddress_Line" style="top:17px;width:532px;left:184px;"></span><span class="dottedLine styleChange" data-style="buyerAddress_Line1" style="left:0;top:37px;width:532px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer sys extension styleChange" style="width:50%; display: none;" data-style="txt_currencyCodeContainer" data-type="4">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_currencyCode" data-label="txt_currencyCode">Đồng tiền thanh toán</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_currencyCode_SN" data-label="txt_currencyCode_SN">(Currency)</span></div><span class="colon">:</span><div class="colVal"><span data-val="Đồng tiền thanh toán" data-path="currencyCode">VND</span><div class="dottedLineContainer" data-line="currencyCode_Line"><span class="dottedLine styleChange" data-style="currencyCode_Line" style="top:17px;width:0px;left:0px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer sys extension styleChange" data-style="txt_buyerBankAccountContainer" style="width:100%; display: none;" data-type="4">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_buyerBankAccount" data-label="txt_buyerBankAccount">Số tài khoản</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_buyerBankAccount_SN" data-label="txt_buyerBankAccount_SN">(A/C No.)</span></div><span class="colon">:</span><div class="colVal"><span data-val="Số tài khoản" data-path="buyerBankAccount"></span><div class="dottedLineContainer" data-line="buyerBankAccount_Line"><span class="dottedLine styleChange" data-style="buyerBankAccount_Line" style="top:17px;width:0px;left:0px;"></span></div>
+                            </div>
+                          </div>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="col20" style="padding:0 5px 5px"></div>
+                      </td>
+                    </tr>
+                  </tbody></table>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>								<div class="content">
+          <div class="tableContainer">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th style="width:25px" class="styleChange" data-style="colSTTContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colSTT" data-style="colSTT">STT</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colSTT_SN" data-style="colSTT_SN">(No.)</span></th>
+                  <th style="width:190px" class="styleChange" data-style="colTenHangContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colTenHang" data-style="colTenHang">Tên hàng hóa, dịch vụ</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colTenHang_SN" data-style="colTenHang_SN">(Description)</span></th>
+                  <th style="width:60px" class="styleChange" data-style="colDVTContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colDTV" data-style="colDTV">Đơn vị tính</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colDVT_SN" data-style="colDVT_SN">(Unit)</span></th>
+                  <th style="width:50px" class="styleChange" data-style="colSLContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colSL" data-style="colSL">Số lượng</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic; font-size: 12.5px;" data-label="colSL_SN" data-style="colSL_SN">(Quantity)</span></th>
+                  <th style="width:90px" class="styleChange" data-style="colDonGiaContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colDonGia" data-style="colDonGia">Đơn giá</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colDonGia_SN" data-style="colDonGia_SN">(Unit price)</span></th>
+                  <th style="width:110px" class="styleChange" data-style="colThanhTienContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colThanhTien" data-style="colThanhTien">Thành tiền (Chưa thuế GTGT)</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colThanhTien_SN" data-style="colThanhTien_SN">(Amount not VAT)</span></th>
+                  <th style="width:55px" class="styleChange" data-style="colTSContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colTS" data-style="colTS">TS GTGT</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colTS_SN" data-style="colTS_SN">(VAT rate)</span></th>
+                  <th style="width:90px" class="styleChange" data-style="colTienThueContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colTienThue" data-style="colTienThue">Tiền thuế</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colTienThue_SN" data-style="colTienThue_SN">(VAT)</span></th>
+                  <th style="width:135px" class="styleChange" data-style="colThanhTienContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colThanhTien" data-style="colThanhTien">Thành tiền (Gồm thuế GTGT)</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colThanhTien_SN" data-style="colThanhTien_SN">(Amount)</span></th>
+                </tr>
+              </thead>
+              <tbody><tr class="item">
+                  <td class="text-center donghang">1</td>
+                  <td class="donghang " style="min-width:190px; max-width: 190px; word-wrap: break-word">Tai nghe Apple AirPods 4 with Active Noise Cancellation, 1YWTY_MXP93ZP/A- FDWY6QQJ52<br></td>
+                  <td class="text-center donghang">Cái</td>
+                  <td class="text-right donghang">1</td>
+                  <td class="text-right donghang">4.047.273</td>
+                  <td class="text-right donghang" style="width: 110px;">4.047.273</td>
+                  <td class="text-right donghang">10%</td>
+                  <td class="text-right donghang">404.727</td>
+                  <td class="text-right donghang" style="width: 130px;">4.452.000</td>
+                </tr><tr class="dummy-item-js"><td class="text-center donghang">&nbsp;</td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td></tr><tr class="dummy-item-js"><td class="text-center donghang">&nbsp;</td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td></tr><tr class="dummy-item-js"><td class="text-center donghang">&nbsp;</td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td></tr><tr class="dummy-item-js"><td class="text-center donghang">&nbsp;</td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td></tr><tr class="dummy-item-js"><td class="text-center donghang">&nbsp;</td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td></tr><tr class="dummy-item-js"><td class="text-center donghang">&nbsp;</td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td>														<td class="donghang"></td></tr><tr class="summary">
+                  <td class="borderTop" colspan="5" style="display: table-cell">
+                    <div class="infoContainer w99o" data-style="txt_totalContainer">
+                      <div class="text-right"><span class="editable styleChange" data-style="txt_total" data-label="txt_total">Cộng tiền hàng</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_total_SN" data-label="txt_total_SN">(Total amount)</span>:
+								</div>
+                    </div>
+                  </td>
+                  <td class="borderTop text-right" colspan="" style="display: table-cell;">4.047.273</td>
+                  <td class="borderTop text-right" colspan="" style="display: table-cell;"></td>
+                  <td class="borderTop text-right" colspan="" style="display: table-cell;">404.727</td>
+                  <td class="borderTop text-right" colspan="" style="display: table-cell;">4.452.000</td>
+                </tr><tr class="summary">
+                  <td class="borderTop" colspan="9">
+                    <div class="infoContainer" style="width:99.5%" data-style="txt_totalInWordsContainer">
+                      <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_totalInWords" data-label="txt_totalInWords">Số tiền viết bằng chữ</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_totalInWords_SN" data-label="txt_totalInWords_SN">(Amount in words)</span></div><span class="colon">:</span><div class="colVal" style="
+									min-height:47px;
+									"><span class="readAmountInWords">Bốn triệu bốn trăm năm mươi hai nghìn đồng</span><div class="dottedLineContainer" data-line="totalInWords_Line"><span class="dottedLine styleChange" data-style="totalInWords_Line" style="top:17px;width:494px;left:226px;"></span><span class="dottedLine styleChange" data-style="totalInWords_Line1" style="left:0;top:37px;width:100%;"></span></div>
+                      </div>
+                    </div>
+                  </td>
+                </tr></tbody>
+            </table>
+          </div>
+        </div>							<div class="footer">
+          <table id="tblSignature" class="text-center">
+            <thead>
+              <tr class="signer">
+                <th>
+                  <div class="cot1">Người thực hiện chuyển đổi<p class="br"></p><i class="SONG_NGU">(Converter)</i></div>
+                </th>
+                <th>
+                  <div class="cot2">Người mua hàng<p class="br"></p><i class="SONG_NGU">(Buyer)</i></div>
+                </th>
+                <th>
+                  <div class="cot3">Người bán hàng<p class="br"></p><i class="SONG_NGU">(Seller)</i></div>
+                </th>
+                <th>
+                  <div class="cot4">Thủ trưởng đơn vị<p class="br"></p><i class="SONG_NGU">(Director)</i></div>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="signNote">
+                <td>
+                  <div class="cot1"><span style="font-weight: bold;">Ký, ghi rõ họ tên</span><br><i class="SONG_NGU">(Sign &amp; full name)</i></div>
+                </td>
+                <td>
+                  <div class="cot2"><span style="font-weight: bold;">Ký, ghi rõ họ tên</span><br><i class="SONG_NGU">(Sign &amp; full name)</i></div>
+                </td>
+                <td>
+                  <div class="cot3">
+                    <div class="noDirector"><span style="font-weight: bold;">Ký, đóng dấu, ghi rõ họ tên</span><br><i class="SONG_NGU">(Sign, stamp &amp; full name)</i></div>
+                    <div class="hasDirector"><span style="font-weight: bold;">Ký, ghi rõ họ tên</span><br><i class="SONG_NGU">(Sign &amp; full name)</i></div>
+                  </div>
+                </td>
+                <td>
+                  <div class="cot4"><span>(Chữ ký điện tử, Chữ ký số)</span><br><i class="SONG_NGU">(E-Signature, Digital signature)</i></div>
+                </td>
+              </tr>
+              <tr class="signature"></tr>
+              <tr class="digitalSignature">
+                <td class="tdChuyenDoi">
+                  <div class="cot1">
+                    <div class="chuyenDoiContainer">
+                      <div>Ngày in chuyển đổi<i class="SONG_NGU"> (Printing date)</i>: 
+									
+										&nbsp;&nbsp;&nbsp;&nbsp;/&nbsp;&nbsp;&nbsp;&nbsp;/20
+										</div>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="cot2">&nbsp;</div>
+                </td>
+                <td colspan="2">
+                  <div id="kysoContainer" class="kysoContainer"><a href="https://view-hddt.cps.onl/Viewer/HoaDonViewer.aspx?mhd=0724ea09-f2de-4d20-b2ff-3cbde81052d9#" style="text-decoration:none;display:block;"><div id="kyso" class="kyso"><img style="border:none;position: absolute; z-index: -1; right: 30px;top:calc(50% - 19px);" kasperskylab_antibanner="on" src="data:image/gif;base64,R0lGODlhMgAmAPf/ALLiasrsj7HobtPtsanlUaLeVJ3YVm25MWO0MaznWZvcPuDx0ZHZFfv9+e753X3HIrnsfofQHaLbXrnmcpXbHYvJVrvmebTrbazkUYnKTL/nhPj88vP657Xhebfkca3lc5XaIdfuuqvfYqjeXZLWNJXbG43TMY7WFtzztK/mc7DpYa/mb6rmVIPLLYHKIHrEKnfCK3/JJ33HKIHKJoPMJXXALHzFKYXNJHO/LYbPI3G9LojQIm+7MJDWHozTII3VH4vSIY7WH4nRIZHXHZLYHWq3Mmi1NJPZHJPaHHjDIoLMH/D63/T7537HKP3++3zGKYnRInvFKIPNHYjQI5LZGZDXHKznVs/sp6fiW4nKRpXZJP3+/a/gbN/0vZPPUvT2863db8PojZHYHabjTq7jVfL568DofLTja6HeWdjuvXvDNbnUqY/TM6zmZ5PKbazkca7mcZLZHLvfnq7lbqDcYoLINJHKaJDZELHoc5PXMWi1M4zUFtLvoMnpn4nSGYbPHs3rpcLpg4vUGJbNdO7x7O/4593xx/P75fL57arZevf876nicK/mdqnibojPL+Xz1eX10LHpa6DdSa/oZaLdZNruy6rkTJ/dU9Pqxdvvwcfpl4fIS3K8NH/JInzGJYbKO37BSYjNMpvVVuLy0J7bV9bvr5/ScqLKi7Xfg7HodbbscOz33uH1vrDnb+b02KLbWaXdXXvGJM/qsKfiZYXOG3fDIs/umqjiZef11a7nYI3IXvT77L/ofPj79fn89ub2yH3IHrPjZZjZQsnevIzRN5vZVYTKM3G7RLTamrHpZ6zkb5DXFq/nbJvcMafbZZbZOZ/fRJLVPofONX/IK5XMben12YDJJ/f78/H55bbsb4PMIIHKJYPLKYO/YaHgR4XMLafjRpTXM6PdT6PhSajfWYjKQNXwqNjxq4HLIoLLI7HoceLq3bPpcZHYGZHYGsflqJPaGfv++Ov24Oz34/T67/L56JDTQZHSRa7kVcrqnIrQLozSK4jRGorTGITNHv///yH5BAEAAP8ALAAAAAAyACYAAAj/AP8JHEiwoMGDCBMqXMiwocOHEAv+CuAgosWFrMBZsbTkoseCKAhkU6EKQ8ePHkOqYHCnxAUMTFBaPMciAQMkSOBRuIDvkMyHfBKwWIYTJxUQL2P+XGgrAYFlcY5IldoORDIy5pYmDJBrzDIiYMOCdaelmRmtBwNNGndCzJC3cOFWmdAFbUFekbzt6cG3r98ewewWtCAAmqAgiBMrDjIhIYczACpe9MBOQb8fmDNr/mHBsTgIECSViujEgwAFfnyoXs3ah4aEisgxC5enDZbXDuMBEPCMH5DfwIMDCZPQyYhWUCIoL4BnxAaGDUSoIxEBipDr2LNrUshlxb4/O8LT/xKWqgAkhRtErCBBa0r49/B35FPYYQ4bfzny55diIsUlQAjtAgscJkih34EHXqFQH2hEo8QNEEZ4gzY3zHJLBwZh80oK+jwo4Yc3DLAQGMSgQ8OJKKKYjgukKONMPQOtIsEHjriQ4o0nirgQLqHM4OOPQM6wDTD2MGJACBtkIsEb33QSZJDchOBQNaLEYOWVWMZgzQPSvEHKPcU00sIDWWbZQhoQNYCKDGy26aYMTcQiAx2LUDKNJ0286aYxhlwkSx02BCrooE9EkUQtSUTxxKCMfjLKR4948cKklFZq6aWUlvMoSr4kAsOnoIYq6qgwZOGKVu+oUcOqrLbqaqsZyG5j1wIZ4GDrrbjmausm8wj2zzWm6CDssMQWW0Ehvg4kByc8NOvss81WUEayBFUCygHYZqutLvRQWxAi1BQh7rji2tGLtwchY4QeRrRrhBsNoIsQJscgYO8g8cqL0BendLPGFvoqtM4whARssEABAQA7">
+															Signature Valid <br>
+															Ký bởi: Công ty TNHH Thương Mại Tổng hợp HTV<br>Ký ngày: 21/12/2024</div></a></div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="text-bottom-page" style="position: absolute; bottom: 0px;">
+            <div class="traCuu">
+              <div class="infoContainer row text-left">
+                <div class="col3" style="margin-top:24px">
+                  <div style="padding-left:12px"><img id="barCode" src="data:image/png;base64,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" style="width:90px;height:auto;padding-left:0px;"></div>
+                </div>
+                <div class="col17" style="margin-top:57px;line-height:17px">
+                  <div class="infoContainer row text-left">
+							Quý khách quét mã QR code để lấy hóa đơn hoặc tra cứu tại: <a href="https://hddt.cellphones.com.vn/" target="_blank">
+								https://hddt.cellphones.com.vn/
+							</a></div>
+                  <div class="infoContainer" style="margin-top:"><span class="styleChange editable" data-style="txt_maNhan" data-label="txt_maNhan">Mã nhận hóa đơn</span><span class="SONG_NGU styleChange editable" data-style="txt_maNhan_SN" data-label="txt_maNhan_SN" style="font-style:italic">(Code for checking)</span>:
+									<b style="">X2AAH1JAL</b></div>
+                  <div class="note-txtTSBottom" style="letter-spacing:-0.2px">
+							(<span class="styleChange editable" data-style="noteInvoiceBot" data-label="noteInvoiceBot" style="font-style:italic">Cần kiểm tra, đối chiếu khi lập, giao nhận hóa đơn</span><span class="SONG_NGU styleChange editable" data-style="noteInvoiceBot_SN" data-label="noteInvoiceBot_SN" style="font-style:italic">/ Need to check and compare when making and delivering invoices</span>)
+							<div class="textThaiSonBottom">Xuất bởi phần mềm EInvoice, Công ty TNHH Phát triển công nghệ Thái Sơn  - MST: 0101300842 - www.einvoice.vn</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div></div>							<div class="page-number">Trang 1/1</div></div></div>
+      <div id="invoice-data" style="display: none;">
+        <div class="background">
+          <div class="textThaiSonRight">
+            <div class="text">(Xuất bởi phần mềm EInvoice, Công ty TNHH Phát triển công nghệ Thái Sơn  - MST: 0101300842 - www.einvoice.vn)</div>
+          </div>
+          <div id="khungNenLogo" class="khungNenLogo draggable" style="position:relative;z-index:-2;"><img id="nenLogo" data-src="anhNenLogo" class="resizable logo nenLogo" data-style="styleNenLogo" src="https://view-hddt.cps.onl/Viewer/HoaDonViewer.aspx?mhd=0724ea09-f2de-4d20-b2ff-3cbde81052d9" style="opacity:0.5;position:absolute;top:450px;left:calc(50% - 175px);width:350px"></div>
+          <div id="khungNenHoaVan" class="khungNenHoaVan draggable" style="position:relative;z-index:-3;"><img id="anhNenHoaVan" data-src="anhHoaVan" class="anhNenHoaVan resizable" data-style="styleNenHoaVan" data-ma-anh="" src="https://view-hddt.cps.onl/Viewer/HoaDonViewer.aspx?mhd=0724ea09-f2de-4d20-b2ff-3cbde81052d9" style="opacity:0.2;position:absolute;width:690px;top:215px;left:calc(50% - 345px)"></div><img id="anhVienHoaDon" class="anhVienHoaDon" data-src="anhVien" src="https://view-hddt.cps.onl/Viewer/HoaDonViewer.aspx?mhd=0724ea09-f2de-4d20-b2ff-3cbde81052d9" style=""></div>
+        <div id="headerTemp">
+          <table class="w100o">
+            <tbody id="invoiceData" class="sortable">
+              <tr data-temp="tableKhoi1" class="">
+                <td>
+                  <table class="tableKhoi1">
+                    <tbody><tr id="trKhoi1" class="sortable">
+                      <td data-temp="TemplateLogo" class="">
+                        <div id="khungLogo" class="khungLogo draggable" style="position: relative;"><img data-src="anhLogo" id="anhLogo" data-style="styleLogo" reduced="" width="197.49098205566406" class="
+          logo resizable
+				" src="data:image/jpeg;base64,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" style="height: auto; margin: 3px 0px; resize: none; position: relative; zoom: 1; display: block; width: 197.491px; top: 0px; left: 0px;"></div>
+                      </td>
+                      <td class="text-center" data-temp="TemplateInvoiceInformation">
+                        <div class="invoiceNameContainer" data-style="txt_invoiceName">
+                          <div class="invName styleChange editable" data-style="txt-inv-name" data-label="txt-inv-name">HÓA ĐƠN GIÁ TRỊ GIA TĂNG</div>
+                          <div class="SONG_NGU invNameSN styleChange onlyChangeStyle" style="font-style:; font-weight: normal; font-size: " data-style="txt_invoiceName_SN">VAT INVOICE</div>
+                          <div class="customInvName styleChange editable" data-label="customInvName" data-style="customInvName" data-val="customInvName"></div>
+                          <div class="invNameDetail editable styleChange" data-label="invNameDetail" data-style="invNameDetail"></div>
+                          <div class="SONG_NGU invNameDetailSN editable styleChange" data-label="invNameDetailSN" data-style="invNameDetailSN"></div>
+                        </div>
+                        <div class="issuedDate-printFlag">
+                          <div class="printFlag">
+                            <div class="hoaDonChuyenDoi"><span class="styleChange editable fixFont" style="font-style:italic;" data-style="txt_HDCD" data-label="txt_HDCD">(HÓA ĐƠN CHUYỂN ĐỔI TỪ HÓA ĐƠN ĐIỆN TỬ)</span><span class="styleChange editable SONG_NGU fixFont dbl" style="font-style:italic;" data-style="txt_HDCD_SN" data-label="txt_HDCD_SN">(TRANSFORM INVOICE FROM E-INVOICE)</span></div>
+                            <div class="hoaDonGoc">&nbsp;
+					</div>
+                          </div>
+                          <div class="issuedDate"><span>Ngày</span><i class="SONG_NGU pd0">(Date)</i><span class="pl7 pr7" style="font-weight: bold;">21</span><span>tháng</span><i class="SONG_NGU pd0">(month)</i><span class="pl7 pr7" style="font-weight: bold;">12</span><span>năm</span><i class="SONG_NGU pd0">(year)</i><span class="pl7 pr7" style="font-weight: bold;">2024</span></div>
+                        </div>
+                      </td>
+                      <td data-temp="Template_Code_Series_invoiceNumber" class="">
+                        <div class="infoGroup">
+                          <div class="infoContainer" data-style="txt_invoiceSeriesContainer"><span class="editable styleChange" data-style="txt_invoiceSeries" data-label="txt_invoiceSeries">Ký hiệu</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_invoiceSeries_SN" data-label="txt_invoiceSeries_SN">(Serial)</span><span class="pr3">:</span><span style="font-weight:bold;" data-val="txt_invoiceSeries">1C24THT</span></div>
+                          <div class="infoContainer" data-style="txt_invoiceNumberContainer"><span class="editable styleChange" data-style="txt_invoiceNumber" data-label="txt_invoiceNumber">Số</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_invoiceNumber_SN" data-label="txt_invoiceNumber_SN">(No.)</span><span class="pr3">:</span><span class="eivNumber" data-val="txt_invoiceNumber">1097253</span></div>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td colspan="3" style="text-align:center;padding-bottom:3px;"><span class="editable" data-style="txt-maHoaDon" data-label="txt-maHoaDon">Mã của CQT: </span>&nbsp;00670020E2B6B149A3A135183C272E78CF</td>
+                    </tr>
+                  </tbody></table>
+                </td>
+              </tr>
+              <tr data-temp="tableKhoi2" class="">
+                <td>
+                  <table class="tableKhoi2">
+                    <tbody><tr id="trKhoi2">
+                      <td class="infoTemp" data-temp="TemplateSeller">
+                        <div class="infoGroup seller" data-group="seller">
+                          <div class="infoContainer" data-style="txt_sellerDisplayNameContainer">
+                            <div class="colLabel"><span class="editable styleChange" data-style="txt_sellerDisplayName" data-label="txt_sellerDisplayName">Đơn vị bán hàng</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_sellerDisplayName_SN" data-label="txt_sellerDisplayName_SN">(Seller)</span></div><span class="colon">:</span><div class="colVal"><span class="styleChange onlyChangeStyle" style="font-weight:bold;" data-style="sellerLegalNameStyle" data-val="txt_sellerLegalName">Công ty TNHH Thương Mại Tổng hợp HTV</span></div>
+                          </div>
+                          <div class="infoContainer" data-style="txt_sellerTaxCodeContainer">
+                            <div class="colLabel"><span class="editable styleChange" data-style="txt_sellerTaxCode" data-label="txt_sellerTaxCode">Mã số thuế</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_sellerTaxCode_SN" data-label="txt_sellerTaxCode_SN">(VAT code)</span></div><span class="colon">:</span><div class="colVal"><span class="maSoThue" style="font-weight:bold;" data-val="txt_sellerTaxCode">0108075931</span></div>
+                          </div>
+                          <div class="infoContainer" data-style="txt_sellerAddressLineContainer">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_sellerAddressLine" data-label="txt_sellerAddressLine">Địa chỉ</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_sellerAddressLine_SN" data-label="txt_sellerAddressLine_SN">(Address)</span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_sellerAddressLine">Số 543 Đường Nguyễn Trãi - Phường Thanh Xuân Nam - Quận Thanh Xuân - TP Hà Nội - Việt Nam</span><div class="dottedLineContainer" data-line="sellerAddress_Line"><span class="dottedLine styleChange" data-style="sellerAddress_Line" style="top:17px;width:569px;left:147px;"></span><span class="dottedLine styleChange" data-style="sellerAddress_Line1" style="left:0;top:37px;width:569px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer sys extension styleChange" style="display:none;" data-style="txt_sellerWebsiteContainer" data-type="4">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_sellerWebsite" data-label="txt_sellerWebsite">Website</span><span class="SONG_NGU editable styleChange" style="font-style:italic;padding-left:0;" data-style="txt_sellerWebsite_SN" data-label="txt_sellerWebsite_SN"></span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_sellerWebsite"></span><div class="dottedLineContainer" data-line="sellerWebsite_Line"><span class="dottedLine styleChange" data-style="sellerWebsite_Line" style="top:17px;width:0px;left:0px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer styleChange" style="width:100%;" data-style="txt_sellerPhoneNumberContainer" data-type="4">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_sellerPhoneNumber" data-label="txt_sellerPhoneNumber">Điện thoại</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_sellerPhoneNumber_SN" data-label="txt_sellerPhoneNumber_SN">(Tel)</span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_sellerPhoneNumber">18002044</span><div class="dottedLineContainer" data-line="sellerPhoneNumber_Line"><span class="dottedLine styleChange" data-style="sellerPhoneNumber_Line" style="top:17px;width:569px;left:147px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer styleChange dongKhongThangHang" style="width:50%; display: none;" data-style="txt_sellerFaxNumberContainer" data-type="4">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_sellerFaxNumber" data-label="txt_sellerFaxNumber">Fax</span><span class="SONG_NGU editable styleChange" style="font-style:italic;padding-left:0;" data-style="txt_sellerFaxNumber_SN" data-label="txt_sellerFaxNumber_SN"></span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_sellerFaxNumber"></span><div class="dottedLineContainer" data-line="sellerFaxNumber_Line"><span class="dottedLine styleChange" data-style="sellerFaxNumber_Line" style="top:17px;width:0px;left:0px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer styleChange" data-style="txt_sellerBankAccountContainer" data-type="4">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_sellerBankAccount" data-label="txt_sellerBankAccount">Số tài khoản</span><span><i class="SONG_NGU editable styleChange" data-style="txt_sellerBankAccount_SN" data-label="txt_sellerBankAccount_SN">(A/C No.)</i></span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_sellerBankAccount"></span><div class="dottedLineContainer" data-line="sellerBank_Line"><span class="dottedLine styleChange" data-style="sellerBank_Line" style="top:17px;width:569px;left:147px;"></span></div>
+                            </div>
+                          </div>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody></table>
+                </td>
+              </tr>
+              <tr data-temp="tableKhoi3" class="">
+                <td>
+                  <table class="tableKhoi3">
+                    <tbody><tr>
+                      <td class="infoTemp" data-temp="TemplateBuyer">
+                        <div class="infoGroup buyer" data-group="buyer">
+                          <div class="infoContainer" data-style="txt_buyerDisplayNameContainer">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_buyerDisplayName" data-label="txt_buyerDisplayName">Họ tên người mua hàng</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_buyerDisplayName_SN" data-label="txt_buyerDisplayName_SN">(Buyer)</span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_buyerDisplayName">.</span><div class="dottedLineContainer" data-line="buyerDisplayName_Line"><span class="dottedLine styleChange" data-style="buyerDisplayName_Line" style="top:17px;width:532px;left:184px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer" data-style="txt_buyerLegalNameContainer">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_buyerLegalName" data-label="txt_buyerLegalName">Tên đơn vị</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_buyerLegalName_SN" data-label="txt_buyerLegalName_SN">(Company's name)</span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_buyerLegalName">CÔNG TY TNHH TIN HỌC NHẤT NAM</span><div class="dottedLineContainer" data-line="buyerLegalName_Line"><span class="dottedLine styleChange" data-style="buyerLegalName_Line" style="top:17px;width:532px;left:184px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer" data-style="txt_buyerTaxCodeContainer" style="width:55%;">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_buyerTaxCode" data-label="txt_buyerTaxCode">Mã số thuế</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_buyerTaxCode_SN" data-label="txt_buyerTaxCode_SN">(Tax code)</span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_buyerTaxCode">0102775246</span><div class="dottedLineContainer" data-line="buyerTaxCode_Line"><span class="dottedLine styleChange" data-style="buyerTaxCode_Line" style="top:17px;width:210px;left:184px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer sys extension styleChange dongKhongThangHang" style="width:45%;" data-style="txt_paymentMethodNameContainer" data-type="4">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_paymentMethodName" data-label="txt_paymentMethodName">Hình thức thanh toán</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_paymentMethodName_SN" data-label="txt_paymentMethodName_SN">(Payment method)</span></div><span class="colon">:</span><div class="colVal"><span data-val="Hình thức thanh toán" data-path="paymentMethodName">TM, CK</span><div class="dottedLineContainer" data-line="paymentMethodName_Line"><span class="dottedLine styleChange" data-style="paymentMethodName_Line" style="top:17px;width:98px;left:224px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer" data-style="txt_buyerAddressLineContainer">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_buyerAddressLine" data-label="txt_buyerAddressLine">Địa chỉ</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_buyerAddressLine_SN" data-label="txt_buyerAddressLine_SN">(Address)</span></div><span class="colon">:</span><div class="colVal"><span data-val="txt_buyerAddressLine">Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam</span><div class="dottedLineContainer" data-line="buyerAddress_Line"><span class="dottedLine styleChange" data-style="buyerAddress_Line" style="top:17px;width:532px;left:184px;"></span><span class="dottedLine styleChange" data-style="buyerAddress_Line1" style="left:0;top:37px;width:532px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer sys extension styleChange" style="width:50%; display: none;" data-style="txt_currencyCodeContainer" data-type="4">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_currencyCode" data-label="txt_currencyCode">Đồng tiền thanh toán</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_currencyCode_SN" data-label="txt_currencyCode_SN">(Currency)</span></div><span class="colon">:</span><div class="colVal"><span data-val="Đồng tiền thanh toán" data-path="currencyCode">VND</span><div class="dottedLineContainer" data-line="currencyCode_Line"><span class="dottedLine styleChange" data-style="currencyCode_Line" style="top:17px;width:0px;left:0px;"></span></div>
+                            </div>
+                          </div>
+                          <div class="infoContainer sys extension styleChange" data-style="txt_buyerBankAccountContainer" style="width:100%; display: none;" data-type="4">
+                            <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_buyerBankAccount" data-label="txt_buyerBankAccount">Số tài khoản</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_buyerBankAccount_SN" data-label="txt_buyerBankAccount_SN">(A/C No.)</span></div><span class="colon">:</span><div class="colVal"><span data-val="Số tài khoản" data-path="buyerBankAccount"></span><div class="dottedLineContainer" data-line="buyerBankAccount_Line"><span class="dottedLine styleChange" data-style="buyerBankAccount_Line" style="top:17px;width:0px;left:0px;"></span></div>
+                            </div>
+                          </div>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="col20" style="padding:0 5px 5px"></div>
+                      </td>
+                    </tr>
+                  </tbody></table>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div id="invoiceItems">
+          <div class="tableContainer">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th style="width:25px" class="styleChange" data-style="colSTTContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colSTT" data-style="colSTT">STT</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colSTT_SN" data-style="colSTT_SN">(No.)</span></th>
+                  <th style="width:190px" class="styleChange" data-style="colTenHangContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colTenHang" data-style="colTenHang">Tên hàng hóa, dịch vụ</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colTenHang_SN" data-style="colTenHang_SN">(Description)</span></th>
+                  <th style="width:60px" class="styleChange" data-style="colDVTContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colDTV" data-style="colDTV">Đơn vị tính</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colDVT_SN" data-style="colDVT_SN">(Unit)</span></th>
+                  <th style="width:50px" class="styleChange" data-style="colSLContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colSL" data-style="colSL">Số lượng</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic; font-size: 12.5px;" data-label="colSL_SN" data-style="colSL_SN">(Quantity)</span></th>
+                  <th style="width:90px" class="styleChange" data-style="colDonGiaContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colDonGia" data-style="colDonGia">Đơn giá</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colDonGia_SN" data-style="colDonGia_SN">(Unit price)</span></th>
+                  <th style="width:110px" class="styleChange" data-style="colThanhTienContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colThanhTien" data-style="colThanhTien">Thành tiền (Chưa thuế GTGT)</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colThanhTien_SN" data-style="colThanhTien_SN">(Amount not VAT)</span></th>
+                  <th style="width:55px" class="styleChange" data-style="colTSContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colTS" data-style="colTS">TS GTGT</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colTS_SN" data-style="colTS_SN">(VAT rate)</span></th>
+                  <th style="width:90px" class="styleChange" data-style="colTienThueContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colTienThue" data-style="colTienThue">Tiền thuế</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colTienThue_SN" data-style="colTienThue_SN">(VAT)</span></th>
+                  <th style="width:135px" class="styleChange" data-style="colThanhTienContainer"><span class="editable styleChange" style="font-weight:bold;" data-label="colThanhTien" data-style="colThanhTien">Thành tiền (Gồm thuế GTGT)</span><br><span class="SONG_NGU editable styleChange" style="font-style:italic" data-label="colThanhTien_SN" data-style="colThanhTien_SN">(Amount)</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="item">
+                  <td class="text-center donghang">1</td>
+                  <td class="donghang " style="min-width:190px; max-width: 190px; word-wrap: break-word">Tai nghe Apple AirPods 4 with Active Noise Cancellation, 1YWTY_MXP93ZP/A- FDWY6QQJ52<br></td>
+                  <td class="text-center donghang">Cái</td>
+                  <td class="text-right donghang">1</td>
+                  <td class="text-right donghang">4.047.273</td>
+                  <td class="text-right donghang" style="width: 110px;">4.047.273</td>
+                  <td class="text-right donghang">10%</td>
+                  <td class="text-right donghang">404.727</td>
+                  <td class="text-right donghang" style="width: 130px;">4.452.000</td>
+                </tr>
+                <tr class="summary">
+                  <td class="borderTop" colspan="5" style="display: table-cell">
+                    <div class="infoContainer w99o" data-style="txt_totalContainer">
+                      <div class="text-right"><span class="editable styleChange" data-style="txt_total" data-label="txt_total">Cộng tiền hàng</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_total_SN" data-label="txt_total_SN">(Total amount)</span>:
+								</div>
+                    </div>
+                  </td>
+                  <td class="borderTop text-right" colspan="" style="display: table-cell;">4.047.273</td>
+                  <td class="borderTop text-right" colspan="" style="display: table-cell;"></td>
+                  <td class="borderTop text-right" colspan="" style="display: table-cell;">404.727</td>
+                  <td class="borderTop text-right" colspan="" style="display: table-cell;">4.452.000</td>
+                </tr>
+                <tr class="summary">
+                  <td class="borderTop" colspan="9">
+                    <div class="infoContainer" style="width:99.5%" data-style="txt_totalInWordsContainer">
+                      <div class="colLabel" onkeyup="drawDongKe(this)"><span class="editable styleChange" data-style="txt_totalInWords" data-label="txt_totalInWords">Số tiền viết bằng chữ</span><span class="SONG_NGU editable styleChange" style="font-style:italic;" data-style="txt_totalInWords_SN" data-label="txt_totalInWords_SN">(Amount in words)</span></div><span class="colon">:</span><div class="colVal" style="
+									min-height:47px;
+									"><span class="readAmountInWords">Bốn triệu bốn trăm năm mươi hai nghìn đồng</span><div class="dottedLineContainer" data-line="totalInWords_Line"><span class="dottedLine styleChange" data-style="totalInWords_Line" style="top:17px;width:494px;left:226px;"></span><span class="dottedLine styleChange" data-style="totalInWords_Line1" style="left:0;top:37px;width:100%;"></span></div>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div id="footerTemp">
+          <table id="tblSignature" class="text-center">
+            <thead>
+              <tr class="signer">
+                <th>
+                  <div class="cot1">Người thực hiện chuyển đổi<p class="br"></p><i class="SONG_NGU">(Converter)</i></div>
+                </th>
+                <th>
+                  <div class="cot2">Người mua hàng<p class="br"></p><i class="SONG_NGU">(Buyer)</i></div>
+                </th>
+                <th>
+                  <div class="cot3">Người bán hàng<p class="br"></p><i class="SONG_NGU">(Seller)</i></div>
+                </th>
+                <th>
+                  <div class="cot4">Thủ trưởng đơn vị<p class="br"></p><i class="SONG_NGU">(Director)</i></div>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="signNote">
+                <td>
+                  <div class="cot1"><span style="font-weight: bold;">Ký, ghi rõ họ tên</span><br><i class="SONG_NGU">(Sign &amp; full name)</i></div>
+                </td>
+                <td>
+                  <div class="cot2"><span style="font-weight: bold;">Ký, ghi rõ họ tên</span><br><i class="SONG_NGU">(Sign &amp; full name)</i></div>
+                </td>
+                <td>
+                  <div class="cot3">
+                    <div class="noDirector"><span style="font-weight: bold;">Ký, đóng dấu, ghi rõ họ tên</span><br><i class="SONG_NGU">(Sign, stamp &amp; full name)</i></div>
+                    <div class="hasDirector"><span style="font-weight: bold;">Ký, ghi rõ họ tên</span><br><i class="SONG_NGU">(Sign &amp; full name)</i></div>
+                  </div>
+                </td>
+                <td>
+                  <div class="cot4"><span>(Chữ ký điện tử, Chữ ký số)</span><br><i class="SONG_NGU">(E-Signature, Digital signature)</i></div>
+                </td>
+              </tr>
+              <tr class="signature"></tr>
+              <tr class="digitalSignature">
+                <td class="tdChuyenDoi">
+                  <div class="cot1">
+                    <div class="chuyenDoiContainer">
+                      <div>Ngày in chuyển đổi<i class="SONG_NGU"> (Printing date)</i>: 
+									
+										&nbsp;&nbsp;&nbsp;&nbsp;/&nbsp;&nbsp;&nbsp;&nbsp;/20
+										</div>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="cot2">&nbsp;</div>
+                </td>
+                <td colspan="2">
+                  <div id="kysoContainer" class="kysoContainer"><a href="https://view-hddt.cps.onl/Viewer/HoaDonViewer.aspx?mhd=0724ea09-f2de-4d20-b2ff-3cbde81052d9#" style="text-decoration:none;display:block;"><div id="kyso" class="kyso"><img style="border:none;position: absolute; z-index: -1; right: 30px;top:calc(50% - 19px);" kasperskylab_antibanner="on" src="data:image/gif;base64,R0lGODlhMgAmAPf/ALLiasrsj7HobtPtsanlUaLeVJ3YVm25MWO0MaznWZvcPuDx0ZHZFfv9+e753X3HIrnsfofQHaLbXrnmcpXbHYvJVrvmebTrbazkUYnKTL/nhPj88vP657Xhebfkca3lc5XaIdfuuqvfYqjeXZLWNJXbG43TMY7WFtzztK/mc7DpYa/mb6rmVIPLLYHKIHrEKnfCK3/JJ33HKIHKJoPMJXXALHzFKYXNJHO/LYbPI3G9LojQIm+7MJDWHozTII3VH4vSIY7WH4nRIZHXHZLYHWq3Mmi1NJPZHJPaHHjDIoLMH/D63/T7537HKP3++3zGKYnRInvFKIPNHYjQI5LZGZDXHKznVs/sp6fiW4nKRpXZJP3+/a/gbN/0vZPPUvT2863db8PojZHYHabjTq7jVfL568DofLTja6HeWdjuvXvDNbnUqY/TM6zmZ5PKbazkca7mcZLZHLvfnq7lbqDcYoLINJHKaJDZELHoc5PXMWi1M4zUFtLvoMnpn4nSGYbPHs3rpcLpg4vUGJbNdO7x7O/4593xx/P75fL57arZevf876nicK/mdqnibojPL+Xz1eX10LHpa6DdSa/oZaLdZNruy6rkTJ/dU9Pqxdvvwcfpl4fIS3K8NH/JInzGJYbKO37BSYjNMpvVVuLy0J7bV9bvr5/ScqLKi7Xfg7HodbbscOz33uH1vrDnb+b02KLbWaXdXXvGJM/qsKfiZYXOG3fDIs/umqjiZef11a7nYI3IXvT77L/ofPj79fn89ub2yH3IHrPjZZjZQsnevIzRN5vZVYTKM3G7RLTamrHpZ6zkb5DXFq/nbJvcMafbZZbZOZ/fRJLVPofONX/IK5XMben12YDJJ/f78/H55bbsb4PMIIHKJYPLKYO/YaHgR4XMLafjRpTXM6PdT6PhSajfWYjKQNXwqNjxq4HLIoLLI7HoceLq3bPpcZHYGZHYGsflqJPaGfv++Ov24Oz34/T67/L56JDTQZHSRa7kVcrqnIrQLozSK4jRGorTGITNHv///yH5BAEAAP8ALAAAAAAyACYAAAj/AP8JHEiwoMGDCBMqXMiwocOHEAv+CuAgosWFrMBZsbTkoseCKAhkU6EKQ8ePHkOqYHCnxAUMTFBaPMciAQMkSOBRuIDvkMyHfBKwWIYTJxUQL2P+XGgrAYFlcY5IldoORDIy5pYmDJBrzDIiYMOCdaelmRmtBwNNGndCzJC3cOFWmdAFbUFekbzt6cG3r98ewewWtCAAmqAgiBMrDjIhIYczACpe9MBOQb8fmDNr/mHBsTgIECSViujEgwAFfnyoXs3ah4aEisgxC5enDZbXDuMBEPCMH5DfwIMDCZPQyYhWUCIoL4BnxAaGDUSoIxEBipDr2LNrUshlxb4/O8LT/xKWqgAkhRtErCBBa0r49/B35FPYYQ4bfzny55diIsUlQAjtAgscJkih34EHXqFQH2hEo8QNEEZ4gzY3zHJLBwZh80oK+jwo4Yc3DLAQGMSgQ8OJKKKYjgukKONMPQOtIsEHjriQ4o0nirgQLqHM4OOPQM6wDTD2MGJACBtkIsEb33QSZJDchOBQNaLEYOWVWMZgzQPSvEHKPcU00sIDWWbZQhoQNYCKDGy26aYMTcQiAx2LUDKNJ0286aYxhlwkSx02BCrooE9EkUQtSUTxxKCMfjLKR4948cKklFZq6aWUlvMoSr4kAsOnoIYq6qgwZOGKVu+oUcOqrLbqaqsZyG5j1wIZ4GDrrbjmausm8wj2zzWm6CDssMQWW0Ehvg4kByc8NOvss81WUEayBFUCygHYZqutLvRQWxAi1BQh7rji2tGLtwchY4QeRrRrhBsNoIsQJscgYO8g8cqL0BendLPGFvoqtM4whARssEABAQA7">
+															Signature Valid <br>
+															Ký bởi: Công ty TNHH Thương Mại Tổng hợp HTV<br>Ký ngày: 21/12/2024</div></a></div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="text-bottom-page">
+            <div class="traCuu">
+              <div class="infoContainer row text-left">
+                <div class="col3" style="margin-top:24px">
+                  <div style="padding-left:12px"><img id="barCode" src="data:image/png;base64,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" style="width:90px;height:auto;padding-left:0px;"></div>
+                </div>
+                <div class="col17" style="margin-top:57px;line-height:17px">
+                  <div class="infoContainer row text-left">
+							Quý khách quét mã QR code để lấy hóa đơn hoặc tra cứu tại: <a href="https://hddt.cellphones.com.vn/" target="_blank">
+								https://hddt.cellphones.com.vn/
+							</a></div>
+                  <div class="infoContainer" style="margin-top:"><span class="styleChange editable" data-style="txt_maNhan" data-label="txt_maNhan">Mã nhận hóa đơn</span><span class="SONG_NGU styleChange editable" data-style="txt_maNhan_SN" data-label="txt_maNhan_SN" style="font-style:italic">(Code for checking)</span>:
+									<b style="">X2AAH1JAL</b></div>
+                  <div class="note-txtTSBottom" style="letter-spacing:-0.2px">
+							(<span class="styleChange editable" data-style="noteInvoiceBot" data-label="noteInvoiceBot" style="font-style:italic">Cần kiểm tra, đối chiếu khi lập, giao nhận hóa đơn</span><span class="SONG_NGU styleChange editable" data-style="noteInvoiceBot_SN" data-label="noteInvoiceBot_SN" style="font-style:italic">/ Need to check and compare when making and delivering invoices</span>)
+							<div class="textThaiSonBottom">Xuất bởi phần mềm EInvoice, Công ty TNHH Phát triển công nghệ Thái Sơn  - MST: 0101300842 - www.einvoice.vn</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div><input type="hidden" id="qrcodeContent" value=""></div>
+  
+
+
+
+
+
+<title>
+	Hóa đơn điện tử
+</title>
+
+    
+
+
+<div id="iackjmmabodkopglcheffjfdcjakocgf"></div></body></html>

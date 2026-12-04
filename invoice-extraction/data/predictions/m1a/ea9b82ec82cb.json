@@ -1,0 +1,178 @@
+{
+  "template_code": "1",
+  "series": "C25MAA",
+  "number": null,
+  "issue_date": "2025-06-13",
+  "tax_authority_code": "M1-25-QPIK8-00000221813",
+  "seller_name": "CÔNG TY TNHH HAI DI LAO VIET NAM HOLDINGS",
+  "seller_tax_code": "0108392659",
+  "seller_address": "Tầng 3, TTTM Vincom Center, số 119 Trần Duy Hưng, Phường Trung Hòa, Quận Cầu Giấy,",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt",
+  "payment_method": "CK/TM",
+  "currency": "VND",
+  "total_before_tax": 916000.0,
+  "total_tax": 73280.0,
+  "total_discount": null,
+  "total_payment": 989280.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 916000.0,
+      "tax_amount": 73280.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "(No) services) Lẩu Dầu Cay Mala",
+      "unit": "(Unit) Nồi",
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Nấm linh chi trắng",
+      "unit": "Phần",
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Cơm chiên trứng",
+      "unit": "Bát",
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Nước chanh leo",
+      "unit": "Ly",
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Màn thầu chiên",
+      "unit": "Phần",
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Gia vị tự chọn",
+      "unit": "Người",
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Thịt Bắp Bò (Nửa phần)",
+      "unit": "Phần",
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Thăn lõi vai Bò（nửa phần）",
+      "unit": "Phần",
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Bò Sữa Dừa",
+      "unit": "Phần",
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Lẩu Nấm",
+      "unit": "Nồi",
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "Khoai tây chiên",
+      "unit": "Phần",
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "Không sử dụng gia vị",
+      "unit": "Phần",
+      "quantity": 20000000080000.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "Miến khoai tây(Nửa phần)",
+      "unit": "Phần",
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "Tôm viên",
+      "unit": "Phần",
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "Phục vụ coi bàn",
+      "unit": "Người",
+      "quantity": 10000000080000.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    }
+  ]
+}

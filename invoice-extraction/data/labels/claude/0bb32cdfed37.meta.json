@@ -1,0 +1,14 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [],
+  "notes": "Đầu trang có tên/MST/địa chỉ trụ sở Con Cưng (0313450007); lấy đơn vị bán hàng là chi nhánh Hà Nội.",
+  "reviewed": false,
+  "doc_id": "0bb32cdfed37",
+  "created_at": "2026-11-25T16:27:10",
+  "updated_at": "2026-11-25T16:27:10",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

@@ -1,0 +1,113 @@
+{
+  "template_code": "1",
+  "series": "C26MXC",
+  "number": "326",
+  "issue_date": "2026-09-01",
+  "tax_authority_code": "M1-26-SYB9R-00000000341",
+  "seller_name": "CÔNG TY TNHH GIÓ XÓM CỒN",
+  "seller_tax_code": "4202055418",
+  "seller_address": "202 Xóm Cồn, Phường Nha Trang, Tỉnh Khánh Hòa, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành Phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 3335858.0,
+  "total_tax": 267142.0,
+  "total_discount": null,
+  "total_payment": 3603000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 3322222.0,
+      "tax_amount": 265778.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 13636.0,
+      "tax_amount": 1364.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Canh chua tôm phần 1",
+      "unit": "phần 1",
+      "quantity": 1.0,
+      "unit_price": 185185.19,
+      "amount": 185185.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Rau muống xào phần 1",
+      "unit": "phần 1",
+      "quantity": 1.0,
+      "unit_price": 46296.3,
+      "amount": 46296.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Cá bò hòm kg",
+      "unit": "kg",
+      "quantity": 0.98,
+      "unit_price": 1712963.0,
+      "amount": 1678704.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Ốc nhảy kg",
+      "unit": "kg",
+      "quantity": 1.0,
+      "unit_price": 509259.26,
+      "amount": 509259.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Sò dương đại kg",
+      "unit": "kg",
+      "quantity": 1.6,
+      "unit_price": 509259.26,
+      "amount": 814815.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Nhum biển con",
+      "unit": "kg",
+      "quantity": 1.0,
+      "unit_price": 69444.44,
+      "amount": 69444.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Nước ngọt lon",
+      "unit": "lon",
+      "quantity": 1.0,
+      "unit_price": 13636.36,
+      "amount": 13636.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Cơm trắng phần 1",
+      "unit": "phần 1",
+      "quantity": 1.0,
+      "unit_price": 18518.52,
+      "amount": 18519.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

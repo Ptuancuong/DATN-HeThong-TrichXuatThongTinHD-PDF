@@ -1,0 +1,73 @@
+{
+  "template_code": "1",
+  "series": "C24TAT",
+  "number": "845",
+  "issue_date": "2024-03-03",
+  "tax_authority_code": "0063402D0232FD4835B8282FA2A8A8D425",
+  "seller_name": "CÔNG TY TNHH TASTY9",
+  "seller_tax_code": "0110489231",
+  "seller_address": "Số 40 Triệu Việt Vương, Phường Nguyễn Du, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng - Phường Đồng Tâm - Quận Hai Bà Trưng - Hà Nội.",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1151000.0,
+  "total_tax": 94060.0,
+  "total_discount": null,
+  "total_payment": 1245060.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1052000.0,
+      "tax_amount": 84160.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 99000.0,
+      "tax_amount": 9900.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Buffet 399k",
+      "unit": "Suất",
+      "quantity": 2.0,
+      "unit_price": 399000.0,
+      "amount": 798000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Buffet TE 399k",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 199000.0,
+      "amount": 199000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Beer Đào Hoa",
+      "unit": "Cốc",
+      "quantity": 1.0,
+      "unit_price": 99000.0,
+      "amount": 99000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Nước Quýt",
+      "unit": "Cốc",
+      "quantity": 1.0,
+      "unit_price": 55000.0,
+      "amount": 55000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

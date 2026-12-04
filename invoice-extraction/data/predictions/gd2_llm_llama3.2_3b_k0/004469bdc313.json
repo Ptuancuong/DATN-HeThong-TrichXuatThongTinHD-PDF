@@ -1,0 +1,158 @@
+{
+  "template_code": "1",
+  "series": "C24TYA",
+  "number": "00000030",
+  "issue_date": "2024-10-07",
+  "tax_authority_code": "009391F387B46644BDB9FC696425F140F9",
+  "seller_name": "CÔNG TY TNHH THANH ỐC",
+  "seller_tax_code": "0102775246",
+  "seller_address": "Số 5 Đào Duy Anh, Phường Phương Mai, Quận Đống đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 883000.0,
+  "total_tax": 70640.0,
+  "total_discount": null,
+  "total_payment": 953640.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 883000.0,
+      "tax_amount": 70640.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "ốc hương sốt bơ tỏi đĩa",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 150000.0,
+      "amount": 150000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "ốc mít hấp sả đĩa",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 75000.0,
+      "amount": 75000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Hàu nướng mỡ hành con",
+      "unit": null,
+      "quantity": 3.0,
+      "unit_price": 45000.0,
+      "amount": 135000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Hàu nướng pho mai con",
+      "unit": null,
+      "quantity": 3.0,
+      "unit_price": 60000.0,
+      "amount": 180000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Trứng cút lộn xào me đĩa",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 60000.0,
+      "amount": 60000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Nộm sụn sứa đại dương đĩa",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 80000.0,
+      "amount": 80000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Trà đá ca ca",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 30000.0,
+      "amount": 30000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Bánh mỳ cái",
+      "unit": null,
+      "quantity": 3.0,
+      "unit_price": 5000.0,
+      "amount": 15000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Cơm chiên đĩa",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 70000.0,
+      "amount": 70000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Khoai tây chiên đĩa",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 50000.0,
+      "amount": 50000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 2,
+      "name": "Nem chua rán đĩa",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 50000.0,
+      "amount": 50000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 12,
+      "kind": 2,
+      "name": "ốc bulot cháy tỏi đĩa",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 139000.0,
+      "amount": 139000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 13,
+      "kind": 2,
+      "name": "Ngao trắng hấp sả đĩa",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 59000.0,
+      "amount": 59000.0,
+      "tax_rate": null
+    }
+  ]
+}

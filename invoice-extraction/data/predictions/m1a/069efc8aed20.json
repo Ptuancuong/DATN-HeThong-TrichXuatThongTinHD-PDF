@@ -1,0 +1,42 @@
+{
+  "template_code": "1",
+  "series": "C22TNB",
+  "number": "00007553",
+  "issue_date": "2022-10-31",
+  "tax_authority_code": "00E3BA0AB753064FF28F9B0227A8319E49",
+  "seller_name": "CÔNG TY TNHH FNBBIZ",
+  "seller_tax_code": null,
+  "seller_address": "Số 38,Bà Triệu, Phường Hàng Bài, Quận Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": null,
+  "buyer_tax_code": null,
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": null,
+  "currency": "VND",
+  "total_before_tax": 3772440.0,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "2 3",
+      "unit": null,
+      "quantity": null,
+      "unit_price": 45645.0,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Salad Moo đặc biệt vs sốt Caesar suất",
+      "unit": null,
+      "quantity": null,
+      "unit_price": 1138000138000.0,
+      "amount": null,
+      "tax_rate": null
+    }
+  ]
+}

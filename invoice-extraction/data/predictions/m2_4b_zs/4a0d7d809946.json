@@ -1,0 +1,88 @@
+{
+  "template_code": "1",
+  "series": "C24TYY",
+  "number": "00003773",
+  "issue_date": "2024-03-28",
+  "tax_authority_code": "00BE77CBAE7BE843A6A48C4F818A1ED6C5",
+  "seller_name": "CÔNG TY TNHH MÁY TÍNH NGUYỄN CÔNG",
+  "seller_tax_code": "0107568451",
+  "seller_address": "Số 17 phố Hà Kế Tấn, Phường Phương Liệt, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 17600000.0,
+  "total_tax": 1760000.0,
+  "total_discount": null,
+  "total_payment": 19360000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 17600000.0,
+      "tax_amount": 1760000.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Bảng mạch chính Asus TUF GAMING B760M-E D4",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 2600000.0,
+      "amount": 2600000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Bộ nhớ trong Corsair DDR4,3600MHz 64GB 2x32GB DIMM,XMP 2.0,Vengeance RGB RS, RGB LED,1.35V/CMG64GX4M2D3600C18",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 3627272.2,
+      "amount": 3627272.2,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Nguồn Asus Rog Strix 1000W Gold",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 4118181.81,
+      "amount": 4118181.81,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Vỏ máy tính NZXT H7 FLOW All Black",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 2309090.91,
+      "amount": 2309090.91,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Tản nhiệt NZXT Kraken X53-240mm (RL-KRX53-01)",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 2800000.0,
+      "amount": 2800000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Chíp vi tính AMD Ryzen 5 5500 3.6GHz up to 4.2GHz/19MB/6 cores/socket AM4 (100-100000457BOX) kèm quạt làm mát",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 2145454.5,
+      "amount": 2145454.5,
+      "tax_rate": "10%"
+    }
+  ]
+}

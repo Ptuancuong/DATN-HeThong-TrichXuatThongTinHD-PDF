@@ -1,0 +1,121 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số - Ký hiệu (Serial No.): 1C22TNB
+Số (Invoice No.): 00007553
+(VAT INVOICE)
+
+Ngày (day) 31 tháng (month) 10 năm (year) 2022
+
+Mã của Cơ quan thuế: 00E3BA0AB753064FF28F9B0227A8319E49
+
+Đơn vị bán (Seller): CÔNG TY TNHH FNBBIZ
+
+MST (Tax Code): 0107328883
+
+Địa chỉ (Address): Số 38,Bà Triệu, Phường Hàng Bài, Quận Hoàn Kiếm, Thành phố Hà Nội, Việt Nam
+
+STK (Account No.):
+
+Người mua (Buyer):
+
+Đơn vị (Co. name): Công ty TNHH tin học Nhất Nam
+
+MST (Tax Code): 0102775246
+
+Địa chỉ (Address): Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội,
+Việt Nam
+
+HTTT (Pay. method): Tiền mặt/Chuyển khoản
+
+STK (Account No.):
+
+STT Tên hàng hóa, dịch vụ ĐVT SL Đơn giá Thành tiền
+(No.) (Description) (Unit) (Quantity) (Unit Price) (Amount)
+
+1 2 3 4 5 6 = 4 x 5
+
+1 Salad Moo đặc biệt vs sốt Caesar suất 1 138.000 138.000
+
+2 Salad rau tổng hợp vs sốt dấm Ý suất 1 118.000 118.000
+
+3 Mý ý sốt HS với dầu oliu và tỏi suất 1 156.000 156.000
+
+4 Mý ý sốt kem và thit xông khói suất 1 156.000 156.000
+
+5 Khoai tây chiên suất 1 38.000 38.000
+
+6 Súp nam kem tươi suất 3 98.000 294.000
+
+7 Sunrise ly Ly 1 92.000 92.000
+
+8 Tropical Ispland ly Ly 1 92.000 92.000
+
+9 Nước Cam Ly 1 88.000 88.000
+
+10 Coke lon lon 1 35.000 35.000
+
+11 Tenderloin prime 200g sốt nấm pháp suất 1 409.000 409.000
+
+12 Tenderloin prime 200g sốt tiêu đen suất 1 409.000 409.000
+
+13 Tenderloin Wagyu 200g sốt kem suất 1 734.000 734.000
+
+14 Tenderloin Wagyu 200g sốt vang đỏ suất 1 734.000 734.000
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: W5COMKOWIN3HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số - Ký hiệu (Serial No.): 1C22TNB
+Số (Invoice No.): 00007553
+(VAT INVOICE)
+[Tiep theo trang truoc - Trang 2/2]
+Ngày (day) 31 tháng (month) 10 năm (year) 2022
+
+Mã của Cơ quan thuế: 00E3BA0AB753064FF28F9B0227A8319E49
+
+Đơn vị bán (Seller): CÔNG TY TNHH FNBBIZ
+
+MST (Tax Code): 0107328883
+
+Địa chỉ (Address): Số 38,Bà Triệu, Phường Hàng Bài, Quận Hoàn Kiếm, Thành phố Hà Nội, Việt Nam
+
+STK (Account No.):
+
+Người mua (Buyer):
+
+Đơn vị (Co. name): Công ty TNHH tin học Nhất Nam
+
+MST (Tax Code): 0102775246
+
+Địa chỉ (Address): Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội,
+Việt Nam
+
+HTTT (Pay. method): Tiền mặt/Chuyển khoản
+
+STK (Account No.):
+
+STT Tên hàng hóa, dịch vụ ĐVT SL Đơn giá Thành tiền
+(No.) (Description) (Unit) (Quantity) (Unit Price) (Amount)
+
+1 2 3 4 5 6 = 4 x 5
+
+Cộng tiền hàng (Sub total): 3.493.000
+
+Thuế suất GTGT (Tax rate): 8% Cộng tiền thuế GTGT (VAT amount): 279.440
+
+Tổng cộng tiền thanh toán (Total payment): 3.772.440
+
+Số tiền viết bằng chữ (Amount in words): Ba triệu bảy trăm bảy mươi hai nghìn bốn trăm bốn mươi đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+
+(Signed digitally by)
+
+CÔNG TY TNHH FNBBIZ
+
+Ngày: 31/10/2022
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: W5COMKOWIN3

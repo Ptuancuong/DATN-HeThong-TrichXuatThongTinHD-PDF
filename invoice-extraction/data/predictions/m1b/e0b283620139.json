@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C22TTA",
+  "number": "2160",
+  "issue_date": "2022-03-31",
+  "tax_authority_code": "00241040081C224784A96929A27D513E90",
+  "seller_name": "CÔNG TY TNHH TÁO ĐEN SHOP",
+  "seller_tax_code": "0109233789",
+  "seller_address": "Số 28 ngách 50/119 ngõ 310 đường Nghi Tàm (Tổ 4 cụm 1), Phường Tứ Liên, Quận Tây Hồ, Thành",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM lý",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng , Hà Nội mềm",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 56809091.0,
+  "total_tax": 5680909.0,
+  "total_discount": null,
+  "total_payment": 62490000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 56809091.0,
+      "tax_amount": 5680909.0
+    }
+  ],
+  "items": []
+}

@@ -1,0 +1,39 @@
+CÔNG TY TNHH STR TSUITERU - CHI NHÁNH SỐ 1
+Mã số thuế (Tax code): 0 3 1 2 6 4 5 6 5 2 - 0 0 2
+Địa chỉ (Address): 18A Phạm Huy Thông, Phường Ngọc Khánh, Quận Ba Đình,
+Thành phố Hà Nội, Việt Nam
+Điện thoại (Tel): Số tài khoản(Account No.):
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C25MAA
+Số(No.): 90 (VAT INVOICE)
+(KHỞI TẠO TỪ MÁY TÍNH TIỀN)
+Mã cơ quan thuế: M1-25-5TDX7-01000000085
+Ngày (date) 23tháng (month) 04năm (year) 2025
+
+Đơn vị bán hàng:ĐỊA ĐIỂM KINH DOANH CÔNG TY TNHH STR TSUITERU - CỬA HÀNG ITTONKEN
+Mã số địa điểm kinh doanh: 00001
+Địa chỉ: 60 Linh Lang, Phường Cống Vị, Quận Ba Đình, Thành phố Hà Nội, Việt Nam
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (Tax code): 0102775246
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội
+Hình thức thanh toán (Payment method): TM/CK Số tài khoản (Account No.):
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+(No.) (Description) (Unit) (Quantity) (Unit Price) (Amount)
+1 2 3 4 5 6=4x5
+1 Cơm cuộn cá hồi (Samon roru) Phần 1 120.000 120.000
+2 Mì (Akamaru ramen) Phần 1 138.000 138.000
+
+Cộngtiềnhàng (Total Amount): 258.000
+
+Thuế suất GTGT (VAT rate): 8 % Tiền thuế GTGT (VAT Amount): 20.640
+
+Tổng cộng tiền thanh toán (Total payment): 278.640
+
+Số tiền viết bằng chữ (Amounts in words):Hai trăm bảy mươi tám ngàn sáu trăm bốn mươi đồng.
+Người mua hàng(Buyer) Người bán hàng(Seller)
+
+Mã hóa đơn: L6D5U9T071 Tra cứu tại website : https://ehoadondientu.com/Tracuu.aspx
+Cung cấp giải pháp hóa đơn điện tử CÔNG TY TNHH CÔNG NGHỆ VĨNH HY
+MST 0314743623 - Website ehoadondientu.com - Hotline 1900.8103

@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C26TAB",
+  "number": "00060480",
+  "issue_date": "2026-08-26",
+  "tax_authority_code": "0078BCF4554AD540B293F3D00B29B482B6",
+  "seller_name": "CÔNG TY CỔ PHẦN BKAV",
+  "seller_tax_code": "0101360697",
+  "seller_address": "Tầng 2, tòa nhà HH1 - Khu đô thị Yên Hòa, P. Cầu Giấy, TP. Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 1173000.0,
+  "total_tax": 93840.0,
+  "total_discount": null,
+  "total_payment": 1266840.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1173000.0,
+      "tax_amount": 93840.0
+    }
+  ],
+  "items": []
+}

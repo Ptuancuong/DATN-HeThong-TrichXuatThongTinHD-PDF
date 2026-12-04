@@ -1,0 +1,68 @@
+{
+  "template_code": "1",
+  "series": "C24MYY",
+  "number": "00002689",
+  "issue_date": "2024-08-10",
+  "tax_authority_code": "M1-24-ONIZA-00000003779",
+  "seller_name": "CÔNG TY TNHH ĐẦU TƯ VÀ PHÁT TRIỂN HÀ QUANG",
+  "seller_tax_code": "0109848630",
+  "seller_address": "57 Chùa Láng, Phường Láng Thượng, Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1459000.0,
+  "total_tax": 116720.0,
+  "total_discount": null,
+  "total_payment": 1575720.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1459000.0,
+      "tax_amount": 116720.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Buffet 289k lẩu",
+      "unit": "Suất",
+      "quantity": 4.0,
+      "unit_price": 289000.0,
+      "amount": 1156000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Buffet 289 ( trẻ em )",
+      "unit": "Suất",
+      "quantity": 2.0,
+      "unit_price": 89000.0,
+      "amount": 178000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Pepsi",
+      "unit": "Lon",
+      "quantity": 4.0,
+      "unit_price": 25000.0,
+      "amount": 100000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Twister",
+      "unit": "Lon",
+      "quantity": 1.0,
+      "unit_price": 25000.0,
+      "amount": 25000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

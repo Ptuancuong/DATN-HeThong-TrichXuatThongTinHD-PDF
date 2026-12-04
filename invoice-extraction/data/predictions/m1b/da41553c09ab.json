@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C23TVS",
+  "number": "1331",
+  "issue_date": "2023-04-12",
+  "tax_authority_code": "0075FEEC3E0C3E455A9F41811B5EFA4793",
+  "seller_name": "CÔNG TY TNHH VJS VIỆT NAM",
+  "seller_tax_code": "0107468697",
+  "seller_address": "Số 11 Nguyễn Phong Sắc, Phường Dịch Vọng Hậu, Quận Cầu Giấy, Thành Phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 10000000.0,
+  "total_tax": 1000000.0,
+  "total_discount": null,
+  "total_payment": 11000000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 10000000.0,
+      "tax_amount": 1000000.0
+    }
+  ],
+  "items": []
+}

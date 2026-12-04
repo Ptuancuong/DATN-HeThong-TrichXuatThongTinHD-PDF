@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C26TMH",
+  "number": "00001814",
+  "issue_date": "2026-02-26",
+  "tax_authority_code": "00E87A821C350744E983AFEF83A18D7FF0",
+  "seller_name": "CÔNG TY TNHH KINH DOANH THIẾT BỊ MÁY VĂN PHÒNG HOÀNG MINH",
+  "seller_tax_code": "0106891853",
+  "seller_address": "Số 121, phố Hàng Bạc, Phường Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775346",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành Phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 3092593.0,
+  "total_tax": 247407.0,
+  "total_discount": null,
+  "total_payment": 3340000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 3092593.0,
+      "tax_amount": 247407.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Máy in Laser đen trắng HP LaserJet M211DW",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 3092592.59,
+      "amount": 3092593.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

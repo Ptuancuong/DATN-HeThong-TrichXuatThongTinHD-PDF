@@ -1,0 +1,63 @@
+{
+  "template_code": "1",
+  "series": "C25MYY",
+  "number": "00017675",
+  "issue_date": "2025-08-12",
+  "tax_authority_code": "M1-25-4PF69-00000017675",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ FBC",
+  "seller_tax_code": "0107098534",
+  "seller_address": "LK6C-04 Làng Việt Kiều Châu Âu, KĐT Mỗ Lao, Phường Hà Đông, TP Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 Ngách 41/82 Phố Vọng, Phường Bạch Mai, Hà Nội.",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 764225.0,
+  "total_tax": 41683.0,
+  "total_discount": null,
+  "total_payment": 805908.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 648484.0,
+      "tax_amount": 32424.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 115741.0,
+      "tax_amount": 9259.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Cá hồi hữu cơ Nauy fillet tươi - Organic Salmon Fillet",
+      "unit": "Kg",
+      "quantity": 5740760.952,
+      "unit_price": null,
+      "amount": 458626.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "JIUJIAJIU - Đậu hũ phô mai 500g",
+      "unit": "Gói",
+      "quantity": 10000115.741,
+      "unit_price": null,
+      "amount": 125000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Cá hồi Na Uy Fillet tươi- Fresh Salmon Fillet",
+      "unit": "kg",
+      "quantity": 3180665.714,
+      "unit_price": null,
+      "amount": 222282.0,
+      "tax_rate": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [
+    "items.tax_rate"
+  ],
+  "issues": [],
+  "notes": "Tên người bán trong text layer dính chữ 'DỊCH VỤDUY LINK'; ghi theo chữ ký số 'DỊCH VỤ DUY LINK'. Thuế suất in một lần cho cả HĐ; điền cho từng dòng.",
+  "reviewed": false,
+  "doc_id": "13b1e602fca0",
+  "created_at": "2026-11-25T16:44:39",
+  "updated_at": "2026-11-25T16:44:39",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

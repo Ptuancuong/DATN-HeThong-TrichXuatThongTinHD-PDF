@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "K22TVB",
+  "number": "607876",
+  "issue_date": "2022-03-11",
+  "tax_authority_code": null,
+  "seller_name": "Tập đoàn Công nghiệp - Viễn Thông Quân đội",
+  "seller_tax_code": "0100109106",
+  "seller_address": "Lô D26 Khu đô thị mới Cầu Giấy, Phường Yên Hòa, Quận Cầu Giấy, Thành Phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, Nghách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 830000.0,
+  "total_tax": 83000.0,
+  "total_discount": null,
+  "total_payment": 913000.0,
+  "tax_breakdown": [],
+  "items": []
+}

@@ -1,0 +1,66 @@
+CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG
+Mã số thuế(Tax code): 0100956381
+Tên chi nhánh/ Siêu thị :
+Mã số thuế(Tax code):
+Địa chỉ(Address): 222 đường Trần Duy Hưng, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam
+Điện thoại (Tel) : 0932322622 Fax: 0243.784.85.57
+Số tài khoản (Account): 002-001915-001
+Ngân hàng (Bank): Ngân hàng TNHH Một thành Viên HSBC Việt Nam - Chi nhánh Hà Nội
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+
+Mã của CQT: M1-26-EYKQA-00003170373
+Ngày(Date): 20 / 05 / 2026
+Ký hiệu (Serial): 1C26MLT
+(BẢN THỂ HIỆN CỦA HÓA ĐƠN ĐIỆN TỬ)
+(EINVOICE DISPLAY VERSION) Số(No.): 225701
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị(Company's name): Công ty TNHH tin học Nhất Nam
+Mã số thuế(Tax indentification number) : 0102775246
+CCCD (ID) : Số hộ chiếu (Passport number) :
+Mã đơn vị quan hệ ngân sách (Budgetary unit code):
+Địa chỉ(Address) : Số 18 ngách 41/82 phố Vọng, Phường Bạch Mai, Thành phố Hà Nội
+Hình thức thanh toán (Payment method): TM/CK
+Thời hạn thanh toán (Payment term): Ngày thanh toán (Due date):
+
+Thành tiền chưa có
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thuế suất thuế GTGT www.einvoice.vn)(No.) (Description) (Unit) (Quantity) (Unit price) (VAT rate) -
+(Amount excluding VAT)
+1 TH24 BIA HEINEKEN SILVER 330ML Thùng 2 421.818,18 843.636 10%
+0101300842
+MST:
+
+-
+Sơn
+Thái
+nghệ
+Theo phiếu thanh toán (ticket) số 004118052 công
+ngày 20/05/2026 triển
+Cộng tiền hàng chưa có thuế GTGT (Total amount excluding VAT): 843.636 Phát
+Trị giá thanh toán
+Tổng hợp Thuế suất Trị giá chưa có thuế GTGT Tiền thuế GTGT (Amount including TNHH
+(In Summary) (VAT rate) (Amount excluding VAT) (Amount VAT) ty VAT)
+Hàng hóa không phải kê khai và tính thuế GTGT Công
+Hàng hóa không chịu thuế GTGT
+Hàng hóa chịu thuế suất: 0% EInvoice,
+Hàng hóa chịu thuế suất: 5%
+mềm
+Hàng hóa chịu thuế suất: 8%
+Hàng hóa chịu thuế suất: 10% 843.636 84.364 928.000 phần
+bởiTổng cộng tiền thanh toán (Total of payment) 843.636 84.364 928.000
+Số tiền viết bằng chữ(Amount in words): Chín trăm hai mươi tám nghìn đồng (Xuất
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+(Sign & full name) (Sign & full name)
+
+Signature Valid
+Ký bởi: CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ
+VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG
+Ký ngày: 20/05/2026
+
+Mã nhận hóa đơn (Code for checking): DB4032CBC4 tra cứu tại (Tracking): https://hddt.centralretail.com.vn/
+(Cần kiểm tra, đối chiếu khi lập, giao nhận hóa đơn / Need to check and compare when making and delivering invoices)
+Trang 1/1

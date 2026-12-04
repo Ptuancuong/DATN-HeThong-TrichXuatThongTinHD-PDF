@@ -1,0 +1,88 @@
+{
+  "template_code": "1",
+  "series": "C25MVP",
+  "number": "00013242",
+  "issue_date": "2025-09-08",
+  "tax_authority_code": "M1-25-DYLVT-02209216541",
+  "seller_name": "CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS",
+  "seller_tax_code": "0313168515-003",
+  "seller_address": "Số 11B ngõ Bảo Khánh, Phường Hoàn Kiếm, TP Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, phường Bạch Mai Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 776000.0,
+  "total_tax": 62080.0,
+  "total_discount": null,
+  "total_payment": 838080.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 776000.0,
+      "tax_amount": 62080.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Món Pizza 4 loại phô mai nhà làm",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 124000.0,
+      "amount": 124000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Món Pizza Sashimi cá hồi kèm phô mai Ricotta và xốt hành",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 144000.0,
+      "amount": 144000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Món Salad cá hồi, bơ và phô mai Ricotta kèm xốt đậu nành",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 158000.0,
+      "amount": 158000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Mì Ý xốt kem với cua và xốt cà chua",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 254000.0,
+      "amount": 254000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Món Nước Ép Thơm",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 57000.0,
+      "amount": 57000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Nước uống Coca Cola",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 39000.0,
+      "amount": 39000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

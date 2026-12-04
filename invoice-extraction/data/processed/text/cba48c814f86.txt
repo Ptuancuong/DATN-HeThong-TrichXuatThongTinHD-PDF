@@ -1,0 +1,115 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+Ký hiệu (Serial): C22TBK
+(VAT INVOICE)
+Số (No.): 00002790
+Ngày (day) 16 tháng (month) 11 năm (year) 2022
+
+Đơn vị bán hàng (Issued): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS
+Mã số thuế (Tax code): 0 3 1 3 1 6 8 5 1 5 - 0 0 3
+Địa chỉ (Address): Số 11B Ngõ Bảo Khánh, Phường Hàng Trống - Hoàn Kiếm - Thành phố Hà Nội
+Điện thoại (Phone number): 02836220500 Fax:
+Số tài khoản (Account No.): 1301-000-152-1501 tại Ngân hàng BIDV - CN Sở Giao Dịch 2
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị (Company's name): Công ty TNHH tin học Nhất Nam
+Mã số thuế (VAT code): 0 1 0 2 7 7 5 2 4 6
+Địa chỉ (Address): Số 18 ngách 41/82 phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Mã của Cơ quan thuế: 00DFFE70A424C046ACAEE90A21E8EA23C1
+
+Thành tiền trước Thuế suất Tiền thuế Thành tiền sau
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá
+thuế GTGT GTGT GTGT thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price)
+(Amount excluding VAT) (VAT rate) (VAT amount) (Amount including VAT)
+
+Dịch vụ ăn uống theo bill số
+DV
+220599 - 16/11/2022
+
+1 La Vie Phần 1 34.000 34.000 8% 2.720 36.720
+
+Nước sinh tố Cam và lá Rocket
+2 Phần 1 60.000 60.000 8% 4.800 64.800
+thải độc
+
+3 Coca Cola Phần 2 32.000 64.000 8% 5.120 69.120
+
+4 (H) Pizza 4 loại nấm Phần 1 95.000 95.000 8% 7.600 102.600
+
+5 (H) Pizza Bò với dầu tỏi Phần 1 131.500 131.500 8% 10.520 142.020
+
+6 Pizza 5 loại phô mai nhà làm Phần 1 280.000 280.000 8% 22.400 302.400
+
+Salad cá hồi, bơ và phô mai
+7 Phần 1 148.000 148.000 8% 11.840 159.840
+Ricotta kèm xốt đậu nành
+
+8 Mì Ý nghêu và xốt quế tây Phần 1 160.000 160.000 8% 12.800 172.800
+
+Mì Ý xốt kem với cua và xốt cà
+9 Phần 1 248.000 248.000 8% 19.840 267.840
+chua
+
+Phô mai Burrata kèm thịt nguội
+10 Phần 1 124.000 124.000 8% 9.920 133.920
+và trái cây nhiệt đới
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: R5GG7EPFUG8HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+Ký hiệu (Serial): C22TBK
+(VAT INVOICE)
+Số (No.): 00002790
+Ngày (day) 16 tháng (month) 11 năm (year) 2022
+
+Đơn vị bán hàng (Issued): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS
+Mã số thuế (Tax code): 0 3 1 3 1 6 8 5 1 5 - 0 0 3
+Địa chỉ (Address): Số 11B Ngõ Bảo Khánh, Phường Hàng Trống - Hoàn Kiếm - Thành phố Hà Nội
+Điện thoại (Phone number): 02836220500 Fax:
+Số tài khoản (Account No.): 1301-000-152-1501 tại Ngân hàng BIDV - CN Sở Giao Dịch 2
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị (Company's name): Công ty TNHH tin học Nhất Nam
+Mã số thuế (VAT code): 0 1 0 2 7 7 5 2 4 6
+Địa chỉ (Address): Số 18 ngách 41/82 phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Mã của Cơ quan thuế: 00DFFE70A424C046ACAEE90A21E8EA23C1
+
+Thành tiền trước Thuế suất Tiền thuế Thành tiền sau
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá
+thuế GTGT GTGT GTGT thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price)
+(Amount excluding VAT) (VAT rate) (VAT amount) (Amount including VAT)
+
+Tổng hợp Thuế suất Trị giá trước thuế GTGT Tiền thuế GTGT Trị giá thanh toán
+(Summary) (VAT rate) (Amount excluding VAT) (VAT amount) (Amount including VAT)
+
+Hàng hóa không chịu thuế: 0 \ 0
+
+Hàng hóa chịu thuế: 0% 0 0 0
+
+Hàng hóa chịu thuế: 8% 1.344.500 107.560 1.452.060
+
+Hàng hóa chịu thuế: 10% 0 0 0
+
+Tổng cộng tiền thanh toán (Total of payment): 1.452.060
+
+Tổng số tiền viết bằng chữ (Amount in words): Một triệu bốn trăm năm mươi hai nghìn không trăm sáu mươi đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+(Signed digitally by)
+
+CHI NHÁNH CÔNG TY CỔ PHẦN
+PIZZA 4PS
+Ngày: 16/11/2022
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn) [Tiep theo trang truoc - Trang 2/2]
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: R5GG7EPFUG8

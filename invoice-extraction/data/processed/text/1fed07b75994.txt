@@ -1,0 +1,78 @@
+CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NHÁNH MIỀN BẮC
+Tầng 6, Tòa nhà Toyota, số 315 đường Trường Chinh, Phường Phương Liệt, TP. Hà Nội Ký hiệu (Serial): 1C25MGG
+Mã số thuế(Tax code): 0 1 0 2 7 2 1 1 9 1 - 0 6 8 Số(No.): 3051957
+
+Điện thoại (Tel): 19006622 Fax: Số bill (Bill No.): 16
+
+Website : https://ggg.com.vn/ Mã tham chiếu (Reference code): 10SM4926.14112025.117949.16
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+Ngày(Date) 14 tháng(month) 11 năm(year) 2025
+
+(BẢN THỂ HIỆN CỦA HÓA ĐƠN ĐIỆN TỬ TỪ MÁY TÍNH TIỀN)
+(EINVOICE DISPLAY VERSION)
+Mã cơ quan Thuế: M1-25-9RURF-00003055430
+
+Địa điểm bán hàng (Restaurant): SumoBBQ - Giang Vo HN (0583) Địa chỉ(Add): Tầng 1 Tòa Nhà C7, đường Trần Huy Liệu, Phường Giảng Võ,
+Thành Phố Hà Nội, việt Nam
+Họ tên người mua hàng (Buyer) :
+Tên đơn vị(Company): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, thành phố Hà Nội, Việt Nam
+Mã số thuế(Tax code): 0102775246 Mã đơn vị QHNS (Budgetary unit code) :
+Căn cước công dân (Citizen identity number): Hình thức thanh toán (Payment method): TM/CK
+
+Thông tin đơn hàng (Order Information):
+Địa chỉ(Add):
+Người nhận hàng (Receiver): Số điện thoại (Tel):
+
+Tiền
+Thuế Thành tiền
+Đơn vị Tổng tiền Chiết Giá trước thuế
+STT Tên hàng hóa, dịch vụ Số lượng Đơn giá suất sau thuế
+tính hàng khấu thuế GTGT GTGT
+(No.) (Description) (Quantity) (Unit price) (Vat (Amount with
+(Unit) (Total) (Discount) (Amount) (Vat
+rate%) Vat) amount) www.einvoice.vn)
+-
+10 = 8 x
+1 2 3 4 5 6 = 4 x 5 7 8 = 6 - 7 9 11 = 8 + 10
+9
+
+1 Má heo tươi Suất 1 99.000 99.000 99.000 8% 7.920 106.920 0101300842
+2 Dẻ sườn bò Mỹ tươi Suất 1 199.000 199.000 199.000 8% 15.920 214.920
+3 Thịt bò Wagyu cắt lát Suất 1 389.000 389.000 389.000 8% 31.120 420.120 MST:
+4 Cơm rang cá hồi trứng tôm Suất 1 99.000 99.000 99.000 8% 7.920 106.920 -
+Sơn
+5 Nấm đùi gà nướng Suất 1 39.000 39.000 39.000 8% 3.120 42.120
+6 Đậu bắp Nhật nướng Suất 1 30.000 30.000 30.000 8% 2.400 32.400 Thái
+7 Cá hồi Carpaccio Suất 1 259.000 259.000 259.000 8% 20.720 279.720 nghệ
+8 Nước giải khát Tropical mix Chai/bình 1 45.000 45.000 45.000 8% 3.600 48.600 công 9 Nước Chanh Leo Ly/cốc 1 35.000 35.000 35.000 8% 2.800 37.800
+TỔNG CỘNG (GRAND TOTAL) 1.194.000 1.194.000 95.520 1.289.520 triển
+Trị giá chưa thuế Tổng tiền gồm thuế Phát
+Tổng tiền hàng Chiết khấu Tiền thuế GTGT
+Giá trị theo mức thuế GTGT Thuế suất GTGT GTGT
+(Total) (Discount) (VAT Amount) (Amount before VAT) (Amount including VAT) TNHH
+Tổng tiền không kê khai thuế(Amount without VAT) ty
+Tổng tiền không chịu thuế(Amount non-taxable) x Công
+Tổng tiền chịu thuế suất 0% (Amount at 0% VAT) 0%
+
+Tổng tiền chịu thuế suất 5% (Amount at 5% VAT) 5% EInvoice,
+Tổng tiền chịu thuế suất 10% (Amount at 10% VAT) 10%
+Tổng tiền chịu thuế suất khác (Amount at x% VAT) 8% 1.194.000 1.194.000 95.520 1.289.520 mềm
+Tổng cộng tiền thanh toán (Total amount) 1.194.000 1.194.000 95.520 1.289.520 phần
+Số tiền viết bằng chữ(Amount in words): Một triệu hai trăm tám mươi chín nghìn năm trăm hai mươi đồng bởi
+(Xuất
+Người mua hàng (Buyer) Đơn vị bán hàng (Seller)
+
+Signature Valid
+
+Ký bởi: CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NHÁNH
+
+MIỀN BẮC
+
+Ký ngày: 14/11/2025
+
+Mã nhận hóa đơn (Code for checking): B5UCI29RF tra cứu tại (Tracking): http://vat.ggg.com.vn/
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn / Need to check, compare when making, delivering, receiving invoices)
+Trang 1/1

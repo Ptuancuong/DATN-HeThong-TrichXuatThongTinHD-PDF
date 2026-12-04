@@ -1,0 +1,14 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [],
+  "notes": "HĐ thay thế cho HĐ K24THN số 778242 ngày 10/05/2024. Text layer đan 2 cột (người bán/người mua) — đã tách.",
+  "reviewed": false,
+  "doc_id": "3cf601010f36",
+  "created_at": "2026-11-25T16:33:21",
+  "updated_at": "2026-11-25T16:33:21",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

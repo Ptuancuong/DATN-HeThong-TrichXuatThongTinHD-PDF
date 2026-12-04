@@ -1,0 +1,348 @@
+{
+  "template_code": "0",
+  "series": "LT/22E",
+  "number": "0026000",
+  "issue_date": "2022-02-18",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "Số 222 Trần Duy Hưng, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 528879.0,
+  "total_tax": 31320.0,
+  "total_discount": null,
+  "total_payment": 560199.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 420760.0,
+      "tax_amount": 21039.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 26574.0,
+      "tax_amount": 2126.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 81545.0,
+      "tax_amount": 8155.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "LA KIM CUON COM GIMBAB & ROLL 10G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 25619.05,
+      "amount": 25619.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "B.BAO PHU MY CHAY SUA 200G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 10761.9,
+      "amount": 10762.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "3 SNACK OSTAR KIM CHI 28G",
+      "unit": "Gói",
+      "quantity": 2.0,
+      "unit_price": 5428.57,
+      "amount": 10857.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "BANH TRUNG TIPO 115G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 17714.29,
+      "amount": 17714.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "CAFE G7 3IN1 21*16G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 48095.24,
+      "amount": 48095.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "BANH GAO NUONG AN TAO BIEN 111.3G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 14351.85,
+      "amount": 14352.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "SNACK OISHI PHO MAT MIENG 39G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 5047.62,
+      "amount": 5048.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "SCU MEN SONG YAKULT 65ML*5 Lốc",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 22095.24,
+      "amount": 22095.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "SNACK OISHI BI DO 39G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 5047.62,
+      "amount": 5048.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "KIM CHI CAI THAO 100GR",
+      "unit": "Bịch",
+      "quantity": 1.0,
+      "unit_price": 12000.0,
+      "amount": 12000.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "NT DAU NANH MAGGI DAM DAC 300ML",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 12222.22,
+      "amount": 12222.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "SNACK SWING BIT TET 28G",
+      "unit": "Gói",
+      "quantity": 2.0,
+      "unit_price": 5523.81,
+      "amount": 11048.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "LA LOT 50G_(S)",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 4761.9,
+      "amount": 4762.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "NGO GAI/MUI TAU 50G_(S)",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 5238.1,
+      "amount": 5238.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "MI SIUKAY BO 127G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 10857.14,
+      "amount": 10857.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "CHUOI SAY DELTA VINAMIT 100G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 18190.48,
+      "amount": 18190.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "DANISH TRAI CAY 90G",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 11142.86,
+      "amount": 11143.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 18,
+      "kind": 1,
+      "name": "BANH CROISSANTS CAO CAP 70G",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 12095.24,
+      "amount": 12095.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 19,
+      "kind": 1,
+      "name": "BÁNH DONUT SOCOLA",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 9333.33,
+      "amount": 9333.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 20,
+      "kind": 1,
+      "name": "XX DUC BUCHER CP 450G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 62636.36,
+      "amount": 62636.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 21,
+      "kind": 1,
+      "name": "B.MAN THAU VIET QUAN SUA DUA 300G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 17619.05,
+      "amount": 17619.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 22,
+      "kind": 1,
+      "name": "NGO BAO TU 200G",
+      "unit": "Vỉ",
+      "quantity": 1.0,
+      "unit_price": 20857.14,
+      "amount": 20857.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 23,
+      "kind": 1,
+      "name": "SCU YO-MOST PF 170ML*4 LUU",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 27047.62,
+      "amount": 27048.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 24,
+      "kind": 1,
+      "name": "DUA LEO VGAP 500G",
+      "unit": "Vỉ",
+      "quantity": 1.0,
+      "unit_price": 17047.62,
+      "amount": 17048.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 25,
+      "kind": 1,
+      "name": "COC CAY",
+      "unit": "Kg",
+      "quantity": 0.802,
+      "unit_price": 38000.24,
+      "amount": 30476.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 26,
+      "kind": 1,
+      "name": "OI GIONG DAI LOAN",
+      "unit": "Kg",
+      "quantity": 0.58,
+      "unit_price": 14190.48,
+      "amount": 8230.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 27,
+      "kind": 1,
+      "name": "OT CHUONG DO VIETGAP",
+      "unit": "Kg",
+      "quantity": 0.206,
+      "unit_price": 59902.91,
+      "amount": 12340.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 28,
+      "kind": 1,
+      "name": "NRC GIFT H.TRA CHANH 800G",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 18909.09,
+      "amount": 18909.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 29,
+      "kind": 1,
+      "name": "NTL PET PEPSI 330ML STING VANG",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 7047.62,
+      "amount": 7048.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 30,
+      "kind": 1,
+      "name": "SCU LEN MEN BETAGEN CAM 140ML",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 8000.0,
+      "amount": 8000.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 31,
+      "kind": 1,
+      "name": "SUA TH MILK KD 180ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 32190.48,
+      "amount": 32190.0,
+      "tax_rate": "5%"
+    }
+  ]
+}

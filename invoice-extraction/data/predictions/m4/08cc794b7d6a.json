@@ -1,0 +1,98 @@
+{
+  "template_code": "1",
+  "series": "C25MCK",
+  "number": "4124",
+  "issue_date": "2025-06-06",
+  "tax_authority_code": "M1-25-HCLAD-10000207736",
+  "seller_name": "CÔNG TY CỔ PHẦN CHUỖI NHÀ HÀNG SVN",
+  "seller_tax_code": "0110271789",
+  "seller_address": "Số 48 phố Đào Tấn, Phường Cống Vị, Quận Ba Đình, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 633000.0,
+  "total_tax": 50640.0,
+  "total_discount": 50000.0,
+  "total_payment": 683640.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 633000.0,
+      "tax_amount": 50640.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Seafood Chowder (Súp Hải Sản)",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 29000.0,
+      "amount": 29027.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "French Fried (Khoai Tây Chiên)",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 49000.0,
+      "amount": 49046.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Steak & Frite",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 249000.0,
+      "amount": 249234.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Mỳ Ý Sốt Kem Nấm",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 129000.0,
+      "amount": 129120.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Mỳ Ý Cá Hồi & Mực Sốt Tomyum",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 149000.0,
+      "amount": 149139.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Nước Ép Dưa Hấu",
+      "unit": "Ly",
+      "quantity": 1.0,
+      "unit_price": 39000.0,
+      "amount": 39037.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Nước Ép Dứa",
+      "unit": "Ly",
+      "quantity": 1.0,
+      "unit_price": 39000.0,
+      "amount": 39037.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

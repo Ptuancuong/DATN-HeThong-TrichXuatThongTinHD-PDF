@@ -1,0 +1,75 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+(Bản thể hiện của hóa đơn điện tử) Ký hiệu (Serial No): 1C25MNT
+(Electronic invoice display) Số(No.): 1755
+
+Ngày (date) 09 tháng (month) 08 năm (year) 2025
+
+Mã của cơ quan thuế: M1-25-IR0EJ-00000004714
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH BẾP QUÁN
+
+Mã số thuế(Tax code): 0109665436
+
+Địa chỉ(Address): Số 30, Phố Núi Trúc, Phường Giảng Võ, Thành phố Hà Nội, Việt Nam
+
+Điện thoại (Tel): Email: chukyso375@gmail.com
+
+Số tài khoản (A/C No):
+
+Họ tên người mua hàng (Buyer's fullname):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội
+
+Mã số thuế(Tax code): 0102775246
+
+Căn cước công dân (Identity Card):
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Số tài khoản (A/C No): Tại (At):
+
+Thành tiền Thuế
+Thành tiền
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá chưa thuế suất Tiền thuế
+sau thuế
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount before (VAT (VAT amount)
+(VAT amount)
+VAT) rate)
+
+1 TRÀ SÂM DỨA (N) BÌNH 1 48.000 48.000 8% 3.840 51.840
+
+Bò nướng lá lốt cuốn bánh
+2 SUAT 1 188.000 188.000 8% 15.040 203.040
+tráng
+
+Tào phớ non chiên giòn với trà
+3 SUAT 1 118.000 118.000 8% 9.440 127.440
+bông
+
+Thuế suất
+Tổng hợp Tổng tiền chưa thuế Tổng tiền thuế Giá trị thanh toán
+(VAT
+(Summary) (Amount before VAT) (VAT amount) (Total amount)
+rate)
+
+Tổng tiền chịu thuế suất (Total amount) : 8% 354.000 28.320 382.320
+
+Tổng cộng tiền thanh toán (Total payment): 354.000 28.320 382.320
+
+Tổng số tiền viết bằng chữ: Ba trăm tám mươi hai nghìn ba trăm hai mươi đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+
+(Sign, Fullname) (Sign, Fullname)
+
+Signature valid
+
+Được ký bởi: CÔNG TY TNHH BẾP QUÁN
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: 23brancpsj
+Ngày ký: 09/08/2025 08:42 PM
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - MST: 0106026495 - Hotline: 0901 80 16 18)

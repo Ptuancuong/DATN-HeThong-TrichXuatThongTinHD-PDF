@@ -1,0 +1,14 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [],
+  "notes": "2 dòng hàng khuyến mại giá 0 → kind 2. Dòng thuế 8% toàn 0 bỏ.",
+  "reviewed": false,
+  "doc_id": "81f404dc7854",
+  "created_at": "2026-11-25T16:23:44",
+  "updated_at": "2026-11-25T16:23:44",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

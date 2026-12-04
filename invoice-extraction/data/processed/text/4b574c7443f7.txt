@@ -1,0 +1,80 @@
+CÔNG TY CỔ PHẦN CHUỖI NHÀ HÀNG SVN
+
+Địa chỉ(Address): Số 48 Phố Đào Tấn, Phường Giảng Võ, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế(Tax code): 0110271789
+
+Số tài khoản (A/C No):
+
+Mở tại (At):
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+Ký hiệu (Serial No): 1C26MDE
+(Bản thể hiện của hóa đơn điện tử)
+Số(No.): 1373
+Ngày (date) 21 tháng (month) 02 năm (year) 2026
+
+Mã của cơ quan thuế: M1-26-HCLAD-00000097896
+
+Họ tên người mua hàng (Buyer's fullname):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế(Tax code): 0102775246
+
+Hình thức thanh toán (Payment method): TM/CK Số tài khoản (A/C No):
+
+Tại (At):
+
+Số định danh cá nhân/CCCD (Identity Card):
+
+Mã số ĐV có QHNS (Budget Unit Code): Hộ chiếu (Passport):
+
+Tiền chiết Thuế Tiền
+Thành tiền Thành tiền có
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá khấu suất thuế
+(Amount before thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price) (Discount (VAT (VAT
+VAT) (Amount)
+amount) rate) amount)
+
+1 2 3 4 5 6 = 4 x 5 7 8 9 = 6 x 8 10 = (6 - 7) + 9
+
+1 Buffet Business 329K Suất 5 329.000 1.645.000 0 8% 131.600 1.776.600
+
+2 Buffet Trẻ Em 100k Suất 1 100.000 100.000 0 8% 8.000 108.000
+
+3 7 Up Lon 3 25.000 75.000 0 10% 7.500 82.500
+
+4 Twister Lon 2 30.000 60.000 0 10% 6.000 66.000
+
+Tổng tiền hàng (Total amount): 1.880.000
+
+Tổng tiền chiết khấu (Total discount): 0
+
+Tổng tiền chưa thuế GTGT (Amount without VAT): 1.880.000
+
+Tổng tiền thuế GTGT (VAT amount): 153.100
+
+Tổng cộng tiền thanh toán (Total payment): 2.033.100
+
+Số tiền viết bằng chữ(In words):Hai triệu không trăm ba mươi ba nghìn một trăm đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+
+(Sign, Fullname) (Sign, Fullname)
+
+Signature valid
+
+Được ký bởi: CÔNG TY CỔ PHẦN CHUỖI NHÀ HÀNG SVN
+
+Ngày ký: 21/02/2026 06:32 PM
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: WD_2621021724020ML6Z
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - MST: 0106026495 - Hotline: 0901 80 16 18)

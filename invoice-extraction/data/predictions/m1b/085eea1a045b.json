@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C25MTM",
+  "number": "1138",
+  "issue_date": "2025-01-17",
+  "tax_authority_code": "M1-25-RUWIA-04017052797",
+  "seller_name": null,
+  "seller_tax_code": "0310362754-004",
+  "seller_address": "Tầng 2, Tòa nhà Corner Stone, 16 Phan Chu Trinh, Phường Phan Chu Trinh, Quận Hoàn Kiếm, TP. Hà Nội",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm - Quận Hai Bà Trưng - Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 183333.0,
+  "total_tax": 14667.0,
+  "total_discount": null,
+  "total_payment": 198000.0,
+  "tax_breakdown": [],
+  "items": []
+}

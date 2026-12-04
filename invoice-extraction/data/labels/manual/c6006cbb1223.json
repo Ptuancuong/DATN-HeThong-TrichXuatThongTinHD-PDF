@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "C24THN",
+  "number": "16230",
+  "issue_date": "2024-03-27",
+  "tax_authority_code": "00372228F5FFBA4057A53EE954EA3B93DA",
+  "seller_name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI MÁY TÍNH AN PHÁT",
+  "seller_tax_code": "0108940873",
+  "seller_address": "Tầng 5, Số 49 phố Thái Hà, Phường Trung Liệt, Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 861818.0,
+  "total_tax": 86182.0,
+  "total_discount": null,
+  "total_payment": 948000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 861818.0,
+      "tax_amount": 86182.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Bàn phím cơ máy tính Darkflash GD100 Brown sugar",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 544545.0,
+      "amount": 544545.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Chuột vi tính Fuhlen G90",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 317273.0,
+      "amount": 317273.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

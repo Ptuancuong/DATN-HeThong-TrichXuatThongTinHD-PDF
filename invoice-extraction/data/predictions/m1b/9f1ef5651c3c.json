@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C23MTT",
+  "number": "00002050",
+  "issue_date": "2023-06-19",
+  "tax_authority_code": "M1-23-EYZS7-00000002050",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI BIWON VIỆT NAM",
+  "seller_tax_code": "0105945224",
+  "seller_address": "T0905, Tầng 9 Tòa nhà Keangnam 72 tầng, Phường Mễ Trì, Quận Nam Từ Liêm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1100000.0,
+  "total_tax": 110000.0,
+  "total_discount": null,
+  "total_payment": 1210000.0,
+  "tax_breakdown": [],
+  "items": []
+}

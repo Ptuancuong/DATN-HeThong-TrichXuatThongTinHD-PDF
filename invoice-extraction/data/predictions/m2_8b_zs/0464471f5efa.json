@@ -1,0 +1,188 @@
+{
+  "template_code": "1",
+  "series": "C26MBE",
+  "number": "50633584",
+  "issue_date": "2026-06-20",
+  "tax_authority_code": "M1-26-CPN7O-06046309491",
+  "seller_name": "Chi nhánh Hà Nội - Công ty Cổ phần Dịch vụ Thương mại Tổng hợp Wincommerce",
+  "seller_tax_code": "0104918404-002",
+  "seller_address": "Tầng 6, Tòa nhà Trung tâm Quốc tế, số 17 Ngô Quyền, phường Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM, CK, Khác",
+  "currency": "VND",
+  "total_before_tax": 780925.0,
+  "total_tax": 62475.0,
+  "total_discount": null,
+  "total_payment": 843400.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 780925.0,
+      "tax_amount": 62475.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "AJI-QUICK Bột Tẩm Khô Chiên Giòn",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 15000.0,
+      "amount": 15000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "G7 Café hòa tan 3in1 336g (21*16g) HOP",
+      "unit": "HOP",
+      "quantity": 1.0,
+      "unit_price": 74630.0,
+      "amount": 74630.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "HƯƠNG NGUYÊN Bánh đậu xanh",
+      "unit": "HOP",
+      "quantity": 1.0,
+      "unit_price": 41667.0,
+      "amount": 41667.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "KORENO Mì vị bò cay 100g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 11111.0,
+      "amount": 11111.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "KORENO Paldo Mì vị kim chi 100g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 11111.0,
+      "amount": 11111.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "LAYS Snack vị Tảo biển Nori 95g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 20000.0,
+      "amount": 20000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "OPERA Bánh Mềm Kiểu Âu Vị Socola 280g",
+      "unit": "HOP",
+      "quantity": 1.0,
+      "unit_price": 56944.0,
+      "amount": 56944.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "OSTAR Snack vị Kim Chi H.Quốc",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 10463.0,
+      "amount": 10463.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "SENSODYNE BCĐR Sensitivity&gum soft 1x1",
+      "unit": "VI",
+      "quantity": 2.0,
+      "unit_price": 61111.0,
+      "amount": 122222.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "SENSODYNE KĐR RAPIDACTION WHITENING 100G",
+      "unit": "HOP",
+      "quantity": 1.0,
+      "unit_price": 90000.0,
+      "amount": 90000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "STAHAUS Găng tay TPE size L",
+      "unit": "C/H",
+      "quantity": 1.0,
+      "unit_price": 26852.0,
+      "amount": 26852.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "SUNLIGHT NRC thiên nhiên chai",
+      "unit": "CHA",
+      "quantity": 1.0,
+      "unit_price": 31852.0,
+      "amount": 31852.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "TÂN VIỆT bắp nếp non gói 130g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 39352.0,
+      "amount": 39352.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "TRESEMME dầu gội salon rebond",
+      "unit": "CHA",
+      "quantity": 1.0,
+      "unit_price": 156481.0,
+      "amount": 156481.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "VINAMILK Sữa dinh dưỡng socola",
+      "unit": "G1",
+      "quantity": 3.0,
+      "unit_price": 7778.0,
+      "amount": 23333.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "WAKE-UP Café Sài Gòn 456g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 49907.0,
+      "amount": 49907.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

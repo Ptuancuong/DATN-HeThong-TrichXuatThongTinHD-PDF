@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C23TNK",
+  "number": "00000009",
+  "issue_date": "2023-02-15",
+  "tax_authority_code": "00450E06E47F5548F4BF125821B84DA772",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI VÀ XUẤT NHẬP KHẨU GNA",
+  "seller_tax_code": "0108310215",
+  "seller_address": "Số 15, ngõ 259, phố Yên Hoà, tổ 23, Phường Yên Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK Tài khoản / Acct. No",
+  "currency": "VND",
+  "total_before_tax": 16545455.0,
+  "total_tax": 1654545.0,
+  "total_discount": null,
+  "total_payment": 18200000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 16545455.0,
+      "tax_amount": 1654545.0
+    }
+  ],
+  "items": []
+}

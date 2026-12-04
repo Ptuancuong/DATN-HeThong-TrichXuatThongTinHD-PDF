@@ -1,0 +1,66 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+(Bản thể hiện của hóa đơn điện tử) Ký hiệu (Serial No): 1C23MYY
+(Electronic invoice display) Số(No.): 309
+
+Ngày (date) 25 tháng (month) 03 năm (year) 2023
+
+Mã của cơ quan thuế: M1-23-03OHQ-00000000309
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH BẢO TUẤN ANH
+
+Mã số thuế(Tax code): 0110060403
+
+Địa chỉ(Address): Số 109-110 K1 Phố Hào Nam, Phường Cát Linh, Quận Đống Đa, Thành phố Hà Nội, Việt Nam
+
+Điện thoại (Tel): Email: Thuydungle.2408@gmail.com
+
+Fax: Website:
+
+Số tài khoản (A/C No):
+
+Tên khách hàng (Customer's name): Công ty TNHH tin học Nhất Nam
+
+Địa chỉ(Address): Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội
+
+Mã số thuế(Tax code): 0102775246
+
+Căn cước công dân (Identity Card):
+
+Số điện thoại (Tel):
+
+Số tài khoản (A/C No): Tại (At):
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount)
+
+(1) (2) (3) (4) (5) (6) = (4) x (5)
+
+1 Buffet 299k/ng suất 3 299.000 897.000
+
+2 CoCaCoLa lon 4 22.000 88.000
+
+Cộng tiền hàng (Total amount): 985.000
+
+Thuế suất GTGT (VAT rate): 10% Tiền thuế GTGT (VAT amount): 98.500
+
+Tổng cộng tiền thanh toán (Total payment): 1.083.500
+
+Số tiền viết bằng chữ(In words):Một triệu không trăm tám mươi ba nghìn năm trăm đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+
+(Sign, Fullname) (Sign, Fullname)
+
+Signature valid
+
+Được ký bởi: CÔNG TY TNHH BẢO TUẤN ANH
+
+Ngày ký: 25/03/2023 10:32 CH
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: 29EF66EC
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - MST: 0106026495 - Hotline: 0901 80 16 18)

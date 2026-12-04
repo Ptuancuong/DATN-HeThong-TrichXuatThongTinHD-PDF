@@ -1,0 +1,42 @@
+CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ CỔNG VÀNG
+GOLDEN GATE TRADE & SERVICE JSC
+Số 60, Phố Giang Văn Minh, P. Đội Cấn, Q. Ba Đình, TP. Hà Nội, VN
+Số điện thoại: 0243.222 3000 Fax: 0243.722 6354
+Mã số thuế: 0 1 0 2 7 2 1 1 9 1
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số: 01GTKT0/003
+Ký hiệu: MN/19E
+(VAT INVOICE)
+Số HĐ: 0011779
+Ngày/Date: 01 tháng 01 năm 2022
+Số Bill: 14
+Địa điểm bán hàng (Restaurant): Nhà hàng Kpub Lê Văn Lương
+Họ tên người mua hàng (Buyer):
+Tên đơn vị (Company): Công ty TNHH tin học Nhất Nam
+Địa chỉ (Address): Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội
+Mã số thuế (Tax code): 0102775246 Hình thức TT (Payment term): TM/CK
+Số tài khoản (Bank A/C): Ngân hàng (Bank name):
+
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá Thành tiền
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount)
+
+1 Dịch vụ ăn uống 1.194.000
+
+Cộng tiền hàng (Total): 1.194.000
+
+Thuế suất GTGT (VAT rate): 10 % Tiền thuế GTGT (VAT amount): 119.400
+
+Tổng cộng tiền hàng (Grand total): 1.313.400
+
+Số tiền viết bằng chữ: Một triệu ba trăm mười ba nghìn bốn trăm đồng
+(Amount in words)
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Signature Valid
+Ký bởi: CÔNG TY CỔ PHẦN THƯƠNG MẠI
+DỊCH VỤ CỔNG VÀNG
+Ký ngày: 01/01/2022
+
+Mã nhận hóa đơn: KP010TVYQF8TK Tra cứu tại website: http://vat.ggg.com.vn/
+(Cần kiểm tra, đối chiếu khi lập, giao nhận hóa đơn)
+Tra cứu thông tin phát hành hóa đơn tại: http://tracuuhoadon.gdt.gov.vn theo MST: 0102721191 ngày 30/12/2019

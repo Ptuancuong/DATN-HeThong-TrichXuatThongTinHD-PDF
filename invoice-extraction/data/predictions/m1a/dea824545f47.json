@@ -1,0 +1,112 @@
+{
+  "template_code": "1",
+  "series": "C23TVP",
+  "number": "00000682",
+  "issue_date": "2023-03-05",
+  "tax_authority_code": "00015B1825063A44DC921E84B3CF2854BF",
+  "seller_name": "CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS",
+  "seller_tax_code": "0313168515-003",
+  "seller_address": "Số 11B Ngõ Bảo Khánh, Phường Hàng Trống - Hoàn Kiếm - Thành phố Hà Nội",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 1537800.0,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dịch vụ ăn uống theo bill số 115891 - 05/03/2023 (H) Pizza 5 loại phô mai nhà làm",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 140000.0,
+      "amount": null,
+      "tax_rate": "140%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "(H) Pizza 4 loại phô mai nhà làm",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 120000.0,
+      "amount": null,
+      "tax_rate": "120%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Coca Cola",
+      "unit": null,
+      "quantity": 2.0,
+      "unit_price": 32000.0,
+      "amount": null,
+      "tax_rate": "64.0001%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Dưa hấu",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 48000.0,
+      "amount": null,
+      "tax_rate": "48.0001%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Thơm",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 48000.0,
+      "amount": null,
+      "tax_rate": "48.0001%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Sò điệp Hokkaido Gratin với xốt Miso ngọt",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 199000.0,
+      "amount": null,
+      "tax_rate": "199%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "(H) Pizza Sashimi cá hồi kèm phô mai Ricotta và xốt hành",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 135000.0,
+      "amount": null,
+      "tax_rate": "135%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Mì Ý xốt kem với cua và xốt cà chua",
+      "unit": null,
+      "quantity": 2.0,
+      "unit_price": 248000.0,
+      "amount": null,
+      "tax_rate": "496%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Salad cá hồi, bơ và phô mai Ricotta kèm xốt đậu nành Giải pháp Hóa đơn Điện tử Hóa đơn Điện tử (HĐĐT)",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 148000.0,
+      "amount": null,
+      "tax_rate": "148%"
+    }
+  ]
+}

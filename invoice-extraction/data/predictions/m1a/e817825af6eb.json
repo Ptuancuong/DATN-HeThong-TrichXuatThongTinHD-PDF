@@ -1,0 +1,82 @@
+{
+  "template_code": "1",
+  "series": "C26MGG",
+  "number": "31677",
+  "issue_date": "2026-01-03",
+  "tax_authority_code": null,
+  "seller_name": "Tầng 6, Tòa nhà Toyota, 315 Trường Chinh, Phường Phương Liệt, Thành phố Hà Nội, Việt Nam Ký hiệu (Serial): 1C26MGG",
+  "seller_tax_code": "0102721191-068",
+  "seller_address": "L4-30 TTTM Vincom Megamall Ocean Park, Xã Gia Lâm,",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1204000.0,
+  "total_tax": 96900.0,
+  "total_discount": null,
+  "total_payment": 1300900.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dẻ sườn Hoàng đế và Dẻ sườn xốt Galbi",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 5.49000549000549e+29,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Nấm nướng",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 2.9000290002900085e+24,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Coca Cola Lon 320ml",
+      "unit": "Lon",
+      "quantity": 1.0,
+      "unit_price": 2.900029000290001e+25,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Nước Ép Dưa Hấu",
+      "unit": "Ly/cốc",
+      "quantity": 1.0,
+      "unit_price": 4.900049000490009e+24,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Cơm bát đá nóng",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 1.09000109000109e+28,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Combo Dẻ sườn bò và Má heo",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 4.39000439000439e+29,
+      "amount": null,
+      "tax_rate": null
+    }
+  ]
+}

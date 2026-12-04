@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C22THL",
+  "number": "6406",
+  "issue_date": "2022-12-25",
+  "tax_authority_code": "0074469DA98AC44E40979C6D567C122BDF",
+  "seller_name": "BÒ TƠ QUÁN MỘC",
+  "seller_tax_code": "0107742477",
+  "seller_address": "Số 16, ngách 145/49, phố Quan Nhân, Phường Nhân Chính, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 898000.0,
+  "total_tax": 71840.0,
+  "total_discount": null,
+  "total_payment": 969840.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 898000.0,
+      "tax_amount": 71840.0
+    }
+  ],
+  "items": []
+}

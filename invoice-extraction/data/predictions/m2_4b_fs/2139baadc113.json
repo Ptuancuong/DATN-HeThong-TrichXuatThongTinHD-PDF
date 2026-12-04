@@ -1,0 +1,38 @@
+{
+  "template_code": "0",
+  "series": "MN/19E",
+  "number": "0011779",
+  "issue_date": "2022-01-01",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ CỔNG VÀNG",
+  "seller_tax_code": "0102721191",
+  "seller_address": "Số 60, Phố Giang Văn Minh, P. Đội Cấn, Q. Ba Đình, TP. Hà Nội, VN",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1194000.0,
+  "total_tax": 119400.0,
+  "total_discount": null,
+  "total_payment": 1313400.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 1194000.0,
+      "tax_amount": 119400.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dịch vụ ăn uống",
+      "unit": "1.194.000",
+      "quantity": null,
+      "unit_price": null,
+      "amount": 1194000.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

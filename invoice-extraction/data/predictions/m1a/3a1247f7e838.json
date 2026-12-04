@@ -1,0 +1,182 @@
+{
+  "template_code": null,
+  "series": null,
+  "number": "0342175",
+  "issue_date": "2022-01-04",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "Số 222 Trần Duy Hưng, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 553031.0,
+  "total_tax": 40565.0,
+  "total_discount": null,
+  "total_payment": 593596.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "SNACK OISHI BI DO 39G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "BANH CHOCOPIE ORION CACAO 12P 360G GAO ST ITA-RICE 5KG",
+      "unit": "Hộp Gói",
+      "quantity": 11.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "SNACK OSTAR KIM CHI 28G",
+      "unit": "Gói",
+      "quantity": 2.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "XX DUC BUCHER CP 450G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "MĂNG TÂY XANH 300 GR",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "NGO BAO TU 200G",
+      "unit": "Vỉ",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "MY CHU 3D 500G00G300G 100G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "CHUOI SAY DELTA VINAMIT 100G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "NAM DUI GA 250G LH",
+      "unit": "Vỉ",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "XX HAPPY VISSAN 500G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "TUONG OT CHOLIMEX 270G",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "NGONG TOI 200G",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "KHOAI TAY (BAC)",
+      "unit": "Kg",
+      "quantity": 0.472,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "LA LOT 50G_(S)",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "NGO GAI/MUI TAU 50G_(S)",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 18,
+      "kind": 1,
+      "name": "DAU HAO MAGGI 350G Theo phiếu thanh toán (ticket) số 006047940 04/01/2022",
+      "unit": "Chai ngày",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "10%"
+    }
+  ]
+}

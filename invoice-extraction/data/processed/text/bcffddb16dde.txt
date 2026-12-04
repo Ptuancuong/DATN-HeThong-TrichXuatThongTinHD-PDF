@@ -1,0 +1,55 @@
+HÓA ĐƠN Ký hiệu: 1C22TNT
+GIÁ TRỊ GIA TĂNG Số: 00001459
+(Bản thể hiện của hóa đơn điện tử)
+Ngày 2 tháng 5 năm 2022
+Mã tra cứu: 23d5f108
+Mã CQT: 000DC0253B6A7E4AE094D9AA4BE3DD6C9A
+
+Đơn vị bán hàng: CÔNG TY TNHH DỊCH VỤ NHÀ HÀNG NGỌC TÚ
+Mã số thuế: 0107779452
+Số 26C Trần Hưng Đạo, Phường Phan Chu Trinh, Quận Hoàn Kiếm, Thành phố Hà Nội,
+Địa chỉ:
+Việt Nam
+Điện thoại: 0916717484
+Số tài khoản:
+Tại ngân hàng:
+
+Họ tên người mua hàng: .
+Tên đơn vị: CÔNG TY TNHH TIN HỌC NHẤT NAM
+Địa chỉ: Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Số tài khoản:
+Hình thức thanh toán: Tiền mặt hoặc chuyển khoản Mã số thuế: 0 1 0 2 7 7 5 2 4 6
+
+Đơn vị Số
+STT Tên hàng hóa Đơn giá Thành tiền
+tính lượng
+
+1 2 3 4 5 6=4x5
+
+1 COMBO 4 NEW Combo 1 1.413.000 1.413.000
+
+2 Nước suối Chai 2 15.000 30.000
+
+3 Coca Lon 1 25.000 25.000
+
+4 7up lon sleek 330ml lon 1 25.000 25.000
+
+Cộng tiền hàng: 1.493.000
+
+Thuế suất GTGT: 8 % Tiền thuế GTGT: 119.440
+
+Tổng cộng tiền thanh toán: 1.612.440
+
+Số tiền bằng chữ: MỘT TRIỆU SÁU TRĂM MƯỜI HAI NGHÌN BỐN TRĂM BỐN MƯƠI ĐỒNG
+
+Người mua hàng Người bán hàng
+(Ký, ghi rõ họ, tên) (Ký, ghi rõ họ, tên)
+
+Signature Valid
+Được ký bởi CÔNG TY TNHH DỊCH VỤ NHÀ
+HÀNG NGỌC TÚ
+
+(Cần kiểm tra, đối chiếu khi lập, giao nhận hóa đơn)
+(Khởi tạo từ Phần mềm VN-Invoice - Công ty Cổ phần Giải pháp Hóa đơn điện tử Việt Nam - 0101352495 )
+(Dịch vụ cung cấp bởi VNSoft.vn - Tổng đài hỗ trợ: 19006691)
+(Link tra cứu hóa đơn: https://tracuu.v50.vninvoice.vn/)

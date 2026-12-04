@@ -1,0 +1,203 @@
+{
+  "template_code": "1",
+  "series": "C26MBE",
+  "number": "38595963",
+  "issue_date": "2026-05-15",
+  "tax_authority_code": "M1-26-CPN7O-05046404751",
+  "seller_name": "Chi nhánh Hà Nội - Công ty Cổ phần Dịch vụ Thương mại Tổng hợp Wincommerce",
+  "seller_tax_code": "0104918404-002",
+  "seller_address": "Tầng 6, Tòa nhà Trung tâm Quốc tế, số 17 Ngô Quyền, phường Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM, CK, Khác",
+  "currency": "VND",
+  "total_before_tax": 899000.0,
+  "total_tax": 62123.0,
+  "total_discount": null,
+  "total_payment": 899000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 160952.0,
+      "tax_amount": 8048.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 675925.0,
+      "tax_amount": 54075.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "BVS Diana Băng Quần Comfy Night",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 49907.0,
+      "amount": 49907.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "CLOSEUP KDR WhiteNow",
+      "unit": "TUY",
+      "quantity": 1.0,
+      "unit_price": 40741.0,
+      "amount": 40741.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "CLOSEUP KDR WhiteNow khoáng",
+      "unit": "TUY",
+      "quantity": 1.0,
+      "unit_price": 40741.0,
+      "amount": 40741.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "FRISTI Sữa chua uống hương nho",
+      "unit": "G6",
+      "quantity": 1.0,
+      "unit_price": 23611.0,
+      "amount": 23611.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "HA NOI Giấy vệ sinh 6 cuộn 3 lớp có",
+      "unit": "LOC",
+      "quantity": 2.0,
+      "unit_price": 61111.0,
+      "amount": 122222.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "KODOMO Kem đánh răng 45g (dâu )",
+      "unit": "TUY",
+      "quantity": 1.0,
+      "unit_price": 20000.0,
+      "amount": 20000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "KODOMO Kem đánh răng 45g (nho)",
+      "unit": "TUY",
+      "quantity": 1.0,
+      "unit_price": 20000.0,
+      "amount": 20000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "KORENO Mì vị bò cay 100g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 11111.0,
+      "amount": 11111.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "KORENO Paldo Mì vị kim chi 100g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 11111.0,
+      "amount": 11111.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "KUN STC hương nho hộp 110ml*4",
+      "unit": "G4",
+      "quantity": 1.0,
+      "unit_price": 17130.0,
+      "amount": 17130.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "LACTACYD MILKY Sữa tắm gội trẻ",
+      "unit": "CHA",
+      "quantity": 1.0,
+      "unit_price": 156481.0,
+      "amount": 156481.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "LAYS Snack K.Tây Tự nhiên Classic",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 20370.0,
+      "amount": 20370.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "LAYS Snack Sườn nướng BBQ Brazil",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 20000.0,
+      "amount": 20000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "MISTORI STC thạch vị nho 180ml x4",
+      "unit": "G4",
+      "quantity": 1.0,
+      "unit_price": 36944.0,
+      "amount": 36944.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "Táo Breeze NZL xô 1kg",
+      "unit": "HOP",
+      "quantity": 1.0,
+      "unit_price": 160952.0,
+      "amount": 160952.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "VINAMILK STT ít đường F220ml",
+      "unit": "G1",
+      "quantity": 6.0,
+      "unit_price": 7778.0,
+      "amount": 46667.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "VINAMILK Sữa dinh dưỡng socola",
+      "unit": "G1",
+      "quantity": 5.0,
+      "unit_price": 7778.0,
+      "amount": 38889.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

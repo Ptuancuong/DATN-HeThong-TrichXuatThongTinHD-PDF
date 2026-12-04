@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C23TAP",
+  "number": "22010",
+  "issue_date": "2023-04-14",
+  "tax_authority_code": "001A8F09A3B20E484B91793EEA7EC53271",
+  "seller_name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI MÁY TÍNH AN PHÁT",
+  "seller_tax_code": "0108940873",
+  "seller_address": "Tầng 5, Số 49 phố Thái Hà, Phường Trung Liệt, Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 7850000.0,
+  "total_tax": 785000.0,
+  "total_discount": null,
+  "total_payment": 8635000.0,
+  "tax_breakdown": [],
+  "items": []
+}

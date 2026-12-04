@@ -1,0 +1,68 @@
+{
+  "template_code": "1",
+  "series": "C26MTM",
+  "number": "5805",
+  "issue_date": "2026-05-18",
+  "tax_authority_code": "M1-26-RCYGE-04018090677",
+  "seller_name": "CÔNG TY TNHH NEWCO 2",
+  "seller_tax_code": "0319149043",
+  "seller_address": "15B/8, đường Lê Thánh Tôn, Phường Sài Gòn, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, phường bạch mai, hà nội",
+  "payment_method": "TM/CK -",
+  "currency": "VND",
+  "total_before_tax": 455555.0,
+  "total_tax": 36445.0,
+  "total_discount": null,
+  "total_payment": 492000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 201852.0,
+      "tax_amount": 16148.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 82407.0,
+      "tax_amount": 6593.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 171296.0,
+      "tax_amount": 13704.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Mỳ Ý Thịt Heo Xông Khói Xốt Kem Mới Phần 2",
+      "unit": "không có đơn vị tính trong văn bản, nhưng có thể suy ra là phần (unit: phần)",
+      "quantity": 1.0,
+      "unit_price": 100925.93,
+      "amount": 201852.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Mỳ Ý Xúc Xích Xốt Marinara Mới Phần 1",
+      "unit": "phần",
+      "quantity": 1.0,
+      "unit_price": 82407.41,
+      "amount": 82407.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Pizza Tôm Xốt Phô Mai 9\" Đế Vừa Phần 1",
+      "unit": "phần",
+      "quantity": 1.0,
+      "unit_price": 171296.3,
+      "amount": 171296.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

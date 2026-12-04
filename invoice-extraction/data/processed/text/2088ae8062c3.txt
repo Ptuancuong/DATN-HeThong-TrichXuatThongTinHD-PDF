@@ -1,0 +1,67 @@
+CÔNG TY TNHH ĐỨC NHÂN
+Mã số thuế (Tax code): 0100233368
+Địa chỉ (Address): Số 23L Hai Bà Trưng, P.Tràng Tiền,Q. Hoàn Kiếm, TP.Hà Nội,Việt Nam
+Điện thoại (Tel.): 02438241166 Fax: 02438265482
+Email: nganducnhan1970@gmail.com Website:
+Số tài khoản (Account No.): 0011002007672 Tại ngân hàng (At): Sở giao dịch Ngân hàng
+Vietcombank
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial) : 1C24TTC
+(VAT INVOICE) Số (No.) : 1007
+MCCQT: 005850990183D0412EA0E47FF531FEFF9E
+Ngày(Date) 21 tháng (month) 01 năm (year) 2024
+
+Địa điểm bán hàng (Point of Sale): CÔNG TY TNHH ĐỨC NHÂN - NHÀ HÀNG HOA QUỲNH 22
+Địa chỉ (Address): Tầng B1, Gian hàng số 6, Đường số 9- Khu TTTM Vincom Mega Maill - Times City- 458 Minh Khai, Phường Vĩnh Tuy, Quận
+Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Họ tên người mua hàng (Buyer's Name): -
+Tên đơn vị (Company's Name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Mã số thuế (Tax code): 0102775246 Fax:
+Số điện thoại (Tel.): Email: dacthao246@gmail.com
+Hình thức thanh toán (Payment method): TM/CK Loại tiền (Currency): VND Tỷ giá (Exchange rate) :
+Thành tiền trước Thuế suất Thành tiền sau
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá
+thuế (%) thuế
+(No.) (Name of goods, services) (Unit) (Quantity) (Unit Price)
+(Excluding vat) (VAT rate) (Including vat)
+
+(1) (2) (3) (4) (5) (6) = (4) x (5) (7) (8)
+
+1 Mỳ Ý Hải Sản Xốt Kem Phần 1 230.000 230.000 8% 248.400
+
+Thăn Bò Mỹ Nhập Khẩu Nướng Kèm
+
+2 Ngô Nướng, Khoai Tây Bổ Cau Chiên & Phần 1 340.000 340.000 8% 367.200
+
+Rau Trộn
+
+3 Nước Dưa Hấu Ly 1 55.000 55.000 8% 59.400
+
+Bánh Pizza Tôm, Sò Điệp, Cua Thanh
+4 Phần 1 185.000 185.000 8% 199.800
+Cỡ Nhỏ (#10 S)
+
+Tổng hợp Thuế suất Trị giá trước thuế VAT Tiền thuế GTGT Trị giá thanh toán
+(In summary) (VAT rate) (Amount excluding VAT) (VAT amount) (Amount including VAT)
+Hàng hoá, dịch vụ không chịu thuế -
+0%
+Hàng hoá, dịch vụ chịu thuế suất 5%
+(Goods, service subject to VAT rate) 8% 810.000 64.800 874.800
+10%
+Tổng cộng tiền thanh toán (Total payment): 810.000 64.800 874.800
+
+Số tiền viết bằng chữ (in words): Tám trăm bảy mươi bốn nghìn tám trăm đồng.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+- Đinh Thị Phương Thoa
+
+CÔNG TY TNHH ĐỨC NHÂN
+54010108748B9A6D7F99C1D74C39A7A8
+Ngày ký: 2024-01-22T01:59:05
+TỔNG CỤC THUẾ
+75580955FC81D6A7
+Ngày ký: 2024-01-22T01:59:19
+Mã nhận hóa đơn (ID invoice): 2401212333133290102775246 - tra cứu tại website (research at) : https://tracuu.xuathoadon.vn/
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn)
+Tạo hóa đơn điện tử dùng ứng dụng XuatHoaDon (iXHD) của Công ty cổ phần TS24 - MST: 0309478306 - www.TS24.com.vn

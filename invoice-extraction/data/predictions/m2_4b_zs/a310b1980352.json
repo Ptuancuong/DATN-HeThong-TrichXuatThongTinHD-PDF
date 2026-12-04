@@ -1,0 +1,98 @@
+{
+  "template_code": "1",
+  "series": "C25TBD",
+  "number": "2223",
+  "issue_date": "2025-09-14",
+  "tax_authority_code": "007FE17CCD14954483AA422153C94AA766",
+  "seller_name": "CÔNG TY TNHH TƯ VẤN SET UP & NHƯỢNG QUYỀN KBT",
+  "seller_tax_code": "0109992874",
+  "seller_address": "Số 12 ngõ 167 phố Trương Định, Phường Tương Mai, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, TP Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 1080000.0,
+  "total_tax": 86400.0,
+  "total_discount": null,
+  "total_payment": 1166400.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1080000.0,
+      "tax_amount": 86400.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Sườn Cay Kiểu Thái Size Nhỏ Suất 1",
+      "unit": "Suất 1",
+      "quantity": 1.0,
+      "unit_price": 305000.0,
+      "amount": 305000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Mực mai nướng sa tế Suất 1",
+      "unit": "Suất 1",
+      "quantity": 1.0,
+      "unit_price": 295000.0,
+      "amount": 295000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Nấm Hải Sản Chiên Suất 1",
+      "unit": "Suất 1",
+      "quantity": 1.0,
+      "unit_price": 70000.0,
+      "amount": 70000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Cánh Gà Chiên Sốt Chanh Suất 1",
+      "unit": "Suất 1",
+      "quantity": 1.0,
+      "unit_price": 105000.0,
+      "amount": 105000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Phở Thai xào Bò Suất 1",
+      "unit": "Suất 1",
+      "quantity": 1.0,
+      "unit_price": 125000.0,
+      "amount": 125000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Bình trà trái cây nhiệt đới Bình 1",
+      "unit": "Bình 1",
+      "quantity": 1.0,
+      "unit_price": 125000.0,
+      "amount": 125000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Sương sớm Ly 1",
+      "unit": "Ly 1",
+      "quantity": 1.0,
+      "unit_price": 55000.0,
+      "amount": 55000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

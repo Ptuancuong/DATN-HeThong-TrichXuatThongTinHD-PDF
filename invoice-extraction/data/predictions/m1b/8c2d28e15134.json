@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C23MGG",
+  "number": "267175",
+  "issue_date": "2023-09-03",
+  "tax_authority_code": "M1-23-9RURF-00000267433",
+  "seller_name": "CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NHÁNH MIỀN BẮC",
+  "seller_tax_code": "0102721191-068",
+  "seller_address": "Lô L4-30, tầng 4 TTTM Vincom Megamall Ocean Park, Xã Đa Tốn, Huyện Gia Lâm, TP Hà Nội, VN",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1051000.0,
+  "total_tax": 84080.0,
+  "total_discount": null,
+  "total_payment": 1135080.0,
+  "tax_breakdown": [],
+  "items": []
+}

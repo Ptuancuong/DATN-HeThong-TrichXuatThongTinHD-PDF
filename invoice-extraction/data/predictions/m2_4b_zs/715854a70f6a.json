@@ -1,0 +1,218 @@
+{
+  "template_code": "1",
+  "series": "C26MLT",
+  "number": "205216",
+  "issue_date": "2026-05-08",
+  "tax_authority_code": "M1-26-EYKQA-00002892764",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "222 đường Trần Duy Hưng, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 562685.0,
+  "total_tax": 45015.0,
+  "total_discount": null,
+  "total_payment": 607700.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 562685.0,
+      "tax_amount": 45015.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "TUI BIO CO DAI",
+      "unit": "Cái",
+      "quantity": 2.0,
+      "unit_price": 925.93,
+      "amount": 1852.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "PHO MAI VQR 8P VI TRUYEN THONG",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 34444.44,
+      "amount": 34444.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "XX COCKTAIL G 200G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 42685.19,
+      "amount": 42685.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "SC LOFF BAVI CD 100G*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 24166.67,
+      "amount": 24167.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "SCU LEN MEN YAKULT DAO 65ML*10",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 46296.3,
+      "amount": 46296.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "KEO LOTTE ANYTIME CHANH 60G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 27592.59,
+      "amount": 27593.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "KEO MINTZ PEPPERMINT 115G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 20462.96,
+      "amount": 20463.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "SUA BICH CGHL SOCOLA 180ML",
+      "unit": "Bịch",
+      "quantity": 6.0,
+      "unit_price": 5092.59,
+      "amount": 30556.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "SUA BICH VNM DAU 220ML",
+      "unit": "Bịch",
+      "quantity": 2.0,
+      "unit_price": 6944.44,
+      "amount": 13889.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "SUA BICH VNM CD 220ML",
+      "unit": "Bịch",
+      "quantity": 4.0,
+      "unit_price": 6944.44,
+      "amount": 27778.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "SUA BICH VNM SOCOLA 220ML",
+      "unit": "Bịch",
+      "quantity": 5.0,
+      "unit_price": 6944.44,
+      "amount": 34722.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "KEO CHEW DAU DO 90G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 8055.56,
+      "amount": 8056.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "SUA DAC NSPN XANH HG 380G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 19907.41,
+      "amount": 19907.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "KEO MEM MORINAGA HICHEW TRAI",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 25462.96,
+      "amount": 25463.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "RAU CAU NEW CHOICE ASSORTED GOI",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 20000.0,
+      "amount": 20000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "RAU CAU NEW CHOICE ASSORTED GOI",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 20000.0,
+      "amount": 20000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "SNACK POCA TOM HUM NUONG 60G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 9259.26,
+      "amount": 9259.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 18,
+      "kind": 1,
+      "name": "TM KHAN QUAN DAU G4048",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 45370.37,
+      "amount": 45370.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 19,
+      "kind": 1,
+      "name": "MBH XE DAP TRE EM ROC R43",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 110185.19,
+      "amount": 110185.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

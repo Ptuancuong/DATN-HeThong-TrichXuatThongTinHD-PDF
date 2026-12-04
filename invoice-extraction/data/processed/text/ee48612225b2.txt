@@ -1,0 +1,151 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+(Bản thể hiện của hóa đơn điện tử) Ký hiệu (Serial No): 1C25MWN
+(Electronic invoice display) Số(No.): 5613
+
+Ngày (date) 27 tháng (month) 11 năm (year) 2025
+
+Mã của cơ quan thuế: M1-25-1IWCA-00000281088
+
+Đơn vị bán hàng (Seller): CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN
+
+Mã số thuế(Tax code): 0107742477
+
+Địa chỉ(Address): Số 16, ngách 145/49, phố Quan Nhân, Phường Thanh Xuân, Thành phố Hà Nội, Việt Nam
+
+Tên đơn vị bán hàng: Địa điểm kinh doanh Công ty CP tầm nhìn Quốc tế Aladdin - Longwang 17 - Lẩu hấp
+
+thủy nhiệt HongKong
+
+Địa chỉ bán hàng (Address): Lô L5-08-09-10, tầng L5 TTTM Vincom Center Phạm Ngọc Thạch, Số 2 Phố Phạm
+
+Ngọc Thạch, phường Trung Tự, quận Đống Đa, TP Hà Nội, Việt Nam
+
+Điện thoại (Tel): Email: kt1.aladdin@gmail.com
+
+Số tài khoản (A/C No):
+
+Họ tên người mua hàng (Buyer's fullname):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế(Tax code): 0102775246 Căn cước công dân (Identity Card):
+
+Mã đơn vị quan hệ ngân sách (Budget Unitcode):
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Thành tiền Thuế
+Thành tiền
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá chưa thuế suất Tiền thuế
+sau thuế
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount before (VAT (VAT amount)
+(VAT amount)
+VAT) rate)
+
+1 Nước lọc Aquafina Chai 1 22.000 22.000 8% 1.760 23.760
+
+2 Nước ép dưa hấu Cốc 1 39.000 39.000 8% 3.120 42.120
+
+3 Dẻ sườn bò Mỹ Suất 1 125.000 125.000 8% 10.000 135.000
+
+4 Ngao sần lưỡi đỏ Suất 1 119.000 119.000 8% 9.520 128.520
+
+5 Nấm linh chi nâu Suất 1 39.000 39.000 8% 3.120 42.120
+
+6 Bí bao tử Suất 1 29.000 29.000 8% 2.320 31.320
+
+7 Tiểu long bao (6 chiếc) Suất 1 59.000 59.000 8% 4.720 63.720
+
+8 Há cảo sò điệp Suất 1 59.000 59.000 8% 4.720 63.720
+
+Há cảo ngọc bích nhân tôm (6
+9 Suất 1 59.000 59.000 8% 4.720 63.720
+chiếc)
+
+10 Há Cảo Tôm (6 chiếc) Suất 1 59.000 59.000 8% 4.720 63.720
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: A8CC1398
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - MST: 0106026495 - Hotline: 0901 80 16 18)
+Trang 1/2HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+(Bản thể hiện của hóa đơn điện tử) Ký hiệu (Serial No): 1C25MWN
+(Electronic invoice display) Số(No.): 5613
+
+Ngày (date) 27 tháng (month) 11 năm (year) 2025
+
+Mã của cơ quan thuế: M1-25-1IWCA-00000281088
+
+Đơn vị bán hàng (Seller): CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN
+
+Mã số thuế(Tax code): 0107742477
+
+Địa chỉ(Address): Số 16, ngách 145/49, phố Quan Nhân, Phường Thanh Xuân, Thành phố Hà Nội, Việt Nam
+
+Tên đơn vị bán hàng: Địa điểm kinh doanh Công ty CP tầm nhìn Quốc tế Aladdin - Longwang 17 - Lẩu hấp
+
+thủy nhiệt HongKong
+
+Địa chỉ bán hàng (Address): Lô L5-08-09-10, tầng L5 TTTM Vincom Center Phạm Ngọc Thạch, Số 2 Phố Phạm
+
+Ngọc Thạch, phường Trung Tự, quận Đống Đa, TP Hà Nội, Việt Nam
+
+Điện thoại (Tel): Email: kt1.aladdin@gmail.com
+
+Số tài khoản (A/C No):
+
+Họ tên người mua hàng (Buyer's fullname):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế(Tax code): 0102775246 Căn cước công dân (Identity Card):
+
+Mã đơn vị quan hệ ngân sách (Budget Unitcode):
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Thành tiền Thuế
+Thành tiền
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá chưa thuế suất Tiền thuế
+sau thuế
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount before (VAT (VAT amount)
+(VAT amount)
+VAT) rate)
+
+Há cảo than tre nhân tôm (6
+11 Suất 1 59.000 59.000 8% 4.720 63.720
+chiếc)
+
+Thuế suất
+Tổng hợp Tổng tiền chưa thuế Tổng tiền thuế Giá trị thanh toán
+(VAT
+(Summary) (Amount before VAT) (VAT amount) (Total amount)
+rate)
+
+Tổng tiền chịu thuế suất (Total amount) : 8% 668.000 53.440 721.440
+
+Tổng cộng tiền thanh toán (Total payment): 668.000 53.440 721.440
+
+Tổng số tiền viết bằng chữ: Bảy trăm hai mươi mốt nghìn bốn trăm bốn mươi đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+
+(Sign, Fullname) (Sign, Fullname)
+
+Signature valid
+
+Được ký bởi: CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN
+
+Ngày ký: 27/11/2025 11:02 PM
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: A8CC1398
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - MST: 0106026495 - Hotline: 0901 80 16 18)
+Tiep theo trang truoc - trang 2/2

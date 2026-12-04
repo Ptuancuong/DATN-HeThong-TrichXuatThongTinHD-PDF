@@ -1,0 +1,66 @@
+CÔNG TY TNHH UNIQLO VIỆT NAM / UNIQLO VIET NAM CO., LTD
+Tầng 16, Saigon Centre, 67 Lê Lợi, Phường Sài Gòn, Thành phố Hồ Chí Minh, Việt Nam
+Level 16, Saigon Centre, 67 Le Loi Street, Sai Gon Ward, Ho Chi Minh City, Vietnam
+MST (Tax code): 0315304731
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial) : 1K26TUR
+Số tham chiếu (Ref No.) : 0003202601105200
+(VAT INVOICE)
+Ngày (Date) 10 tháng (month) 01 năm (year) 2026 74
+Số hóa đơn (No.) : 11026
+
+Đơn vị bán hàng (Seller) : CHI NHÁNH UNIQLO VINCOM PHẠM NGỌC THẠCH - CÔNG TY TNHH
+UNIQLO VIỆT NAM / UNIQLO VINCOM PHAM NGOC THANH BRANCH - UNIQLO VIET NAM CO., LTD
+Mã số thuế(Tax code) : 0 3 1 5 3 0 4 7 3 1 - 0 0 1
+Địa chỉ(Address) : Tầng 1 và tầng 2, Trung tâm thương mại Vincom Center Phạm Ngọc Thạch, Số 02 đường Phạm Ngọc
+Thạch, Phường Kim Liên, Thành phố Hà Nội, Việt Nam
+Điện thoại(Tel) :
+
+Đơn vị Mua hàng(Buyer) : CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế(Tax code) : 0102775246
+CCCD(Citizen identification) : Hộ chiếu(Passport number):
+Mã số ĐVCQHVNS :
+(Budgetary unit code)
+Địa chỉ(Address) : Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, Thành phố Hà Nội
+Hình thức thanh toán : TM/CK
+(Payment method)
+
+Tiền thuế
+STT Mã số Tên sản phẩm ĐVT Số lượng Đơn giá Thành tiền TS thuế Cộng
+GTGT
+(No.) (Item code) (Description) (Unit) (Quantity) (Price) (Amount) (VAT rate) (Total amount)
+(Total VAT)
+
+1 2000213355391 M QUẦN JEANS Cái 1 907.407 907.407 8% 72.593 980.000
+
+Hàng hóa không chịu thuế Tiền thuế Thành tiền không chịu thuế
+(Goods don't pay VAT) (VAT amount) (Total amount don't pay VAT)
+
+Hàng hóa chịu thuế suất 0% Tiền thuế 0% Thành tiền chịu thuế 0%
+(Goods do pay VAT 0%) (VAT amount 0%) (Total amount for payment VAT 0%)
+
+Hàng hóa chịu thuế suất 5% Tiền thuế 5% Thành tiền chịu thuế 5%
+(Goods do pay VAT 5%) (VAT amount 5%) (Total amount for payment VAT 5%)
+
+Hàng hóa chịu thuế suất 8% Tiền thuế 8% Thành tiền chịu thuế 8%
+907.407 72.593 980.000
+(Goods do pay VAT 8%) (VAT amount 8%) (Total amount for payment VAT 8%)
+
+Hàng hóa chịu thuế suất 10% Tiền thuế 10% Thành tiền chịu thuế 10%
+(Goods do pay VAT 10%) (VAT amount 10%) (Total amount for payment VAT 10%)
+
+Tổng cộng phải thanh toán (VND) (Grand total): 980.000
+
+Số tiền viết bằng chữ (Amount in words): Chín trăm tám mươi nghìn đồng
+
+Người mua hàng Người bán hàng
+(Ký, ghi rõ họ tên/ Sign & full name) (Ký, đóng dấu, ghi rõ họ tên/ Sign, stamp & full name)
+
+Signature Valid
+Ký bởi: CHI NHÁNH UNIQLO VINCOM PHẠM
+NGỌC THẠCH - CÔNG TY TNHH UNIQLO
+VIỆT NAM
+Ký ngày: 10/01/2026
+
+Trang 1/1
+Mã nhận hóa đơn: C9F7E5CBF1 tra cứu tại: http://uniqlovincomphamngocthach.einvoice.com.vn
+(Cần kiểm tra, đối chiếu khi lập, giao nhận hóa đơn)

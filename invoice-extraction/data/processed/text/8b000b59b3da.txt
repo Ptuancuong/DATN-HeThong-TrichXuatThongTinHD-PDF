@@ -1,0 +1,38 @@
+CÔNG TY TRÁCH NHIỆM HỮU HẠN DỊCH VỤ THƯƠNG MẠI SONG THÁI
+Mã số thuế (Tax code): 0101689410
+Địa chỉ (Address): Phố Nỉ, Xã Trung Giã, Thành phố Hà Nội, Việt Nam
+Điện thoại (Tel): 02438855010 Fax:
+Email: sts@songthaivietnam.com.vn Website:
+Số tài khoản (Account No.): 3160211000095 tại Agribank - Chi nhánh Sóc Sơn
+0361199868888 tại TMCP Quân Đội - Chi nhánh Đông Anh
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C26TST
+(VAT INVOICE) Số (No.): 198
+Bản thể hiện của hóa đơn điện tử
+(Electronic invoice display)
+Ngày (date) 04 tháng (month) 07 năm (year) 2026
+Họ tên người mua hàng (Buyer):
+Tên đơn vị (Company name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (Tax code): 0102775246
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): TM/CK Số tài khoản (Account No):
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount)
+1 2 3 4 5 6 = 4 x 5
+1 Suất ăn trưa Suất 5 100.000 500.000
+
+Cộng tiền hàng (Total amount): 500.000
+Thuế suất GTGT (VAT rate): 8% Tiền thuế GTGT (VAT amount): 40.000
+Tổng cộng tiền thanh toán (Total payment): 540.000
+Số tiền viết bằng chữ (Amount in words): Năm trăm bốn mươi nghìn đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+(Ký & ghi rõ họ tên) (Ký, đóng dấu & ghi rõ họ tên)
+(Sign & full name) (Sign, stamp & full name)
+
+Ký bởi CÔNG TY TRÁCH NHIỆM HỮU
+HẠN DỊCH VỤ THƯƠNG MẠI SONG THÁI
+Ký ngày 04/07/2026
+
+Mã của cơ quan thuế: 0036BAB9CC41AC408A8C800F649B6D7847
+Đơn vị cung cấp dịch vụ Hóa đơn điện tử: Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel), MST: 0100109106
+Tra cứu hóa đơn điện tử tại Website: https://vinvoice.viettel.vn/utilities/invoice-search . Mã số bí mật: 78ETPVSEP20N0WT

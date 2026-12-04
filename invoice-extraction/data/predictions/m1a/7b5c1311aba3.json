@@ -1,0 +1,212 @@
+{
+  "template_code": "1",
+  "series": "C25MLT",
+  "number": "196922",
+  "issue_date": "2025-04-23",
+  "tax_authority_code": "M1-25-EYKQA-00002648897",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "222 đường Trần Duy Hưng, Phường Trung Hòa, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 827310.0,
+  "total_tax": 72390.0,
+  "total_discount": null,
+  "total_payment": 899700.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "SOCOLA110ML*4 KDR CLOSEUP DAU QUAT DETOX",
+      "unit": "230G Hộp",
+      "quantity": 1.0,
+      "unit_price": 43454.55,
+      "amount": null,
+      "tax_rate": "43.4551%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "MI LY OMACHI XBH 70G",
+      "unit": "Ly",
+      "quantity": 8.0,
+      "unit_price": 8796.3,
+      "amount": null,
+      "tax_rate": "70.3708%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "SCU FRISTI DAO TIEN 80ML*6",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 22037.04,
+      "amount": null,
+      "tax_rate": "22.0378%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "SUA TRAI CAY VNM HERO CAM 110ML*4",
+      "unit": "Lốc",
+      "quantity": 2.0,
+      "unit_price": 13425.93,
+      "amount": null,
+      "tax_rate": "26.8528%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "MI GAU DO TOM VA GA HANH PHI",
+      "unit": "63G Gói",
+      "quantity": 3.0,
+      "unit_price": 3055.56,
+      "amount": null,
+      "tax_rate": "9.1678%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "KIM CHI CHI CAI THAO CAT LAT ONG KIM'S 300G",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 22222.22,
+      "amount": null,
+      "tax_rate": "22.2228%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "SUA BICH VNM SOCOLA 220ML",
+      "unit": "Bịch",
+      "quantity": 10.0,
+      "unit_price": 6851.85,
+      "amount": null,
+      "tax_rate": "68.5198%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "BO KDR + BCDR COLGATE TRE EM MINIONS",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 46818.18,
+      "amount": null,
+      "tax_rate": "46.8181%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "BO CAO LONG MAT 11.5 NB",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 26851.85,
+      "amount": null,
+      "tax_rate": "26.8528%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "SRM PERFECT WHITE CLAY SENKA",
+      "unit": "120G Tuýp",
+      "quantity": 1.0,
+      "unit_price": 71818.18,
+      "amount": null,
+      "tax_rate": "71.8181%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "PM VQR 24P VI TRUYEN THONG 336G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 78703.7,
+      "amount": null,
+      "tax_rate": "78.7048%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "SCU FRISTI NHO 80ML*6",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 22037.04,
+      "amount": null,
+      "tax_rate": "22.0378%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "BVS DIANA SENSI HN KHANG KHUAN 40M",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 22685.19,
+      "amount": null,
+      "tax_rate": "22.6858%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "TAO CUON COM YAKI SUSHI NORI",
+      "unit": "20G Gói",
+      "quantity": 1.0,
+      "unit_price": 42592.59,
+      "amount": null,
+      "tax_rate": "42.5938%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "DAU HAO MAGGI 530G",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 29444.44,
+      "amount": null,
+      "tax_rate": "29.4448%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "XB LIFEBUOY 90GR BAO VE VUOT",
+      "unit": "TROI Cái",
+      "quantity": 1.0,
+      "unit_price": 14090.91,
+      "amount": null,
+      "tax_rate": "14.0911%"
+    },
+    {
+      "line_no": 18,
+      "kind": 1,
+      "name": "KDR COLGATE OPTIC WHITE PLUS SHINE 100G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 40000.0,
+      "amount": null,
+      "tax_rate": "40.0001%"
+    },
+    {
+      "line_no": 19,
+      "kind": 1,
+      "name": "BONG LAN NHO 350G",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 36111.11,
+      "amount": null,
+      "tax_rate": "36.1118%"
+    },
+    {
+      "line_no": 20,
+      "kind": 1,
+      "name": "TG BE LACTACYD MILKY 250ML Theo phiếu thanh toán (ticket) số 014103239 ngày 23/04/2025",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 94090.91,
+      "amount": null,
+      "tax_rate": "94.0911%"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "K22TKL",
+  "number": "00012450",
+  "issue_date": "2022-06-02",
+  "tax_authority_code": null,
+  "seller_name": null,
+  "seller_tax_code": "0107867370",
+  "seller_address": null,
+  "buyer_name": null,
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82, Phố Vọng, Phường Đồng Tâm, Quận Hai Bà",
+  "payment_method": "CK,TM",
+  "currency": "VND",
+  "total_before_tax": null,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": []
+}

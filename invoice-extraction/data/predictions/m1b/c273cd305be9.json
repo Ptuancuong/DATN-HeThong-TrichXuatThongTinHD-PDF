@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C22THS",
+  "number": "00000088",
+  "issue_date": "2022-07-14",
+  "tax_authority_code": "0011DFF95413A44172932778E1CD1D76A7",
+  "seller_name": "CÔNG TY CỔ PHẦN MÁY TÍNH H-SKY",
+  "seller_tax_code": "0107754426",
+  "seller_address": "Số 10, ngách 36, ngõ 378, đường Mỹ Đình, Phường Mỹ Đình 1, Quận Nam Từ Liêm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 17000000.0,
+  "total_tax": 1700000.0,
+  "total_discount": null,
+  "total_payment": 18700000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 17000000.0,
+      "tax_amount": 1700000.0
+    }
+  ],
+  "items": []
+}

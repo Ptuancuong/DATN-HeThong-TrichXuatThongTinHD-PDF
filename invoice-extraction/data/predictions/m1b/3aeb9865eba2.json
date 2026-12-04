@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MBE",
+  "number": "11925991",
+  "issue_date": "2026-02-12",
+  "tax_authority_code": "M1-26-CPN7O-02080503790",
+  "seller_name": "Chi nhánh Hà Nội - Công ty Cổ phần Dịch vụ Thương mại Tổng hợp Wincommerce",
+  "seller_tax_code": "0104918404-002",
+  "seller_address": "Tầng 6, Tòa nhà Trung tâm Quốc tế, số 17 Ngô Quyền, phường Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM, CK, Khác",
+  "currency": "VND",
+  "total_before_tax": 82963.0,
+  "total_tax": 6637.0,
+  "total_discount": null,
+  "total_payment": 89600.0,
+  "tax_breakdown": [],
+  "items": []
+}

@@ -1,0 +1,78 @@
+{
+  "template_code": "1C26MMH",
+  "series": "C26MMH",
+  "number": "06642039",
+  "issue_date": "2026-06-05",
+  "tax_authority_code": "M1-26-SJ4LW-01962165958",
+  "seller_name": "Highlands Coffee - Vincom Ba Trieu 5F - Ha Noi",
+  "seller_tax_code": "0102775246",
+  "seller_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0309965814-001",
+  "buyer_address": "Số 1, tòa nhà Ocean Park, số 1 Đào Duy Anh, Phường Kim Liên, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 110185.0,
+  "total_tax": 8815.0,
+  "total_discount": null,
+  "total_payment": 119000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 110185.0,
+      "tax_amount": 8815.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Bánh Kem Hương Dâu",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 41.667,
+      "amount": 41.667,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Thêm Trân Châu Trắng",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 8.333,
+      "amount": 8.333,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Trà Thanh Đào L",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 60.185,
+      "amount": 60.185,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 2,
+      "name": null,
+      "unit": null,
+      "quantity": 2.0,
+      "unit_price": 7.0,
+      "amount": 14.0,
+      "tax_rate": "0%"
+    },
+    {
+      "line_no": 11,
+      "kind": 2,
+      "name": null,
+      "unit": null,
+      "quantity": 9.0,
+      "unit_price": 8.0,
+      "amount": 72.0,
+      "tax_rate": "0%"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "template_code": "1",
+  "series": "C22TVP",
+  "number": "00000424",
+  "issue_date": "2022-02-05",
+  "tax_authority_code": "005ABD30481AD449FF81D2D86445707323",
+  "seller_name": "CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS",
+  "seller_tax_code": "0313168515-003",
+  "seller_address": "Số 11B Ngõ Bảo Khánh, Phường Hàng Trống - Hoàn Kiếm - Thành phố Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 647000.0,
+  "total_tax": 64700.0,
+  "total_discount": null,
+  "total_payment": 711700.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 647000.0,
+      "tax_amount": 64700.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Mì Ý xốt kem với cua và xốt cà chua",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 233000.0,
+      "amount": 233000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Cá hồi, bơ và phô mai Ricotta Salad",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 145000.0,
+      "amount": 145000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Coca Cola",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 29000.0,
+      "amount": 29000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Pizza 4 loại phô mai",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 240000.0,
+      "amount": 240000.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

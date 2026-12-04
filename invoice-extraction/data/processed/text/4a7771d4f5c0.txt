@@ -1,0 +1,47 @@
+Đơn vị nhận, truyền và cung cấp giải pháp hóa đơn điện tử: Tập đoàn Bưu chính Viễn thông Việt Nam (VNPT), Điện thoại: 1800.1260
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Series): 1C25MMT
+(VAT INVOICE)
+Số (No.): 00002500 Ngày (date) 03 tháng (month) 06 năm (year) 2025
+Mã của cơ quan thuế: M1-25-MYTZO-00200002500
+
+Tên đơn vị bán hàng (ComName): CÔNG TY CỔ PHẦN MĨ THUẬT VÀ TRUYỀN THÔNG
+Mã số thuế (Tax code): 0102365521
+Địa chỉ (Address): Tầng 12A tòa nhà Diamond Flower, Lô đất C1 Khu đô thị Trung Hòa Nhân Chính, Phường Nhân
+Chính, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam
+Số điện thoại (Tel): 02473 068 789
+Số tài khoản (BankNo): 2110397532 tại Ngân hàng TMCP Đầu tư và Phát triển Việt Nam - CN Hà Nội
+
+Tên người mua hàng (Buyer):
+
+Tên đơn vị mua hàng(CusName): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội
+Mã số thuế (Tax code): 0102775246 Căn cước công dân (Identity Card):
+
+Hình thức thanh toán (Payment TM/CK
+method):
+
+Tiền thuế
+Đơn vị Thuế suất Thành tiền
+STT Tên hàng hóa, dịch vụ Số lượng Đơn giá Thành tiền GTGT
+tính GTGT sau thuế(No.) (Description) (Quantity (Unit price) (Total) (VAT
+(Unit) (VAT rate) (Amount)
+amount)
+1 Giấy Foto A4 DOUBLE A ĐL80 (TT) Ream 2 113.889 227.778 8% 18.222 246.000
+Hồ khô 920 108 STAEDTLER (Việt
+2 Lọ 4 16.363,75 65.455 10% 6.545 72.000
+Thương)
+
+Tổng tiền hàng (Total): 293.233
+Tổng tiền thuế GTGT (Total VAT amount): 24.767
+Tổng tiền thanh toán (Total Amount): 318.000
+Số tiền viết bằng chữ (Total amount in words): Ba trăm mười tám nghìn đồng chẵn
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+Signature Valid
+Ký bởi: CÔNG TY CỔ PHẦN MĨ THUẬT VÀ
+TRUYỀN THÔNG
+Ký ngày: 03/06/2025
+
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn)
+Tra cứu hóa đơn tại website: https://0102365521-tt78.vnpt-invoice.com.vn Mã tra cứu: 01410060R1

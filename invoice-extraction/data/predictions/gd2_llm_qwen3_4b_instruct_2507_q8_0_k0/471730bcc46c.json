@@ -1,0 +1,78 @@
+{
+  "template_code": "1",
+  "series": "C25MBE",
+  "number": "44316522",
+  "issue_date": "2025-06-24",
+  "tax_authority_code": "M1-25-CPN7O-06080507151",
+  "seller_name": "Chi nhánh Hà Nội - Công ty Cổ phần Dịch vụ Thương mại Tổng hợp Wincommerce",
+  "seller_tax_code": "0104918404-002",
+  "seller_address": "Tầng 6, Tòa nhà Trung tâm Quốc tế, số 17 Ngô Quyền, Phường Tràng Tiền, Quận Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM, CK, Khác",
+  "currency": "VND",
+  "total_before_tax": 182400.0,
+  "total_tax": 13511.0,
+  "total_discount": null,
+  "total_payment": 182400.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 168889.0,
+      "tax_amount": 13511.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "FAMI Sữa đậu nành canxi ít đường 200ml",
+      "unit": "G6",
+      "quantity": 1.0,
+      "unit_price": 28056.0,
+      "amount": 28056.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "FRISTI Sữa chua uống hương dâu 80ml",
+      "unit": "G6",
+      "quantity": 1.0,
+      "unit_price": 23611.0,
+      "amount": 23611.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "FRISTI Sữa chua uống hương nho 80ml",
+      "unit": "G6",
+      "quantity": 1.0,
+      "unit_price": 23611.0,
+      "amount": 23611.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "SUGUS Kẹo Mềm Hương Trái Cây 210g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 46759.0,
+      "amount": 46759.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "YAKULT Sữa chua uống lên men ít đường 65ml",
+      "unit": "G5",
+      "quantity": 2.0,
+      "unit_price": 23426.0,
+      "amount": 46852.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+Đơn vị cung cấp giải pháp hóa đơn điện tử: Trung Tâm Kinh Doanh VNPT TP.Hồ Chí Minh - Chi Nhánh Tổng Công Ty Dịch Vụ Viễn Thông, MST:0106869738-005, Điện thoại:1900565621
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+VAT INVOICE Ký hiệu (Series): 1C24TVV
+Số (No.): 00008641 Ngày (Date) 25 tháng (Month) 06 năm (Year) 2024
+Mã của cơ quan thuế: 005C0E21FBFE6343878C7760D408237654
+
+Tên đơn vị bán hàng (ComName): CÔNG TY CỔ PHẦN IVIVU.COM
+Mã số thuế (Tax code): 0312788481
+Địa chỉ (Address): Lầu 7, Tòa nhà Anh Đăng, 215 Nam Kỳ Khởi Nghĩa, Phường 07, Quận 3, Thành phố Hồ Chí Minh
+Điện thoại (Tel): 02839308291 Fax:
+Số tài khoản (BankNo): 0071000895230 Vietcombank - CN Hồ Chí Minh
+
+Họ tên người mua hàng (Buyer):
+Tên đơn vị mua hàng (CusName): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (Tax code): 0102775246
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Method of payment): TM/CK Số tham chiếu (Ref No) :
+
+Đơn vị
+STT Tên hàng hóa, dịch vụ Số lượng Đơn giá Thành tiền Thuế suất GTGT Tiền thuế GTGT Thành tiền sau thuế
+tính No. Description Quantity Unit price Total VAT rate VAT amount Amount
+Unit
+Dịch vụ vé máy bay đơn hàng
+1 Đơn 1 4.691.481 4.691.481 8% 375.319 5.066.800
+VMB2770392
+
+Cộng (Sub total): 4.691.481 375.319 5.066.800
+
+GIÁ TRỊ THANH
+TỔNG HỢP THUẾ SUẤT TRỊ GIÁ CHƯA THUẾ GTGT TIỀN THUẾ GTGT
+TOÁN
+
+Tổng tiền chịu thuế suất: 0% - - -
+Tổng tiền chịu thuế suất: 8% 4.691.481 375.319 5.066.800
+Tổng tiền chịu thuế suất: 10% - - -
+Tổng cộng tiền thanh toán: 4.691.481 375.319 5.066.800
+Số tiền viết bằng chữ (Total amount in words): Năm triệu không trăm sáu mươi sáu nghìn tám trăm đồng
+
+Người mua hàng (Buyer) Cơ quan thuế Người bán hàng (Seller)
+
+Signature Valid Signature Valid
+
+Ký bởi: CN=TỔNG CỤC Ký bởi: CÔNG TY CỔ PHẦN
+THUẾ,O=BỘ TÀI CHÍNH,L=Hà IVIVU.COM
+Nội,C=VN Ký ngày: 25/06/2024 09:14:08
+Ký ngày: 25/06/2024 09:14:44
+
+(Hóa đơn điện tử được tra cứu trực tuyến tại: https://ivivu-tt78.vnpt-invoice.com.vn - Mã tra cứu hóa đơn : 816016183

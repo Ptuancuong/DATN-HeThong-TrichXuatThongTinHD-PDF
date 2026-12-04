@@ -1,0 +1,78 @@
+{
+  "template_code": "1",
+  "series": "C23TAP",
+  "number": "22397",
+  "issue_date": "2023-04-16",
+  "tax_authority_code": "00AD210252DAC54B89A21B4F8E6B91DFEB",
+  "seller_name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI MÁY TÍNH AN PHÁT",
+  "seller_tax_code": "0108940873",
+  "seller_address": "Tầng 5, Số 49 phố Thái Hà, Phường Trung Liệt, Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 18088182.0,
+  "total_tax": 1808818.0,
+  "total_discount": null,
+  "total_payment": 19897000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 18088182.0,
+      "tax_amount": 1808818.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Chíp vi xử lý _INTEL_Raptor Lake_Core i5-13600KF 3.5Ghz (Giao PBH trên vỏ)",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 7081818.0,
+      "amount": 7081818.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Bảng mạch chính MSI PRO Z690-A WIFI DDR4",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 5362727.0,
+      "amount": 5362727.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Bộ nhớ trong Corsair DDR4, 3600MHz 32GB 2x16GB DIMM, XMP 2.0, Vengeance RGB RS, RGB LED, 1.35V CMG32GX4M2D3600C18",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 2417273.0,
+      "amount": 2417273.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "ổ cứng SSD Kingston 1024GB Kingston (SKC3000S/1024G)",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 2136364.0,
+      "amount": 2136364.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "EN0815_ Vỏ cây máy tính Xigmatek Aqua III",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 1090000.0,
+      "amount": 1090000.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

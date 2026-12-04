@@ -1,0 +1,158 @@
+{
+  "template_code": "1",
+  "series": "C25MCG",
+  "number": "2226",
+  "issue_date": "2025-03-02",
+  "tax_authority_code": "M1-25-HCLAD-10000072509",
+  "seller_name": "Nam",
+  "seller_tax_code": "0110271789",
+  "seller_address": "Số 48 phố Đào Tấn, Phường Cống Vị, Quận Ba Đình, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1480680.0,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1480680.0,
+      "tax_amount": null
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "2",
+      "unit": "3",
+      "quantity": 4.0,
+      "unit_price": 5.0,
+      "amount": 6457.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "French Fried ( Khoai Tây Chiên )",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 49000.0,
+      "amount": 49.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Crispy Home-made Hawaiian Pizza (Pizza Dứa - Xúc Xích)",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 129000.0,
+      "amount": 129.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Teriyaki Steak 140gr Spaghetti - Bolognese",
+      "unit": "Đĩa",
+      "quantity": 4.0,
+      "unit_price": 149000.0,
+      "amount": 596.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Sauce With Ricotta Cheese ( Mỳ Spaghetti Sốt Bò Băm - Phô Mai Ricotta )",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 119000.0,
+      "amount": 119.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Spaghetti - Carbonara Sauce With Poached Egg ( Mỳ Spaghetti Sốt Kem Nấm Và Trứng Trần )",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 119000.0,
+      "amount": 119.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Combo ưu đãi 20.000 VND",
+      "unit": "Combo",
+      "quantity": 4.0,
+      "unit_price": 20000.0,
+      "amount": 80.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Pepsi Tra cứu hóa đơn tại (Khởi tạo từ Phần mềm",
+      "unit": "Lon website: M-INVOICE -",
+      "quantity": 2.0,
+      "unit_price": 25000.0,
+      "amount": 50.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "2",
+      "unit": "3",
+      "quantity": 4.0,
+      "unit_price": 5.0,
+      "amount": 6457.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Aquafina",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 25000.0,
+      "amount": 25.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Watermelon Juice(Nước ép dưa hấu)",
+      "unit": "Cốc",
+      "quantity": 2.0,
+      "unit_price": 45000.0,
+      "amount": 90.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Pineapple Juice ( Nước Ép Dứa )",
+      "unit": "Cốc",
+      "quantity": 1.0,
+      "unit_price": 45000.0,
+      "amount": 45.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "Tropical Fruit Salad ( Salad Hoa Quả Nhiệt Đới )",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 69000.0,
+      "amount": 69.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

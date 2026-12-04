@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "C24TAA",
+  "number": "369",
+  "issue_date": "2024-01-08",
+  "tax_authority_code": "0047720E6BA64A4FAEBB23A6B9781235DC",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI GEARVN - CHI NHÁNH HÀ NỘI",
+  "seller_tax_code": "0316517394-001",
+  "seller_address": "162-164 Thái Hà, Phường Trung Liệt, Quận Đống Đa, Thành Phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 4581818.0,
+  "total_tax": 458182.0,
+  "total_discount": null,
+  "total_payment": 5040000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 4581818.0,
+      "tax_amount": 458182.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Màn hình AOC Q24G2 24\" IPS 2K 165Hz G-Sync chuyên game",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 4216248.0,
+      "amount": 4216248.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Giá treo màn hình máy tính North Bayou NB-H100",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 365570.0,
+      "amount": 365570.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

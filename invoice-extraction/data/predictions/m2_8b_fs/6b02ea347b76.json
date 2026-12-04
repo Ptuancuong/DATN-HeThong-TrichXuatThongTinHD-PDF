@@ -1,0 +1,173 @@
+{
+  "template_code": "1",
+  "series": "C25MHB",
+  "number": "1250934",
+  "issue_date": "2025-08-29",
+  "tax_authority_code": "M1-25-PY6LZ-00016157848",
+  "seller_name": "CÔNG TY TRÁCH NHIỆM HỮU HẠN THƯƠNG MẠI VÀ DỊCH VỤ SIÊU THỊ AN LẠC",
+  "seller_tax_code": "0301472278",
+  "seller_address": "Số 1231, khu phố 5, Đường Quốc lộ 1A, Phường An Lạc, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 688359.0,
+  "total_tax": 42729.0,
+  "total_discount": null,
+  "total_payment": 731088.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 411322.0,
+      "tax_amount": 20566.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 277037.0,
+      "tax_amount": 22163.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "KHOAI TAY GOLDEN LONG 750G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 86111.11,
+      "amount": 86111.11,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "DAU TAY GIONG NEWZEALAND 250G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 80952.38,
+      "amount": 80952.38,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "GO! MI TRUNG SOI NHO 500G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 26851.85,
+      "amount": 26852.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "QUYT VANG UC Kg",
+      "unit": "Kg",
+      "quantity": 1.122,
+      "unit_price": 84761.9,
+      "amount": 95103.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "CAI THIA VG 250G",
+      "unit": "Bịch",
+      "quantity": 1.0,
+      "unit_price": 10380.95,
+      "amount": 10381.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "TR.GA CP VI 10 SIZE M 540G SOUTH + CENTER",
+      "unit": "Vỉ",
+      "quantity": 1.0,
+      "unit_price": 31904.76,
+      "amount": 31905.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "SUA TRAI CAY LIF KUN NHO 180ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 21203.7,
+      "amount": 21204.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "SUA TRAI CAY LIF KUN NHIET DOI 180ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 21203.7,
+      "amount": 21204.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "SUA VNM 100% SOCOLA110ML*4",
+      "unit": "Lốc",
+      "quantity": 2.0,
+      "unit_price": 19722.22,
+      "amount": 39444.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "NAM LINH CHI NAU HOKTO 125G",
+      "unit": "Bịch",
+      "quantity": 1.0,
+      "unit_price": 28476.19,
+      "amount": 28476.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "XX VUON BIA DUC VIET 200G",
+      "unit": "Gói",
+      "quantity": 2.0,
+      "unit_price": 41111.11,
+      "amount": 82222.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "CA ROT BABY VG 300 G",
+      "unit": "Vỉ",
+      "quantity": 1.0,
+      "unit_price": 28476.19,
+      "amount": 28476.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "NAM MO NAU GG 150G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 71428.57,
+      "amount": 71429.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "TOM THE 40-60 CON/KG",
+      "unit": "Kg",
+      "quantity": 0.238,
+      "unit_price": 271428.57,
+      "amount": 64600.0,
+      "tax_rate": "5%"
+    }
+  ]
+}

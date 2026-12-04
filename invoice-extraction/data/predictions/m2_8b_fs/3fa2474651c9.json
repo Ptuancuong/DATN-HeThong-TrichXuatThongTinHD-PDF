@@ -1,0 +1,153 @@
+{
+  "template_code": "1",
+  "series": "LT/21E",
+  "number": "0384306",
+  "issue_date": "2022-01-23",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "Số 222 Trần Duy Hưng, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 339110.0,
+  "total_tax": 29993.0,
+  "total_discount": null,
+  "total_payment": 369103.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 78384.0,
+      "tax_amount": 3919.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 260726.0,
+      "tax_amount": 26074.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "LA KIM CUON COM MIWON 10G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 18909.09,
+      "amount": 18909.09,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "CHANH DAY MOC CHAU",
+      "unit": "Kg",
+      "quantity": 0.558,
+      "unit_price": 36094.9,
+      "amount": 20141.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "VU SUA",
+      "unit": "Kg",
+      "quantity": 0.506,
+      "unit_price": 48475.44,
+      "amount": 24529.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "BANH MANDU THIT CJ BIBIGO 350G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 31727.27,
+      "amount": 31727.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "SCU MEN SONG YAKULT 65ML*5 Lốc",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 21545.45,
+      "amount": 21545.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "NKTN LA VIE 6L",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 20818.18,
+      "amount": 20818.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "SCU LEN MEN BETAGEN CAM 140ML",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 7818.18,
+      "amount": 7818.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "SC VNM IT DUONG 100G",
+      "unit": "Hũ",
+      "quantity": 2.0,
+      "unit_price": 4636.36,
+      "amount": 9273.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "LO6 NN COCA COLA LON 320ML",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 40909.09,
+      "amount": 40909.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "S MIT GIONG THAI CAT MIENG",
+      "unit": "Kg",
+      "quantity": 1.0,
+      "unit_price": 26571.43,
+      "amount": 26571.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "NG OMO MATIC COMFORT HOA HONG TUI 2KG",
+      "unit": "Bịch",
+      "quantity": 1.0,
+      "unit_price": 109727.27,
+      "amount": 109727.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "BAP NGOT/ NGO NGOT",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 7142.86,
+      "amount": 7143.0,
+      "tax_rate": "5%"
+    }
+  ]
+}

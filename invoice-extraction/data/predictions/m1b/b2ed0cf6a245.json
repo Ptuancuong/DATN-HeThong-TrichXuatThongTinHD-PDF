@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MXC",
+  "number": "326",
+  "issue_date": "2026-09-01",
+  "tax_authority_code": "M1-26-SYB9R-00000000341",
+  "seller_name": "CÔNG TY TNHH GIÓ XÓM CỒN",
+  "seller_tax_code": "4202055418",
+  "seller_address": "202 Xóm Cồn, Phường Nha Trang, Tỉnh Khánh Hòa, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành Phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 3335858.0,
+  "total_tax": 267142.0,
+  "total_discount": null,
+  "total_payment": 3603000.0,
+  "tax_breakdown": [],
+  "items": []
+}

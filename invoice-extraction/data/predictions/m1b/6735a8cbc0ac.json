@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C22TMC",
+  "number": "0250364",
+  "issue_date": "2022-08-31",
+  "tax_authority_code": "004AC37293741646BCA0B81B8FD17BA057",
+  "seller_name": "CHI NHÁNH CÔNG TY TNHH MITRA ADIPERKASA VIỆT NAM TẠI HÀ NỘI",
+  "seller_tax_code": "0312886947-001",
+  "seller_address": null,
+  "buyer_name": null,
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "SO 18 NGACH 41/82 PHO VONG, PHUONG TRANG/PAGE: 1/1 DONG TAM, QUAN HAI BA TRUNG, HA NOI",
+  "payment_method": null,
+  "currency": "VND",
+  "total_before_tax": 1294444.0,
+  "total_tax": 103556.0,
+  "total_discount": null,
+  "total_payment": 1398000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1294444.0,
+      "tax_amount": 103556.0
+    }
+  ],
+  "items": []
+}

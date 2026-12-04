@@ -1,0 +1,82 @@
+{
+  "template_code": "1",
+  "series": "C24THT",
+  "number": "00001022",
+  "issue_date": "2024-03-16",
+  "tax_authority_code": "00E50C9FB785BD4E9EB7AC44FE3173D245",
+  "seller_name": "CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS",
+  "seller_tax_code": "0313168515-003",
+  "seller_address": "Số 11B Ngõ Bảo Khánh, Phường Hàng Trống - Hoàn Kiếm - Thành phố Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 837000.0,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dịch vụ ăn uống theo bill số 175336 - 16/03/2024 Coca Cola",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 36000.0,
+      "amount": null,
+      "tax_rate": "36.0008%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Thơm",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 55000.0,
+      "amount": null,
+      "tax_rate": "55.0008%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "(H) Pizza Phô mai Burrata thịt nguội",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 149000.0,
+      "amount": null,
+      "tax_rate": "149.001%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "(H) Pizza Sashimi cá hồi kèm phô mai Ricotta và xốt hành",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 139000.0,
+      "amount": null,
+      "tax_rate": "139.001%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Salad cá hồi, bơ và phô mai Ricotta kèm xốt đậu nành",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 148000.0,
+      "amount": null,
+      "tax_rate": "148.001%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Mì Ý xốt kem với cua và xốt cà chua Giải pháp Hóa đơn Điện tử Hóa đơn Điện tử (HĐĐT)",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 248000.0,
+      "amount": null,
+      "tax_rate": "248.001%"
+    }
+  ]
+}

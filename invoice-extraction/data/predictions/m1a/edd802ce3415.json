@@ -1,0 +1,42 @@
+{
+  "template_code": "1",
+  "series": "C23MYY",
+  "number": "309",
+  "issue_date": "2023-03-25",
+  "tax_authority_code": "M1-23-03OHQ-00000000309",
+  "seller_name": "CÔNG TY TNHH BẢO TUẤN ANH",
+  "seller_tax_code": "0110060403",
+  "seller_address": "Số 109-110 K1 Phố Hào Nam, Phường Cát Linh, Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": null,
+  "buyer_tax_code": null,
+  "buyer_address": null,
+  "payment_method": null,
+  "currency": "VND",
+  "total_before_tax": 1083500.0,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Buffet 299k/ng",
+      "unit": "suất",
+      "quantity": 3.0,
+      "unit_price": 299000.0,
+      "amount": 897000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "CoCaCoLa Thuế suất GTGT (VAT rate): 10%",
+      "unit": "lon",
+      "quantity": 4.0,
+      "unit_price": 22000.0,
+      "amount": 8800098500.0,
+      "tax_rate": null
+    }
+  ]
+}

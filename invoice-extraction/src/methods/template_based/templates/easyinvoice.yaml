@@ -1,0 +1,33 @@
+# EasyInvoice (iTextSharp), song ngữ; bảng có dòng đánh số cột "(1) (2) … (6)=(4)x(5)"; phần tổng "Cộng tiền hàng /
+# Thuế suất GTGT … Tiền thuế GTGT / Tổng cộng tiền thanh toán". Viết từ HĐ dev 5e11b5b45fca.
+name: easyinvoice
+match:
+  platform: easyinvoice
+  producer: iTextSharp
+buyer_anchor: 'người mua'
+fields:
+  series: {label: 'Ký hiệu[^:]*:'}
+  number: {label: '(?<!Mẫu )\bSố(\s*\([^)]*\))?\s*:', value: '^\d{1,8}$'}
+  issue_date: {line: 'Ngày.*tháng.*năm'}
+  tax_authority_code: {label: 'Mã (của )?(CQT|cơ quan thuế)[^:]*:', value: '[A-Z0-9-]{10,}'}
+  seller_name:
+    - {label: 'Đơn vị bán[^:]*:', zone: seller}
+    - {line_above: 'Mã số thuế', zone: seller}
+  seller_tax_code: {label: 'Mã số thuế[^:]*:', zone: seller, value: '[\d -]{10,}'}
+  seller_address: {label: 'Địa chỉ[^:]*:', zone: seller, wrap: true}
+  buyer_name: {label: 'Tên đơn vị[^:]*:', zone: buyer}
+  buyer_tax_code: {label: 'Mã số thuế[^:]*:', zone: buyer, value: '[\d -]{10,}'}
+  buyer_address: {label: 'Địa chỉ[^:]*:', zone: buyer, wrap: true}
+  payment_method: {label: 'Hình thức thanh toán[^:]*:'}
+table:
+  header: '^STT'
+  head_down: 13
+  skip_rows: '=\s*\(?\d|^\(1\)'
+  columns: {line_no: '^STT', name: 'Tên hàng', unit: 'Đơn vị|ĐVT', quantity: 'Số lượng', unit_price: 'Đơn giá',
+            amount: 'Thành tiền'}
+  end: 'Cộng tiền hàng|Tổng cộng'
+totals:
+  - {label: 'Cộng tiền hàng[^:]*:', fields: [total_before_tax]}
+  - {label: 'Tiền thuế GTGT[^:]*:', fields: [total_tax]}
+  - {label: 'Tổng cộng tiền thanh toán[^:]*:', fields: [total_payment]}
+single_rate: 'Thuế suất GTGT[^:]*:\s*(\d+\s*%|KCT)'

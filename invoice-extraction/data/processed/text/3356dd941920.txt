@@ -1,0 +1,58 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số - Ký hiệu (Serial No.): 1C22TER
+Số (Invoice No.): 00007725
+(VAT INVOICE)
+
+Ngày (day) 14 tháng (month) 07 năm (year) 2022
+
+Mã của Cơ quan thuế: 00FCA8DEA06D6E4E6DBFF15935E172BF2D
+
+Đơn vị bán hàng (Company's name): Công Ty Cổ Phần Pizza Ngon
+Mã số thuế (Tax code): 0 1 0 4 1 1 5 5 2 7
+Địa chỉ (Address): 77 Trần Nhân Tôn, Phường 09, Quận 5, Thành phố Hồ Chí Minh, Việt Nam
+Số tài khoản (Account No.): 19121882202030 tại Ngân Hàng TMCP Kỹ Thương VN- Chi nhánh Thắng Lợi - TP.HCM
+Nhà hàng (Restaurant): TPC Đoàn Trần Nghiệp
+Điện thoại nhà hàng (Restaurant's Tel): 02436330878
+Địa chỉ nhà hàng (Restaurant's Address): 30 Đoàn Trần Nghiệp, Phường Bùi Thị Xuân, Quận Hai Bà Trưng, HN
+
+Họ tên người mua hàng (Buyer):
+Tên đơn vị (Company's name): Công ty TNHH tin học Nhất Nam
+Mã số thuế (Tax code): 0 1 0 2 7 7 5 2 4 6
+Địa chỉ (Address): Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+Số tài khoản (Account No.):
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+(No.) (Description) (Unit) (Quantity) (Unit Price) (Amount)
+
+1 2 3 4 5 6 = 4 x 5
+
+1 Mì Ý G.Bông & Nấm S Kem Phần 1 91.666,00 91.666
+
+2 Mì Ý Thịt Bò Bằm Phần 1 119.445,00 119.445
+
+3 Phí dịch vụ giao hàng Phần 1 23.148,00 23.148
+
+4 Pizza 5L Thịt & RC-Dày-M Phần 1 193.518,00 193.518
+
+5 Pizza Phô Mai-Dày-S Phần 1 110.185,00 110.185
+
+Cộng tiền hàng (Sub total): 537.962
+
+Thuế suất GTGT (Tax rate): 8% Cộng tiền thuế GTGT (VAT amount): 43.038
+
+Tổng cộng tiền thanh toán (Total payment): 581.000
+
+Số tiền viết bằng chữ (Amount in words): Năm trăm tám mươi mốt nghìn đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+(Signed digitally by)
+
+Công Ty Cổ Phần Pizza Ngon
+Ngày: 14/07/2022
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: V4MIL71TFU4

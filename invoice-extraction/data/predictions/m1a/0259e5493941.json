@@ -1,0 +1,148 @@
+{
+  "template_code": "1",
+  "series": "C22TYA",
+  "number": "00002195",
+  "issue_date": "2022-04-13",
+  "tax_authority_code": "003402DE93EB8A4173A5C5C1B6D6656288",
+  "seller_name": "CÔNG TY TNHH HAI DI LAO VIET NAM HOLDINGS",
+  "seller_tax_code": "0108392659",
+  "seller_address": "Phòng A10, tầng 29, Toà Đông, 29-01 Lotte Center Hà Nội, Số 54 Liễu Giai, Phường Cống Vị, Quận Ba Đình, Thành phố Hà Nội,",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 780000.0,
+  "total_tax": 62400.0,
+  "total_discount": null,
+  "total_payment": 842400.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 780000.0,
+      "tax_amount": 62400.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Thịt bò cao cấp (Nửa)",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 90000.0,
+      "amount": 90000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Thịt bò trộn hạt thì là",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 90000.0,
+      "amount": 90000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Thịt bò Haidilao",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 100000.0,
+      "amount": 100000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Nấm đùi gà",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 40000.0,
+      "amount": 40000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Tôm sú băm",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 80000.0,
+      "amount": 80000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "combo bao tử",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 120000.0,
+      "amount": 120000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Rau muống",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 30000.0,
+      "amount": 30000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Rau cải cúc",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 40000.0,
+      "amount": 40000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Lẩu dầu cay mala",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 70000.0,
+      "amount": 70000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Lẩu cà chua",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 40000.0,
+      "amount": 40000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "Đồ uống tự chọn",
+      "unit": "Phần",
+      "quantity": 2.0,
+      "unit_price": 10000.0,
+      "amount": 20000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "Gia vị tự chọn",
+      "unit": "Phần",
+      "quantity": 2.0,
+      "unit_price": 30000.0,
+      "amount": 60000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

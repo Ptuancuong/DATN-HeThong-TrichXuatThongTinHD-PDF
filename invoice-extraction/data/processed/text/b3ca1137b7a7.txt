@@ -1,0 +1,65 @@
+CHI NHÁNH CÔNG TY CỔ PHẦN BÌNH MINH TOÀN CẦU - CHI
+NHÁNH HÀ NỘI
+
+Mã số thuế (Tax code): 0 3 0 9 5 5 4 6 2 0 - 0 0 5
+
+Địa chỉ (Address): B2-03, Khu chức năng đô thị Thành Phố Xanh, Phường Từ Liêm,Thành phố Hà
+Nội, Việt Nam
+
+Số tài khoản (Account no.): 704 345 99 Ngân hàng Á Châu - PGD Nguyễn Du
+
+HOÁ ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C26MLB
+(VAT INVOICE) Số (No.): 00020048
+Ngày (Date) 19 tháng (month) 02 năm (year) 2026
+MCQT :M1-26-9GKAB-02400020048
+
+Họ và tên người mua hàng (Buyer):
+
+Tên đơn vị (Company's Name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế (Tax Code): 0102775246
+
+Hình thức thanh toán (Payment method): Tiền Mặt/Chuyển Khoản
+
+Thành Thành
+Tiền Thuế
+Tên hàng hóa, Số tiền Tiền thuế tiền sauSTT ĐVT Đơn giá chiết suất
+dịch vụ trước thuế GTGT thuế (No.) lượng (Unit Price) (Unit) khấu (Description) (Quantity) GTGT (Tax Amount) (Discount) GTGT (Tax Rate) GTGT
+(Amount) (Total Amount)
+Bánh Kem Sữa Trứng (Custard
+1 Món 1 26.852 26.852 8% 2.148 29.000
+Bun)
+Bánh Nhân Kem Việt Quất
+2 Món 2 32.407 64.815 8% 5.185 70.000
+(Blueberry Custard)
+Bánh Vòng Phủ Sô Cô La
+3 Món 1 29.630 29.630 8% 2.370 32.000
+(Donut Chocolate Rainbow)
+4 Bánh Dừa (Bun Cocktail) Món 1 54.630 54.630 8% 4.370 59.000
+Nước Suối Dasani (Dasani
+5 Chai 1 18.519 18.519 8% 1.481 20.000
+Water)
+Thành tiền trước thuế Cộng tiền thanh
+Tổng hợp Tiền thuế GTGT
+GTGT toán
+(Summary) (Tax Amount)
+(Amount before tax) (Total Amount)
+
+Tổng tiền chịu thuế suất 8%: 194.444 15.556 210.000
+
+Tổng cộng: 194.444 15.556 210.000
+
+Số tiền viết bằng chữ (Amount in words): Hai trăm mười nghìn đồng chẵn
+
+(Tra cứu hóa đơn điện tử tại: tracuuhoadon.ipos.vn, mã tra cứu: GG5P2B89292W2B4G3NQO0CJM)
+Người mua hàng Đơn vị bán hàng
+(Buyer)
+Signature Valid
+
+Ký bởi: CHI NHÁNH CÔNG TY CỔ PHẦN BÌNH
+MINH TOÀN CẦU - CHI NHÁNH HÀ NỘI
+Ký ngày: 19 - 02 - 2026
+
+Khởi tạo từ phần mềm IPOS INVOICE - Công ty cổ phần IPOS.vn - MST: 0104789847 - SĐT : 19004766 - Website: ipos.vn

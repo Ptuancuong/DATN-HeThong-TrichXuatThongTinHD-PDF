@@ -1,0 +1,58 @@
+{
+  "template_code": "1",
+  "series": "C24TYY",
+  "number": "00003862",
+  "issue_date": "2024-03-30",
+  "tax_authority_code": "001292F08F45B84AB888C8B9A16AC05EA4",
+  "seller_name": "CÔNG TY TNHH MÁY TÍNH NGUYỄN CÔNG",
+  "seller_tax_code": "0107568451",
+  "seller_address": "Số 17 phố Hà Kế Tấn, Phường Phương Liệt, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 17581818.0,
+  "total_tax": 1758182.0,
+  "total_discount": null,
+  "total_payment": 19340000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 17581818.0,
+      "tax_amount": 1758182.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Ổ cứng MSI 500GB SPATIUM M450 PCIe 4.0",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 827272.72,
+      "amount": 827273.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Bộ nhớ trong Corsair DDR5,5600MHz 32GB 2x16GB",
+      "unit": "DIMM,Vengeance LPX Black Heatspreader,C36, Chiếc",
+      "quantity": 1.0,
+      "unit_price": 6354545.45,
+      "amount": 6354545.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Bộ nhớ trong Corsair DDR5,5600MHz 32GB 2x16GB",
+      "unit": "DIMM,VENGEANCE RGB DDR5 Black",
+      "quantity": 4.0,
+      "unit_price": 2600000.0,
+      "amount": 10400000.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

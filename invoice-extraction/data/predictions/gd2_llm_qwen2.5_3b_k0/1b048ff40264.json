@@ -1,0 +1,38 @@
+{
+  "template_code": "01",
+  "series": "GTKT0/001",
+  "number": "TT1-1345154",
+  "issue_date": "2022-05-02",
+  "tax_authority_code": "0102775246",
+  "seller_name": "Công ty TNHH tin học Nhất Nam",
+  "seller_tax_code": "0102775246",
+  "seller_address": "Số 18 ngách 41/82 phố Vọng, phường Đồng Tâm, quận Hai Bà Trung, Hà Nội",
+  "buyer_name": "Công ty TNHH HỒ TIÊN",
+  "buyer_tax_code": null,
+  "buyer_address": null,
+  "payment_method": "TM, CK",
+  "currency": "VND",
+  "total_before_tax": 1328366.0,
+  "total_tax": 111583.0,
+  "total_discount": null,
+  "total_payment": 1506367.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1328366.0,
+      "tax_amount": 111583.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dịch vụ khách sạn",
+      "unit": "1.328.366",
+      "quantity": 1.0,
+      "unit_price": 1.328366,
+      "amount": 1328366.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+Ký hiệu (Serial No.): 1C24TAA
+Ngày (Date) 08 tháng (month) 01 năm (year) 2024
+Số (Invoice No.): 369
+
+MCQT cấp (Verification Code): 0047720E6BA64A4FAEBB23A6B9781235DC
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH THƯƠNG MẠI GEARVN - CHI NHÁNH HÀ NỘI
+Mã số thuế (Tax code): 0316517394-001
+Địa chỉ (Address): 162-164 Thái Hà, Phường Trung Liệt, Quận Đống Đa, Thành Phố Hà Nội, Việt Nam
+Điện thoại (Tel): 028 7778 7999 | Website: www.gearvn.com | Email: kinhdoanh@gearvn.com
+Số tài khoản (Account No.): 1903 6388 340016 | Ngân hàng (Bank): NH TMCP Kỹ Thương Việt Nam - CN Tân Bình
+
+Họ tên người mua hàng (Customer's Name):
+Tên đơn vị (Company's Name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (Tax code): 0102775246 Đồng tiền hạch toán (Payment Currency) : VNĐ
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Số tài khoản (Account No.):
+Hình thức thanh toán (Payment method): TM/CK
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+No. (Description) (Unit) (Quantity) (Unit price) (Amount)
+(1) (2) (3) (4) (5) (6=4x5)
+1 Màn hình AOC Q24G2 24" IPS 2K 165Hz G-Sync chuyên Cái 1 4.216.248,00 4.216.248 game
+2 Giá treo màn hình máy tính North Bayou NB-H100 Cái 1 365.570,00 365.570
+
+Cộng tiền hàng (Total amount): 4.581.818
+Thuế suất GTGT (VAT rate): 10% | Tiền thuế GTGT (VAT amount): 458.182
+Tổng cộng tiền thanh toán (Total payment): 5.040.000
+Số tiền viết bằng chữ (Amount in words): Năm triệu, không trăm bốn mươi nghìn đồng chẵn
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+(Sign, full name) (Sign, full name)
+
+Ký bởi: CÔNG TY TNHH THƯƠNG MẠI
+(Signed by) GEARVN - CHI NHÁNH HÀ NỘI
+
+Ký ngày: 08/01/2024
+(Date)
+
+Mã tra cứu hóa đơn (Invoice code): 358 533 53F 75W Tra cứu tại (Search on): https://einvoice.fast.com.vn (Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn)
+Đơn vị cung cấp giải pháp hóa đơn điện tử: Công ty Cổ phần phần mềm Quản lý doanh nghiệp, MST: 0100727825 (www.fast.com.vn)

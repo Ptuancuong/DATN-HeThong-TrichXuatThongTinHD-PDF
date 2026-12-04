@@ -1,0 +1,78 @@
+{
+  "template_code": "1",
+  "series": "C23TAP",
+  "number": "22192",
+  "issue_date": "2023-04-15",
+  "tax_authority_code": "003C1249647393457A853ECBB533807FA3",
+  "seller_name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI MÁY TÍNH AN PHÁT",
+  "seller_tax_code": "0108940873",
+  "seller_address": "Tầng 5, Số 49 phố Thái Hà, Phường Trung Liệt, Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 14051818.0,
+  "total_tax": 1405182.0,
+  "total_discount": null,
+  "total_payment": 15457000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 14051818.0,
+      "tax_amount": 1405182.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Ổ cứng HDD_ SEAGATE ST2000DM008 2000GB (BARRACUDA.3.5.2000.SATA.7200RPM)",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 1190909.0,
+      "amount": 1190909.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Nguồn máy tính Corsair RM750e/CP-9020248-NA",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 2453636.0,
+      "amount": 2453636.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Cạc màn hình Gigabyte 12GB GV-N3060GAMING OC -12GD",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 7908182.0,
+      "amount": 7908182.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "BỘ TẢN NHIỆT NƯỚC ID-COOLING ZOOMFLOW 360-XT ARGB",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 1863636.0,
+      "amount": 1863636.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Quạt tản nhiệt DF-12025-ARGB TRIO 3pcs Pack",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 635455.0,
+      "amount": 635455.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

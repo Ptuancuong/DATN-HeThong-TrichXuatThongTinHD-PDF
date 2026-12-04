@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C25MTM",
+  "number": "1138",
+  "issue_date": "2025-01-17",
+  "tax_authority_code": "M1-25-RUWIA-04017052797",
+  "seller_name": "Chi nhánh Công ty TNHH Dịch Vụ Thực Phẩm Và Giải Khát Việt Nam",
+  "seller_tax_code": "0310362754-004",
+  "seller_address": "Tầng 2, Tòa nhà Corner Stone, 16 Phan Chu Trinh, Phường Phan Chu Trinh, Quận Hoàn Kiếm, TP. Hà Nội",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm - Quận Hai Bà Trưng - Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 198000.0,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": 198000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 14667.0,
+      "tax_amount": null
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dịch vụ ăn uống Mỳ Ý Thịt Heo Xông Khói Xốt Kem Tổng tiền chưa thuế GTGT: Tổng thuế GTGT: + Không kê khai và nộp thuế: + Không chịu thuế: + Thuế suất 0%: + Thuế suất 5%: + Thuế suất 8%: + Thuế suất 10%:",
+      "unit": "Phần",
+      "quantity": 2.0,
+      "unit_price": 91666.67,
+      "amount": 183333183333.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

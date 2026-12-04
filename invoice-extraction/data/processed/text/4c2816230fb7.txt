@@ -1,0 +1,69 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+Ký hiệu (Serial): 1C26MHA
+(VAT INVOICE)
+Ngày (Date) 30 tháng (month) 05 năm (year) 2026 Số (No.): 71442585
+MCQT: M1-26-B4LU1-00071648642
+
+Tên đơn vị bán hàng (Company's Name): CÔNG TY CỔ PHẦN DI CHUYỂN XANH VÀ THÔNG MINH GSM
+
+Mã số thuế (Tax code): 0110269067
+
+Địa chỉ (Address): Tòa Văn phòng Symphony, Đường Chu Huy Mân, Khu đô thị Vinhomes Riverside, Phường Phúc
+Lợi, Thành phố Hà Nội, Việt Nam
+
+Số điện thoại (Phone): 19002097
+
+Họ tên người mua hàng (Customer's name):
+
+Tên đơn vị mua hàng (CusName): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế (Tax code): 0102775246 Mã quan hệ ngân sách (BudRelCode):
+
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, TP Hà Nội, Việt Nam
+
+Số tài khoản (Account no.): Ngân hàng (BankName):
+
+Hình thức thanh toán(Payment method): CK/TM
+
+Thuế suất Tiền thuế STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền Thành tiền sau thuế
+GTGT GTGT (No.) (Description) (Unit price) (Quantity) (Unit price) (Total) (Amount)
+(VAT rate) (VAT amount)
+Cước phí vận chuyển mã
+1 Chuyến 1 37.963 37.963 8% 3.037 41.000 01KSWK7TN2ZAGFK6BEHC2HGW0M
+Chiết khấu thương mại/ giảm giá mã 2 Chuyến 1 5.556 5.556 8% 444 6.000
+01KSWK7TN2ZAGFK6BEHC2HGW0M
+
+Tổng cộng tiền thanh toán (Grand total): 32.407 2.593 35.000
+
+Số tiền viết bằng chữ (Amount in words): Ba mươi lăm nghìn đồng chẵn
+
+Biển kiểm soát phương tiện (License plate): 29E-128.25
+
+Điểm đi (Pick-up): Vincom Mega Mall Times City, 458 Đường Minh Khai, Phường Vĩnh Tuy, Thành Phố Hà Nội, Việt Nam
+
+Điểm đến (Drop-off): 84 Đường Đại La, Phường Bạch Mai, Thành Phố Hà Nội, Việt Nam
+
+Tên hàng hóa (Goods):
+
+Tên người gửi hàng (Sender’s name):
+
+Địa chỉ người gửi hàng (Shipping address):
+
+MST/ Mã định danh người gửi hàng (Sender's Tax code/ ID):
+
+Điểm VPoint tích lũy (Cumulated VPoint): Số tiền tích lũy quy đổi (Accumulated amount converted):
+
+Điểm VPoint tiêu (Consumption VPoint): Số tiền tiêu quy đổi (Converted spending amount):
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ, tên) (Ký, ghi rõ họ, tên)
+
+(Mẫu) Signature Valid
+
+Ký bởi: CÔNG TY CỔ PHẦN DI CHUYỂN XANH VÀ
+THÔNG MINH GSM
+Ký ngày: 30 / 05 / 2026
+
+(Tra cứu hóa đơn điện tử tại: https://gsm-einvoice.hilo.com.vn/, mã tra cứu: 01KSWM1JGHH71HJYWQ8DQFVMQ2)
+Trang 1/1

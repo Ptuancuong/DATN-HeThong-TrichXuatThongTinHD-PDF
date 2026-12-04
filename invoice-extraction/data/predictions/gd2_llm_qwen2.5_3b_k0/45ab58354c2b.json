@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C26TST",
+  "number": "200",
+  "issue_date": "2026-07-06",
+  "tax_authority_code": "00932E7AB7E8CD4AB698A56815537A0DD5",
+  "seller_name": "CÔNG TY TRÁCH NHIỆM HỮU HẠN DỊCH VỤ THƯƠNG MẠI SONG THÁI",
+  "seller_tax_code": "0101689410",
+  "seller_address": "Phố Nỉ, Xã Trung Giã, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai (Bạch Mai), Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 500000.0,
+  "total_tax": 40000.0,
+  "total_discount": null,
+  "total_payment": 540000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 500000.0,
+      "tax_amount": 40000.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Suất ăn trưa",
+      "unit": "Suất",
+      "quantity": 4.0,
+      "unit_price": 100000.0,
+      "amount": 500000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

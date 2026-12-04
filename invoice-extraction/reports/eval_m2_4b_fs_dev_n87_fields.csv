@@ -1,0 +1,1480 @@
+﻿doc_id,field,status,gt,pred,anls,supported
+2de917dde9ba,template_code,tp,1,1,,True
+2de917dde9ba,series,tp,K26TUL,K26TUL,,True
+2de917dde9ba,number,tp,315494,315494,,True
+2de917dde9ba,tax_authority_code,tn,,,,
+2de917dde9ba,currency,tp,VND,VND,,True
+2de917dde9ba,issue_date,tp,2026-07-18,2026-07-18,,True
+2de917dde9ba,seller_tax_code,tp,0315304731-001,0315304731-001,,True
+2de917dde9ba,buyer_tax_code,tp,0102775246,0102775246,,True
+2de917dde9ba,seller_name,wrong,CHI NHÁNH UNIQLO VINCOM PHẠM NGỌC THẠCH - CÔNG TY TNHH UNIQLO VIỆT NAM,CHI NHÁNH UNIQLO VINCOM PHẠM NGỌC THẠCH - CÔNG TY TNHH UNIQLO VIỆT NAM / UNIQLO VINCOM PHAM NGOC THANH BRANCH - UNIQLO VIET NAM CO LTD,0.5223880597014925,True
+2de917dde9ba,seller_address,tp,TẦNG 1 VÀ TẦNG 2 TRUNG TÂM THƯƠNG MẠI VINCOM TÒA NHÀ VINCOM CENTER PHẠM NGỌC THẠCH - HÀ NỘI SỐ 02 ĐƯỜNG PHẠM NGỌC THẠCH PHƯỜNG KIM LIÊN THÀNH PHỐ HÀ NỘI VIỆT NAM,TẦNG 1 VÀ TẦNG 2 TRUNG TÂM THƯƠNG MẠI VINCOM TÒA NHÀ VINCOM CENTER PHẠM NGỌC THẠCH - HÀ NỘI SỐ 02 ĐƯỜNG PHẠM NGỌC THẠCH PHƯỜNG KIM LIÊN THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+2de917dde9ba,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+2de917dde9ba,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI,1.0,True
+2de917dde9ba,payment_method,tp,TM/CK,TM/CK,1.0,True
+2de917dde9ba,total_before_tax,tp,3314815.0,3314815.0,,True
+2de917dde9ba,total_tax,tp,265185.0,265185.0,,True
+2de917dde9ba,total_discount,tn,,,,
+2de917dde9ba,total_payment,tp,3580000.0,3580000.0,,True
+c42fa2e7817b,template_code,tp,1,1,,True
+c42fa2e7817b,series,tp,C26MTC,C26MTC,,True
+c42fa2e7817b,number,tp,9721,9721,,True
+c42fa2e7817b,tax_authority_code,tp,M1-26-1IWCA-00000445039,M1-26-1IWCA-00000445039,,True
+c42fa2e7817b,currency,tp,VND,VND,,True
+c42fa2e7817b,issue_date,tp,2026-07-11,2026-07-11,,True
+c42fa2e7817b,seller_tax_code,tp,0107742477,0107742477,,True
+c42fa2e7817b,buyer_tax_code,tp,0102775246,0102775246,,True
+c42fa2e7817b,seller_name,tp,CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN,CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN,1.0,True
+c42fa2e7817b,seller_address,tp,SỐ 16 NGÁCH 145/49 PHỐ QUAN NHÂN PHƯỜNG THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 16 NGÁCH 145/49 PHỐ QUAN NHÂN PHƯỜNG THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+c42fa2e7817b,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+c42fa2e7817b,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+c42fa2e7817b,payment_method,tp,TM/CK,TM/CK,1.0,True
+c42fa2e7817b,total_before_tax,tp,952000.0,952000.0,,True
+c42fa2e7817b,total_tax,tp,76160.0,76160.0,,True
+c42fa2e7817b,total_discount,tn,,,,
+c42fa2e7817b,total_payment,tp,1028160.0,1028160.0,,True
+004469bdc313,template_code,tp,1,1,,True
+004469bdc313,series,tp,C24TTO,C24TTO,,True
+004469bdc313,number,tp,30,30,,True
+004469bdc313,tax_authority_code,tp,009391F387B46644BDB9FC696425F140F9,009391F387B46644BDB9FC696425F140F9,,True
+004469bdc313,currency,tp,VND,VND,,True
+004469bdc313,issue_date,tp,2024-10-07,2024-10-07,,True
+004469bdc313,seller_tax_code,tp,0110765178,0110765178,,True
+004469bdc313,buyer_tax_code,tp,0102775246,0102775246,,True
+004469bdc313,seller_name,tp,CÔNG TY TNHH THANH ỐC,CÔNG TY TNHH THANH ỐC,1.0,True
+004469bdc313,seller_address,tp,SỐ 5 ĐÀO DUY ANH PHƯỜNG PHƯƠNG MAI QUẬN ĐỐNG ĐA THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 5 ĐÀO DUY ANH PHƯỜNG PHƯƠNG MAI QUẬN ĐỐNG ĐA THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+004469bdc313,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+004469bdc313,buyer_address,wrong,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,0.8953488372093024,True
+004469bdc313,payment_method,tp,TIỀN MẶT/CHUYỂN KHOẢN,TIỀN MẶT/CHUYỂN KHOẢN,1.0,True
+004469bdc313,total_before_tax,tp,883000.0,883000.0,,True
+004469bdc313,total_tax,tp,70640.0,70640.0,,True
+004469bdc313,total_discount,tn,,,,
+004469bdc313,total_payment,tp,953640.0,953640.0,,True
+0259e5493941,template_code,tp,1,1,,True
+0259e5493941,series,tp,C22TYA,C22TYA,,True
+0259e5493941,number,tp,2195,2195,,True
+0259e5493941,tax_authority_code,tp,003402DE93EB8A4173A5C5C1B6D6656288,003402DE93EB8A4173A5C5C1B6D6656288,,True
+0259e5493941,currency,tp,VND,VND,,True
+0259e5493941,issue_date,tp,2022-04-13,2022-04-13,,True
+0259e5493941,seller_tax_code,tp,0108392659,0108392659,,True
+0259e5493941,buyer_tax_code,tp,0102775246,0102775246,,True
+0259e5493941,seller_name,tp,CÔNG TY TNHH HAI DI LAO VIET NAM HOLDINGS,CÔNG TY TNHH HAI DI LAO VIET NAM HOLDINGS,1.0,True
+0259e5493941,seller_address,tp,PHÒNG A10 TẦNG 29 TOÀ ĐÔNG 29-01 LOTTE CENTER HÀ NỘI SỐ 54 LIỄU GIAI PHƯỜNG CỐNG VỊ QUẬN BA ĐÌNH THÀNH PHỐ HÀ NỘI VIỆT NAM,PHÒNG A10 TẦNG 29 TOÀ ĐÔNG 29-01 LOTTE CENTER HÀ NỘI SỐ 54 LIỄU GIAI PHƯỜNG CỐNG VỊ QUẬN BA ĐÌNH THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+0259e5493941,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+0259e5493941,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,1.0,True
+0259e5493941,payment_method,tp,TM/CK,TM/CK,1.0,True
+0259e5493941,total_before_tax,tp,780000.0,780000.0,,True
+0259e5493941,total_tax,tp,62400.0,62400.0,,True
+0259e5493941,total_discount,tn,,,,
+0259e5493941,total_payment,tp,842400.0,842400.0,,True
+0352a905822d,template_code,tp,1,1,,True
+0352a905822d,series,tp,C22TAS,C22TAS,,True
+0352a905822d,number,tp,527,527,,True
+0352a905822d,tax_authority_code,tp,00A3EB33A13A5A47FFABA79829E1DF8EB5,00A3EB33A13A5A47FFABA79829E1DF8EB5,,True
+0352a905822d,currency,tp,VND,VND,,True
+0352a905822d,issue_date,tp,2022-04-11,2022-04-11,,True
+0352a905822d,seller_tax_code,tp,0106840873,0106840873,,True
+0352a905822d,buyer_tax_code,tp,0102775246,0102775246,,True
+0352a905822d,seller_name,tp,CÔNG TY CỔ PHẦN THƯƠNG MẠI VÀ DỊCH VỤ SBO VIỆT NAM,CÔNG TY CỔ PHẦN THƯƠNG MẠI VÀ DỊCH VỤ SBO VIỆT NAM,1.0,True
+0352a905822d,seller_address,tp,SỐ 11 NHÀ H9 TT TRƯỜNG ĐHSP HÀ NỘI PHƯỜNG DỊCH VỌNG HẬU QUẬN CẦU GIẤY THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 11 NHÀ H9 TT TRƯỜNG ĐHSP HÀ NỘI PHƯỜNG DỊCH VỌNG HẬU QUẬN CẦU GIẤY THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+0352a905822d,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+0352a905822d,buyer_address,tp,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,1.0,True
+0352a905822d,payment_method,tp,TM/CK,TM/CK,1.0,True
+0352a905822d,total_before_tax,tp,119000.0,119000.0,,True
+0352a905822d,total_tax,tp,11900.0,11900.0,,True
+0352a905822d,total_discount,tn,,,,
+0352a905822d,total_payment,tp,130900.0,130900.0,,True
+03dae27f101a,template_code,tp,1,1,,True
+03dae27f101a,series,tp,C24TVV,C24TVV,,True
+03dae27f101a,number,tp,9568,9568,,True
+03dae27f101a,tax_authority_code,tp,00918C3FBE53C54235BA704C36AF1D9BAB,00918C3FBE53C54235BA704C36AF1D9BAB,,True
+03dae27f101a,currency,tp,VND,VND,,True
+03dae27f101a,issue_date,tp,2024-07-08,2024-07-08,,True
+03dae27f101a,seller_tax_code,tp,0312788481,0312788481,,True
+03dae27f101a,buyer_tax_code,tp,0102775246,0102775246,,True
+03dae27f101a,seller_name,tp,CÔNG TY CỔ PHẦN IVIVU COM,CÔNG TY CỔ PHẦN IVIVU COM,1.0,True
+03dae27f101a,seller_address,tp,LẦU 7 TÒA NHÀ ANH ĐĂNG 215 NAM KỲ KHỞI NGHĨA PHƯỜNG 07 QUẬN 3 THÀNH PHỐ HỒ CHÍ MINH,LẦU 7 TÒA NHÀ ANH ĐĂNG 215 NAM KỲ KHỞI NGHĨA PHƯỜNG 07 QUẬN 3 THÀNH PHỐ HỒ CHÍ MINH,1.0,True
+03dae27f101a,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+03dae27f101a,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+03dae27f101a,payment_method,tp,TM/CK,TM/CK,1.0,True
+03dae27f101a,total_before_tax,tp,4879630.0,4879630.0,,True
+03dae27f101a,total_tax,tp,390370.0,390370.0,,True
+03dae27f101a,total_discount,tn,,,,
+03dae27f101a,total_payment,tp,5270000.0,5270000.0,,True
+069efc8aed20,template_code,tp,1,1,,True
+069efc8aed20,series,tp,C22TNB,C22TNB,,True
+069efc8aed20,number,tp,7553,7553,,True
+069efc8aed20,tax_authority_code,tp,00E3BA0AB753064FF28F9B0227A8319E49,00E3BA0AB753064FF28F9B0227A8319E49,,True
+069efc8aed20,currency,tp,VND,VND,,True
+069efc8aed20,issue_date,tp,2022-10-31,2022-10-31,,True
+069efc8aed20,seller_tax_code,tp,0107328883,0107328883,,True
+069efc8aed20,buyer_tax_code,tp,0102775246,0102775246,,True
+069efc8aed20,seller_name,tp,CÔNG TY TNHH FNBBIZ,CÔNG TY TNHH FNBBIZ,1.0,True
+069efc8aed20,seller_address,tp,SỐ 38 BÀ TRIỆU PHƯỜNG HÀNG BÀI QUẬN HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 38 BÀ TRIỆU PHƯỜNG HÀNG BÀI QUẬN HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+069efc8aed20,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+069efc8aed20,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+069efc8aed20,payment_method,tp,TIỀN MẶT/CHUYỂN KHOẢN,TIỀN MẶT/CHUYỂN KHOẢN,1.0,True
+069efc8aed20,total_before_tax,tp,3493000.0,3493000.0,,True
+069efc8aed20,total_tax,tp,279440.0,279440.0,,True
+069efc8aed20,total_discount,tn,,,,
+069efc8aed20,total_payment,tp,3772440.0,3772440.0,,True
+0b7f78310fb9,template_code,tp,1,1,,True
+0b7f78310fb9,series,tp,C24MMH,C24MMH,,True
+0b7f78310fb9,number,tp,3005,3005,,True
+0b7f78310fb9,tax_authority_code,tp,M1-24-OGRRI-00000005453,M1-24-OGRRI-00000005453,,True
+0b7f78310fb9,currency,tp,VND,VND,,True
+0b7f78310fb9,issue_date,tp,2024-09-04,2024-09-04,,True
+0b7f78310fb9,seller_tax_code,tp,0402094181,0402094181,,True
+0b7f78310fb9,buyer_tax_code,tp,0102775246,0102775246,,True
+0b7f78310fb9,seller_name,tp,CÔNG TY TNHH PHÁT MỸ HẠNH,CÔNG TY TNHH PHÁT MỸ HẠNH,1.0,True
+0b7f78310fb9,seller_address,tp,LÔ 18A-B2 VÕ VĂN KIỆT PHƯỜNG PHƯỚC MỸ QUẬN SƠN TRÀ THÀNH PHỐ ĐÀ NẴNG VIỆT NAM,LÔ 18A-B2 VÕ VĂN KIỆT PHƯỜNG PHƯỚC MỸ QUẬN SƠN TRÀ THÀNH PHỐ ĐÀ NẴNG VIỆT NAM,1.0,True
+0b7f78310fb9,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+0b7f78310fb9,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+0b7f78310fb9,payment_method,tp,TM/CK,TM/CK,1.0,True
+0b7f78310fb9,total_before_tax,tp,1520833.0,1520833.0,,True
+0b7f78310fb9,total_tax,tp,121667.0,121667.0,,True
+0b7f78310fb9,total_discount,tn,,,,
+0b7f78310fb9,total_payment,tp,1642500.0,1642500.0,,True
+13b1e602fca0,template_code,tp,1,1,,True
+13b1e602fca0,series,tp,C22TDL,C22TDL,,True
+13b1e602fca0,number,tp,2654,2654,,True
+13b1e602fca0,tax_authority_code,tp,00E8F32569FFB142D9931E2709953BD253,00E8F32569FFB142D9931E2709953BD253,,True
+13b1e602fca0,currency,tp,VND,VND,,True
+13b1e602fca0,issue_date,tp,2022-04-21,2022-04-21,,True
+13b1e602fca0,seller_tax_code,tp,0105857962,0105857962,,True
+13b1e602fca0,buyer_tax_code,tp,0102775246,0102775246,,True
+13b1e602fca0,seller_name,tp,CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI VÀ DỊCH VỤ DUY LINK,CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI VÀ DỊCH VỤ DUY LINK,1.0,True
+13b1e602fca0,seller_address,tp,SỐ 12 ĐƯỜNG LÊ THANH NGHỊ PHƯỜNG CẦU DỀN QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 12 ĐƯỜNG LÊ THANH NGHỊ PHƯỜNG CẦU DỀN QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+13b1e602fca0,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+13b1e602fca0,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+13b1e602fca0,payment_method,tp,TM/CK,TM/CK,1.0,True
+13b1e602fca0,total_before_tax,tp,1172727.0,1172727.0,,True
+13b1e602fca0,total_tax,tp,117273.0,117273.0,,True
+13b1e602fca0,total_discount,tn,,,,
+13b1e602fca0,total_payment,tp,1290000.0,1290000.0,,True
+14171990952a,template_code,tp,1,1,,True
+14171990952a,series,tp,C25MTV,C25MTV,,True
+14171990952a,number,tp,1035,1035,,True
+14171990952a,tax_authority_code,tp,M1-25-H4C2I-00000001035,M1-25-H4C2I-00000001035,,True
+14171990952a,currency,tp,VND,VND,,True
+14171990952a,issue_date,tp,2025-08-23,2025-08-23,,True
+14171990952a,seller_tax_code,tp,0108992494,0108992494,,True
+14171990952a,buyer_tax_code,tp,0102775246,0102775246,,True
+14171990952a,seller_name,tp,CÔNG TY TNHH ẨM THỰC THIÊN VƯƠNG,CÔNG TY TNHH ẨM THỰC THIÊN VƯƠNG,1.0,True
+14171990952a,seller_address,tp,GH 105 TẦNG 1 TOÀ N01A DỰ ÁN GOLDENLAND SỐ 275 NGUYỄN TRÃI PHƯỜNG KHƯƠNG ĐÌNH TP HÀ NỘI VIỆT NAM,GH 105 TẦNG 1 TOÀ N01A DỰ ÁN GOLDENLAND SỐ 275 NGUYỄN TRÃI PHƯỜNG KHƯƠNG ĐÌNH TP HÀ NỘI VIỆT NAM,1.0,True
+14171990952a,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+14171990952a,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+14171990952a,payment_method,tp,TM/CK,TM/CK,1.0,True
+14171990952a,total_before_tax,tp,174600.0,174600.0,,True
+14171990952a,total_tax,tp,13968.0,13968.0,,True
+14171990952a,total_discount,tn,,,,
+14171990952a,total_payment,tp,188568.0,188568.0,,True
+165a7235ac7c,template_code,tp,1,1,,True
+165a7235ac7c,series,tp,C22TMC,C22TMC,,True
+165a7235ac7c,number,tp,250528,250528,,True
+165a7235ac7c,tax_authority_code,tp,002931E5D7B0874ECF8C25D3510555790B,002931E5D7B0874ECF8C25D3510555790B,,True
+165a7235ac7c,currency,tp,VND,VND,,True
+165a7235ac7c,issue_date,tp,2022-08-31,2022-08-31,,True
+165a7235ac7c,seller_tax_code,tp,0312886947-001,0312886947-001,,True
+165a7235ac7c,buyer_tax_code,tp,0102775246,0102775246,,True
+165a7235ac7c,seller_name,tp,CHI NHÁNH CÔNG TY TNHH MITRA ADIPERKASA VIỆT NAM TẠI HÀ NỘI,CHI NHÁNH CÔNG TY TNHH MITRA ADIPERKASA VIỆT NAM TẠI HÀ NỘI,1.0,True
+165a7235ac7c,seller_address,tp,SỐ 125-127 PHỐ BÀ TRIỆU PHƯỜNG NGUYỄN DU QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 125-127 PHỐ BÀ TRIỆU PHƯỜNG NGUYỄN DU QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+165a7235ac7c,buyer_name,wrong,CONG TY TNHH TIN HOC NHAT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,0.896551724137931,False
+165a7235ac7c,buyer_address,wrong,SO 18 NGACH 41/82 PHO VONG PHUONG DONG TAM QUAN HAI BA TRUNG HA NOI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,0.6162790697674418,False
+165a7235ac7c,payment_method,tn,,,,
+165a7235ac7c,total_before_tax,tp,858332.0,858332.0,,True
+165a7235ac7c,total_tax,tp,68668.0,68668.0,,True
+165a7235ac7c,total_discount,tn,,,,
+165a7235ac7c,total_payment,tp,927000.0,927000.0,,True
+169ac0a6e47b,template_code,tp,1,1,,True
+169ac0a6e47b,series,tp,C25MGG,C25MGG,,True
+169ac0a6e47b,number,tp,111176,111176,,True
+169ac0a6e47b,tax_authority_code,tp,M1-25-9RURF-00000111266,M1-25-9RURF-00000111266,,True
+169ac0a6e47b,currency,tp,VND,VND,,True
+169ac0a6e47b,issue_date,tp,2025-01-12,2025-01-12,,True
+169ac0a6e47b,seller_tax_code,tp,0102721191-068,0102721191-068,,True
+169ac0a6e47b,buyer_tax_code,tp,0102775246,0102775246,,True
+169ac0a6e47b,seller_name,tp,CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NHÁNH MIỀN BẮC,CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NHÁNH MIỀN BẮC,1.0,True
+169ac0a6e47b,seller_address,wrong,TẦNG 6 TÒA NHÀ TOYOTA 315 TRƯỜNG CHINH PHƯỜNG KHƯƠNG MAI QUẬN THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,TẦNG 1 TÒA NHÀ C7 ĐƯỜNG TRẦN HUY LIỆU PHƯỜNG GIẢNG VÕ QUẬN BA ĐÌNH TP HÀ NỘI VN,0.0,True
+169ac0a6e47b,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+169ac0a6e47b,buyer_address,tp,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+169ac0a6e47b,payment_method,tp,TM/CK,TM/CK,1.0,True
+169ac0a6e47b,total_before_tax,tp,1752000.0,1752000.0,,True
+169ac0a6e47b,total_tax,tp,140160.0,140160.0,,True
+169ac0a6e47b,total_discount,tn,,,,
+169ac0a6e47b,total_payment,tp,1892160.0,1892160.0,,True
+17355c8fe896,template_code,tp,1,1,,True
+17355c8fe896,series,tp,C22TGA,C22TGA,,True
+17355c8fe896,number,tp,2369,2369,,True
+17355c8fe896,tax_authority_code,tp,00B48870636D5F4C079DA466FE86AC929B,00B48870636D5F4C079DA466FE86AC929B,,True
+17355c8fe896,currency,tp,VND,VND,,True
+17355c8fe896,issue_date,tp,2022-04-01,2022-04-01,,True
+17355c8fe896,seller_tax_code,tp,0108183976,0108183976,,True
+17355c8fe896,buyer_tax_code,tp,0102775246,0102775246,,True
+17355c8fe896,seller_name,tp,CÔNG TY TNHH MR DAK F&B,CÔNG TY TNHH MR DAK F&B,1.0,True
+17355c8fe896,seller_address,tp,TÒA NHÀ TTTM VINCOM MEGA MALL ROYAL CITY 72A NGUYỄN TRÃI PHƯỜNG THƯỢNG ĐÌNH QUẬN THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,TÒA NHÀ TTTM VINCOM MEGA MALL ROYAL CITY 72A NGUYỄN TRÃI PHƯỜNG THƯỢNG ĐÌNH QUẬN THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+17355c8fe896,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+17355c8fe896,buyer_address,tp,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG HÀ NỘI,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG HÀ NỘI,1.0,True
+17355c8fe896,payment_method,tp,TM/CK,TM/CK,1.0,True
+17355c8fe896,total_before_tax,tp,354000.0,354000.0,,True
+17355c8fe896,total_tax,tp,28320.0,28320.0,,True
+17355c8fe896,total_discount,tn,,,,
+17355c8fe896,total_payment,tp,382320.0,382320.0,,True
+178c3c03f264,template_code,tp,1,1,,True
+178c3c03f264,series,tp,C26MTV,C26MTV,,True
+178c3c03f264,number,tp,9854,9854,,True
+178c3c03f264,tax_authority_code,tp,M1-26-H4C2I-00000009854,M1-26-H4C2I-00000009854,,True
+178c3c03f264,currency,tp,VND,VND,,True
+178c3c03f264,issue_date,tp,2026-09-26,2026-09-26,,True
+178c3c03f264,seller_tax_code,tp,0108992494,0108992494,,True
+178c3c03f264,buyer_tax_code,tp,0102775246,0102775246,,True
+178c3c03f264,seller_name,tp,CÔNG TY TNHH ẨM THỰC THIÊN VƯƠNG,CÔNG TY TNHH ẨM THỰC THIÊN VƯƠNG,1.0,True
+178c3c03f264,seller_address,tp,GH 105 TẦNG 1 TOÀ N01A DỰ ÁN GOLDENLAND SỐ 275 NGUYỄN TRÃI PHƯỜNG KHƯƠNG ĐÌNH TP HÀ NỘI VIỆT NAM,GH 105 TẦNG 1 TOÀ N01A DỰ ÁN GOLDENLAND SỐ 275 NGUYỄN TRÃI PHƯỜNG KHƯƠNG ĐÌNH TP HÀ NỘI VIỆT NAM,1.0,True
+178c3c03f264,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+178c3c03f264,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+178c3c03f264,payment_method,tp,TM/CK,TM/CK,1.0,True
+178c3c03f264,total_before_tax,tp,299000.0,299000.0,,True
+178c3c03f264,total_tax,tp,23920.0,23920.0,,True
+178c3c03f264,total_discount,tn,,,,
+178c3c03f264,total_payment,tp,322920.0,322920.0,,True
+1a77ae43263b,template_code,tp,1,1,,True
+1a77ae43263b,series,tp,C26MMH,C26MMH,,True
+1a77ae43263b,number,tp,6642039,6642039,,True
+1a77ae43263b,tax_authority_code,tp,M1-26-SJ4LW-01962165958,M1-26-SJ4LW-01962165958,,True
+1a77ae43263b,currency,tp,VND,VND,,True
+1a77ae43263b,issue_date,tp,2026-06-05,2026-06-05,,True
+1a77ae43263b,seller_tax_code,tp,0309965814-001,0309965814-001,,True
+1a77ae43263b,buyer_tax_code,tp,0102775246,0102775246,,True
+1a77ae43263b,seller_name,tp,CHI NHÁNH CÔNG TY CỔ PHẦN DỊCH VỤ CÀ PHÊ CAO NGUYÊN,CHI NHÁNH CÔNG TY CỔ PHẦN DỊCH VỤ CÀ PHÊ CAO NGUYÊN,1.0,True
+1a77ae43263b,seller_address,tp,TẦNG 1 TÒA NHÀ OCEAN PARK SỐ 1 ĐÀO DUY ANH PHƯỜNG KIM LIÊN THÀNH PHỐ HÀ NỘI VIỆT NAM,TẦNG 1 TÒA NHÀ OCEAN PARK SỐ 1 ĐÀO DUY ANH PHƯỜNG KIM LIÊN THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+1a77ae43263b,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+1a77ae43263b,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+1a77ae43263b,payment_method,tp,TIỀN MẶT/CHUYỂN KHOẢN,TIỀN MẶT/CHUYỂN KHOẢN,1.0,True
+1a77ae43263b,total_before_tax,tp,110185.0,110185.0,,True
+1a77ae43263b,total_tax,tp,8815.0,8815.0,,True
+1a77ae43263b,total_discount,tn,,,,
+1a77ae43263b,total_payment,tp,119000.0,119000.0,,True
+1b048ff40264,template_code,wrong,01GTKT0/001,0,,True
+1b048ff40264,series,tp,HT/22E,HT/22E,,True
+1b048ff40264,number,tp,4609,4609,,True
+1b048ff40264,tax_authority_code,tn,,,,
+1b048ff40264,currency,tp,VND,VND,,True
+1b048ff40264,issue_date,tp,2022-05-02,2022-05-02,,True
+1b048ff40264,seller_tax_code,tp,4200619637,4200619637,,True
+1b048ff40264,buyer_tax_code,tp,0102775246,0102775246,,True
+1b048ff40264,seller_name,tp,CÔNG TY TNHH HỒ TIÊN,CÔNG TY TNHH HỒ TIÊN,1.0,True
+1b048ff40264,seller_address,tp,ĐƯỜNG PHẠM VĂN ĐỒNG TỔ 14 PHƯỜNG VĨNH HOÀ THÀNH PHỐ NHA TRANG TỈNH KHÁNH HÒA VIỆT NAM,ĐƯỜNG PHẠM VĂN ĐỒNG TỔ 14 PHƯỜNG VĨNH HOÀ THÀNH PHỐ NHA TRANG TỈNH KHÁNH HÒA VIỆT NAM,1.0,True
+1b048ff40264,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+1b048ff40264,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG HÀ NỘI,1.0,True
+1b048ff40264,payment_method,tp,TM CK,TM CK,1.0,True
+1b048ff40264,total_before_tax,wrong,1394784.0,1328366.0,,True
+1b048ff40264,total_tax,tp,111583.0,111583.0,,True
+1b048ff40264,total_discount,tn,,,,
+1b048ff40264,total_payment,tp,1506367.0,1506367.0,,True
+24365f70974c,template_code,tp,1,1,,True
+24365f70974c,series,tp,C24TYY,C24TYY,,True
+24365f70974c,number,tp,3862,3862,,True
+24365f70974c,tax_authority_code,tp,001292F08F45B84AB888C8B9A16AC05EA4,001292F08F45B84AB888C8B9A16AC05EA4,,True
+24365f70974c,currency,tp,VND,VND,,True
+24365f70974c,issue_date,tp,2024-03-30,2024-03-30,,True
+24365f70974c,seller_tax_code,tp,0107568451,0107568451,,True
+24365f70974c,buyer_tax_code,tp,0102775246,0102775246,,True
+24365f70974c,seller_name,tp,CÔNG TY TNHH MÁY TÍNH NGUYỄN CÔNG,CÔNG TY TNHH MÁY TÍNH NGUYỄN CÔNG,1.0,True
+24365f70974c,seller_address,tp,SỐ 17 PHỐ HÀ KẾ TẤN PHƯỜNG PHƯƠNG LIỆT QUẬN THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 17 PHỐ HÀ KẾ TẤN PHƯỜNG PHƯƠNG LIỆT QUẬN THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+24365f70974c,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+24365f70974c,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+24365f70974c,payment_method,tp,TM/CK,TM/CK,1.0,True
+24365f70974c,total_before_tax,tp,17581818.0,17581818.0,,True
+24365f70974c,total_tax,tp,1758182.0,1758182.0,,True
+24365f70974c,total_discount,tn,,,,
+24365f70974c,total_payment,tp,19340000.0,19340000.0,,True
+2faa898c7413,template_code,tp,1,1,,True
+2faa898c7413,series,tp,K23THN,K23THN,,True
+2faa898c7413,number,tp,963011,963011,,True
+2faa898c7413,tax_authority_code,tn,,,,
+2faa898c7413,currency,tp,VND,VND,,True
+2faa898c7413,issue_date,tp,2023-05-17,2023-05-17,,True
+2faa898c7413,seller_tax_code,tp,0303217354-001,0303217354-001,,True
+2faa898c7413,buyer_tax_code,tp,0102775246,0102775246,,True
+2faa898c7413,seller_name,tp,CHI NHÁNH CÔNG TY CỔ PHẦN THẾ GIỚI DI ĐỘNG,CHI NHÁNH CÔNG TY CỔ PHẦN THẾ GIỚI DI ĐỘNG,1.0,True
+2faa898c7413,seller_address,tp,SỐ 146 PHỐ KIM MÃ PHƯỜNG KIM MÃ QUẬN BA ĐÌNH THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 146 PHỐ KIM MÃ PHƯỜNG KIM MÃ QUẬN BA ĐÌNH THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+2faa898c7413,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+2faa898c7413,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+2faa898c7413,payment_method,tp,CK / TM / CẤN TRỪ CÔNG NỢ,CK / TM / CẤN TRỪ CÔNG NỢ,1.0,True
+2faa898c7413,total_before_tax,tp,48390909.0,48390909.0,,True
+2faa898c7413,total_tax,tp,4839091.0,4839091.0,,True
+2faa898c7413,total_discount,tn,,,,
+2faa898c7413,total_payment,tp,53230000.0,53230000.0,,True
+32053454bec1,template_code,tp,1,1,,True
+32053454bec1,series,tp,C24MHG,C24MHG,,True
+32053454bec1,number,tp,501,501,,True
+32053454bec1,tax_authority_code,tp,M1-24-RRAJL-00000049469,M1-24-RRAJL-00000049469,,True
+32053454bec1,currency,tp,VND,VND,,True
+32053454bec1,issue_date,tp,2024-07-06,2024-07-06,,True
+32053454bec1,seller_tax_code,tp,0108951120,0108951120,,True
+32053454bec1,buyer_tax_code,tp,0102775246,0102775246,,True
+32053454bec1,seller_name,tp,CÔNG TY CỔ PHẦN ẨM THỰC MẶT TRỜI VÀNG,CÔNG TY CỔ PHẦN ẨM THỰC MẶT TRỜI VÀNG,1.0,True
+32053454bec1,seller_address,tp,SỐ 1 ĐƯỜNG 4 KTT F361 NGÕ 32 PHỐ AN DƯƠNG PHƯỜNG YÊN PHỤ QUẬN TÂY HỒ THÀNH PHỐ HÀ NỘI,SỐ 1 ĐƯỜNG 4 KTT F361 NGÕ 32 PHỐ AN DƯƠNG PHƯỜNG YÊN PHỤ QUẬN TÂY HỒ THÀNH PHỐ HÀ NỘI,1.0,True
+32053454bec1,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+32053454bec1,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+32053454bec1,payment_method,tp,TIỀN MẶT/CHUYỂN KHOẢN,TIỀN MẶT/CHUYỂN KHOẢN,1.0,True
+32053454bec1,total_before_tax,tp,845000.0,845000.0,,True
+32053454bec1,total_tax,tp,67600.0,67600.0,,True
+32053454bec1,total_discount,tn,,,,
+32053454bec1,total_payment,tp,912600.0,912600.0,,True
+3996c7033c60,template_code,tp,1,1,,True
+3996c7033c60,series,tp,C26MAM,C26MAM,,True
+3996c7033c60,number,tp,47100,47100,,True
+3996c7033c60,tax_authority_code,tp,M1-26-MHB1M-00800047100,M1-26-MHB1M-00800047100,,True
+3996c7033c60,currency,tp,VND,VND,,True
+3996c7033c60,issue_date,tp,2026-09-03,2026-09-03,,True
+3996c7033c60,seller_tax_code,tp,4201597640,4201597640,,True
+3996c7033c60,buyer_tax_code,tp,0102775246,0102775246,,True
+3996c7033c60,seller_name,tp,CÔNG TY CỔ PHẦN HỒNG HÀ CAM RANH,CÔNG TY CỔ PHẦN HỒNG HÀ CAM RANH,1.0,True
+3996c7033c60,seller_address,tp,LÔ D2C - KHU 1 - KHU DU LỊCH BẮC BÁN ĐẢO CAM RANH - XÃ CAM LÂM - TỈNH KHÁNH HÒA VIỆT NAM,LÔ D2C - KHU 1 - KHU DU LỊCH BẮC BÁN ĐẢO CAM RANH - XÃ CAM LÂM - TỈNH KHÁNH HÒA VIỆT NAM,1.0,True
+3996c7033c60,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+3996c7033c60,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+3996c7033c60,payment_method,tp,TIỀN MẶT/CHUYỂN KHOẢN,TIỀN MẶT/CHUYỂN KHOẢN,1.0,True
+3996c7033c60,total_before_tax,tp,89250.0,89250.0,,True
+3996c7033c60,total_tax,tp,7140.0,7140.0,,True
+3996c7033c60,total_discount,tn,,,,
+3996c7033c60,total_payment,tp,96390.0,96390.0,,True
+3aeb9865eba2,template_code,tp,1,1,,True
+3aeb9865eba2,series,tp,C26MBE,C26MBE,,True
+3aeb9865eba2,number,tp,11925991,11925991,,True
+3aeb9865eba2,tax_authority_code,tp,M1-26-CPN7O-02080503790,M1-26-CPN7O-02080503790,,True
+3aeb9865eba2,currency,tp,VND,VND,,True
+3aeb9865eba2,issue_date,tp,2026-02-12,2026-02-12,,True
+3aeb9865eba2,seller_tax_code,tp,0104918404-002,0104918404-002,,True
+3aeb9865eba2,buyer_tax_code,tp,0102775246,0102775246,,True
+3aeb9865eba2,seller_name,tp,CHI NHÁNH HÀ NỘI - CÔNG TY CỔ PHẦN DỊCH VỤ THƯƠNG MẠI TỔNG HỢP WINCOMMERCE,CHI NHÁNH HÀ NỘI - CÔNG TY CỔ PHẦN DỊCH VỤ THƯƠNG MẠI TỔNG HỢP WINCOMMERCE,1.0,True
+3aeb9865eba2,seller_address,tp,TẦNG 6 TÒA NHÀ TRUNG TÂM QUỐC TẾ SỐ 17 NGÔ QUYỀN PHƯỜNG HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,TẦNG 6 TÒA NHÀ TRUNG TÂM QUỐC TẾ SỐ 17 NGÔ QUYỀN PHƯỜNG HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+3aeb9865eba2,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+3aeb9865eba2,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI,1.0,True
+3aeb9865eba2,payment_method,tp,TM CK KHÁC,TM CK KHÁC,1.0,True
+3aeb9865eba2,total_before_tax,tp,82963.0,82963.0,,True
+3aeb9865eba2,total_tax,tp,6637.0,6637.0,,True
+3aeb9865eba2,total_discount,tn,,,,
+3aeb9865eba2,total_payment,tp,89600.0,89600.0,,True
+4407db05e840,template_code,tp,1,1,,True
+4407db05e840,series,tp,K24TDA,K24TDA,,True
+4407db05e840,number,tp,550104,550104,,True
+4407db05e840,tax_authority_code,tn,,,,
+4407db05e840,currency,tp,VND,VND,,True
+4407db05e840,issue_date,tp,2024-10-24,2024-10-24,,True
+4407db05e840,seller_tax_code,tp,0311609355-004,0311609355-004,,True
+4407db05e840,buyer_tax_code,tp,0102775246,0102775246,,True
+4407db05e840,seller_name,tp,CHI NHÁNH CÔNG TY CỔ PHẦN BÁN LẺ KỸ THUẬT SỐ FPT TẠI ĐÀ NẴNG,CHI NHÁNH CÔNG TY CỔ PHẦN BÁN LẺ KỸ THUẬT SỐ FPT TẠI ĐÀ NẴNG,1.0,True
+4407db05e840,seller_address,wrong,318 LÊ DUẨN PHƯỜNG TÂN CHÍNH QUẬN THANH KHÊ THÀNH PHỐ ĐÀ NẴNG VIỆT NAM,318 LÊ DUẨN PHƯỜNG TÂN CHÍNH QUẬN THANH HÓA ĐƠN KÝ HIỆU 1K24TDAKHÊ THÀNH PHỐ ĐÀ NẴNG VIỆT NAM,0.7526881720430108,True
+4407db05e840,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+4407db05e840,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+4407db05e840,payment_method,tp,TIỀN MẶT,TIỀN MẶT,1.0,True
+4407db05e840,total_before_tax,tp,10718182.0,10718182.0,,True
+4407db05e840,total_tax,tp,1071818.0,1071818.0,,True
+4407db05e840,total_discount,tn,,,,
+4407db05e840,total_payment,tp,11790000.0,11790000.0,,True
+458e8d54ff79,template_code,tp,1,1,,True
+458e8d54ff79,series,tp,C23TSN,C23TSN,,True
+458e8d54ff79,number,tp,341,341,,True
+458e8d54ff79,tax_authority_code,tp,006C1E86D7A5444360AC47258918B8FC46,006C1E86D7A5444360AC47258918B8FC46,,True
+458e8d54ff79,currency,tp,VND,VND,,True
+458e8d54ff79,issue_date,tp,2023-04-10,2023-04-10,,True
+458e8d54ff79,seller_tax_code,tp,0107410496,0107410496,,True
+458e8d54ff79,buyer_tax_code,tp,0102775246,0102775246,,True
+458e8d54ff79,seller_name,tp,CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI VÀ DỊCH VỤ SONG NGUYỄN,CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI VÀ DỊCH VỤ SONG NGUYỄN,1.0,True
+458e8d54ff79,seller_address,tp,SỐ B32 NGÕ 66 PHỐ DỊCH VỌNG HẬU PHƯỜNG DỊCH VỌNG HẬU QUẬN CẦU GIẤY THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ B32 NGÕ 66 PHỐ DỊCH VỌNG HẬU PHƯỜNG DỊCH VỌNG HẬU QUẬN CẦU GIẤY THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+458e8d54ff79,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+458e8d54ff79,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+458e8d54ff79,payment_method,tp,TM/CK,TM/CK,1.0,True
+458e8d54ff79,total_before_tax,tp,1795000.0,1795000.0,,True
+458e8d54ff79,total_tax,tp,179500.0,179500.0,,True
+458e8d54ff79,total_discount,tn,,,,
+458e8d54ff79,total_payment,tp,1974500.0,1974500.0,,True
+45ab58354c2b,template_code,tp,1,1,,True
+45ab58354c2b,series,tp,C26TST,C26TST,,True
+45ab58354c2b,number,tp,200,200,,True
+45ab58354c2b,tax_authority_code,tp,00932E7AB7E8CD4AB698A56815537A0DD5,00932E7AB7E8CD4AB698A56815537A0DD5,,True
+45ab58354c2b,currency,tp,VND,VND,,True
+45ab58354c2b,issue_date,tp,2026-07-06,2026-07-06,,True
+45ab58354c2b,seller_tax_code,tp,0101689410,0101689410,,True
+45ab58354c2b,buyer_tax_code,tp,0102775246,0102775246,,True
+45ab58354c2b,seller_name,tp,CÔNG TY TRÁCH NHIỆM HỮU HẠN DỊCH VỤ THƯƠNG MẠI SONG THÁI,CÔNG TY TRÁCH NHIỆM HỮU HẠN DỊCH VỤ THƯƠNG MẠI SONG THÁI,1.0,True
+45ab58354c2b,seller_address,tp,PHỐ NỈ XÃ TRUNG GIÃ THÀNH PHỐ HÀ NỘI VIỆT NAM,PHỐ NỈ XÃ TRUNG GIÃ THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+45ab58354c2b,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+45ab58354c2b,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+45ab58354c2b,payment_method,tp,TM/CK,TM/CK,1.0,True
+45ab58354c2b,total_before_tax,tp,500000.0,500000.0,,True
+45ab58354c2b,total_tax,tp,40000.0,40000.0,,True
+45ab58354c2b,total_discount,tn,,,,
+45ab58354c2b,total_payment,tp,540000.0,540000.0,,True
+471730bcc46c,template_code,tp,1,1,,True
+471730bcc46c,series,tp,C25MBE,C25MBE,,True
+471730bcc46c,number,tp,44316522,44316522,,True
+471730bcc46c,tax_authority_code,tp,M1-25-CPN7O-06080507151,M1-25-CPN7O-06080507151,,True
+471730bcc46c,currency,tp,VND,VND,,True
+471730bcc46c,issue_date,tp,2025-06-24,2025-06-24,,True
+471730bcc46c,seller_tax_code,tp,0104918404-002,0104918404-002,,True
+471730bcc46c,buyer_tax_code,tp,0102775246,0102775246,,True
+471730bcc46c,seller_name,tp,CHI NHÁNH HÀ NỘI - CÔNG TY CỔ PHẦN DỊCH VỤ THƯƠNG MẠI TỔNG HỢP WINCOMMERCE,CHI NHÁNH HÀ NỘI - CÔNG TY CỔ PHẦN DỊCH VỤ THƯƠNG MẠI TỔNG HỢP WINCOMMERCE,1.0,True
+471730bcc46c,seller_address,tp,TẦNG 6 TÒA NHÀ TRUNG TÂM QUỐC TẾ SỐ 17 NGÔ QUYỀN PHƯỜNG TRÀNG TIỀN QUẬN HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,TẦNG 6 TÒA NHÀ TRUNG TÂM QUỐC TẾ SỐ 17 NGÔ QUYỀN PHƯỜNG TRÀNG TIỀN QUẬN HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+471730bcc46c,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+471730bcc46c,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+471730bcc46c,payment_method,tp,TM CK KHÁC,TM CK KHÁC,1.0,True
+471730bcc46c,total_before_tax,tp,168889.0,168889.0,,True
+471730bcc46c,total_tax,tp,13511.0,13511.0,,True
+471730bcc46c,total_discount,tn,,,,
+471730bcc46c,total_payment,tp,182400.0,182400.0,,True
+472837d65800,template_code,tp,1,1,,True
+472837d65800,series,tp,C23TTX,C23TTX,,True
+472837d65800,number,tp,43032,43032,,True
+472837d65800,tax_authority_code,tp,0077B631ADADA64AE3A5FD9442F2BB00CD,0077B631ADADA64AE3A5FD9442F2BB00CD,,True
+472837d65800,currency,tp,VND,VND,,True
+472837d65800,issue_date,tp,2023-04-29,2023-04-29,,True
+472837d65800,seller_tax_code,tp,0305728805-002,0305728805-002,,True
+472837d65800,buyer_tax_code,tp,0102775246,0102775246,,True
+472837d65800,seller_name,tp,CHI NHÁNH CÔNG TY TNHH DECATHLON VIỆT NAM TẠI HÀ NỘI,CHI NHÁNH CÔNG TY TNHH DECATHLON VIỆT NAM TẠI HÀ NỘI,1.0,True
+472837d65800,seller_address,tp,LÔ B1-R4-18-29 TẦNG B1 CỦA TTTM VINCOM MEGA MALL ROYAL CITY 72A NGUYỄN TRÃI PHƯỜNG THƯỢNG ĐÌNH QUẬN THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,LÔ B1-R4-18-29 TẦNG B1 CỦA TTTM VINCOM MEGA MALL ROYAL CITY 72A NGUYỄN TRÃI PHƯỜNG THƯỢNG ĐÌNH QUẬN THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+472837d65800,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+472837d65800,buyer_address,tp,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+472837d65800,payment_method,tp,TM/CK,TM/CK,1.0,True
+472837d65800,total_before_tax,tp,563636.0,563636.0,,True
+472837d65800,total_tax,tp,56364.0,56364.0,,True
+472837d65800,total_discount,tn,,,,
+472837d65800,total_payment,tp,620000.0,620000.0,,True
+4cf240411190,template_code,tp,1,1,,True
+4cf240411190,series,tp,K26TNN,K26TNN,,True
+4cf240411190,number,tp,1382863,1382863,,True
+4cf240411190,tax_authority_code,tn,,,,
+4cf240411190,currency,tp,VND,VND,,True
+4cf240411190,issue_date,tp,2026-03-18,2026-03-18,,True
+4cf240411190,seller_tax_code,tp,0316606823,0316606823,,True
+4cf240411190,buyer_tax_code,tp,0102775246,0102775246,,True
+4cf240411190,seller_name,tp,CÔNG TY TNHH S-RETAIL VN,CÔNG TY TNHH S-RETAIL VN,1.0,True
+4cf240411190,seller_address,tp,TẦNG 24 TÒA NHÀ SAIGON CENTRE 2 67 LÊ LỢI PHƯỜNG BẾN NGHÉ QUẬN 1 THÀNH PHỐ HỒ CHÍ MINH VIỆT NAM,TẦNG 24 TÒA NHÀ SAIGON CENTRE 2 67 LÊ LỢI PHƯỜNG BẾN NGHÉ QUẬN 1 THÀNH PHỐ HỒ CHÍ MINH VIỆT NAM,1.0,True
+4cf240411190,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+4cf240411190,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI HÀ NỘI,1.0,True
+4cf240411190,payment_method,tp,TM/CK,TM/CK,1.0,True
+4cf240411190,total_before_tax,tp,805555.0,805555.0,,True
+4cf240411190,total_tax,tp,64445.0,64445.0,,True
+4cf240411190,total_discount,tn,,,,
+4cf240411190,total_payment,tp,870000.0,870000.0,,True
+52af9cbcff88,template_code,tp,1,1,,True
+52af9cbcff88,series,tp,K23THN,K23THN,,True
+52af9cbcff88,number,tp,1485955,1485955,,True
+52af9cbcff88,tax_authority_code,tn,,,,
+52af9cbcff88,currency,tp,VND,VND,,True
+52af9cbcff88,issue_date,tp,2023-07-31,2023-07-31,,True
+52af9cbcff88,seller_tax_code,tp,0303217354-001,0303217354-001,,True
+52af9cbcff88,buyer_tax_code,tp,0102775246,0102775246,,True
+52af9cbcff88,seller_name,wrong,CHI NHÁNH CÔNG TY CỔ PHẦN THẾ GIỚI DI ĐỘNG,CỬA HÀNG ĐIỆN MÁY XANH TRƯỜNG CHINH,0.0,True
+52af9cbcff88,seller_address,wrong,SỐ 146 PHỐ KIM MÃ PHƯỜNG KIM MÃ QUẬN BA ĐÌNH THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 88 ĐƯỜNG TRƯỜNG CHINH PHƯỜNG PHƯƠNG MAI QUẬN ĐỐNG ĐA THÀNH PHỐ HÀ NỘI VIỆT NAM,0.5802469135802469,True
+52af9cbcff88,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+52af9cbcff88,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+52af9cbcff88,payment_method,tp,CK / TM / CẤN TRỪ CÔNG NỢ,CK / TM / CẤN TRỪ CÔNG NỢ,1.0,True
+52af9cbcff88,total_before_tax,tp,995455.0,995455.0,,True
+52af9cbcff88,total_tax,tp,99546.0,99546.0,,True
+52af9cbcff88,total_discount,tn,,,,
+52af9cbcff88,total_payment,tp,1095001.0,1095001.0,,True
+5343b5285c42,template_code,tp,1,1,,True
+5343b5285c42,series,tp,C23TTT,C23TTT,,True
+5343b5285c42,number,tp,3949,3949,,True
+5343b5285c42,tax_authority_code,tp,004428D9DC353246F7816E3AF29F191378,004428D9DC353246F7816E3AF29F191378,,True
+5343b5285c42,currency,tp,VND,VND,,True
+5343b5285c42,issue_date,tp,2023-09-09,2023-09-09,,True
+5343b5285c42,seller_tax_code,tp,0313168515-006,0313168515-006,,True
+5343b5285c42,buyer_tax_code,tp,0102775246,0102775246,,True
+5343b5285c42,seller_name,tp,CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS - NHÀ HÀNG PIZZA 4PS TRÀNG TIỀN,CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS - NHÀ HÀNG PIZZA 4PS TRÀNG TIỀN,1.0,True
+5343b5285c42,seller_address,tp,SỐ 43 TRÀNG TIỀN PHƯỜNG TRÀNG TIỀN QUẬN HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 43 TRÀNG TIỀN PHƯỜNG TRÀNG TIỀN QUẬN HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+5343b5285c42,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+5343b5285c42,buyer_address,tp,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+5343b5285c42,payment_method,tp,TIỀN MẶT/CHUYỂN KHOẢN,TIỀN MẶT/CHUYỂN KHOẢN,1.0,True
+5343b5285c42,total_before_tax,tp,935000.0,935000.0,,True
+5343b5285c42,total_tax,tp,74800.0,74800.0,,True
+5343b5285c42,total_discount,tn,,,,
+5343b5285c42,total_payment,tp,1009800.0,1009800.0,,True
+5b86e61770f5,template_code,tp,1,1,,True
+5b86e61770f5,series,tp,C25MTM,C25MTM,,True
+5b86e61770f5,number,tp,19631,19631,,True
+5b86e61770f5,tax_authority_code,tp,M1-25-RUWIA-04009072651,M1-25-RUWIA-04009072651,,True
+5b86e61770f5,currency,tp,VND,VND,,True
+5b86e61770f5,issue_date,tp,2025-10-09,2025-10-09,,True
+5b86e61770f5,seller_tax_code,tp,0310362754-004,0310362754-004,,True
+5b86e61770f5,buyer_tax_code,tp,0102775246,0102775246,,True
+5b86e61770f5,seller_name,tp,CHI NHÁNH CÔNG TY TNHH DỊCH VỤ THỰC PHẨM VÀ GIẢI KHÁT VIỆT NAM,CHI NHÁNH CÔNG TY TNHH DỊCH VỤ THỰC PHẨM VÀ GIẢI KHÁT VIỆT NAM,1.0,True
+5b86e61770f5,seller_address,tp,TẦNG 2 TÒA NHÀ CORNER STONE 16 PHAN CHU TRINH PHƯỜNG CỬA NAM TP HÀ NỘI VIỆT NAM,TẦNG 2 TÒA NHÀ CORNER STONE 16 PHAN CHU TRINH PHƯỜNG CỬA NAM TP HÀ NỘI VIỆT NAM,1.0,True
+5b86e61770f5,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+5b86e61770f5,buyer_address,tp,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG BẠCH MAI HÀ NỘI,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG BẠCH MAI HÀ NỘI,1.0,True
+5b86e61770f5,payment_method,tp,TM/CK,TM/CK,1.0,True
+5b86e61770f5,total_before_tax,tp,391667.0,391667.0,,True
+5b86e61770f5,total_tax,tp,31333.0,31333.0,,True
+5b86e61770f5,total_discount,tn,,,,
+5b86e61770f5,total_payment,tp,423000.0,423000.0,,True
+5e11b5b45fca,template_code,tp,1,1,,True
+5e11b5b45fca,series,tp,C22TYY,C22TYY,,True
+5e11b5b45fca,number,tp,633,633,,True
+5e11b5b45fca,tax_authority_code,tp,00555FB6AAB19746EE9AD11A6F64D802AD,00555FB6AAB19746EE9AD11A6F64D802AD,,True
+5e11b5b45fca,currency,tp,VND,VND,,True
+5e11b5b45fca,issue_date,tp,2022-10-19,2022-10-19,,True
+5e11b5b45fca,seller_tax_code,tp,0110060403,0110060403,,True
+5e11b5b45fca,buyer_tax_code,tp,0102775246,0102775246,,True
+5e11b5b45fca,seller_name,tp,CÔNG TY TNHH BẢO TUẤN ANH,CÔNG TY TNHH BẢO TUẤN ANH,1.0,True
+5e11b5b45fca,seller_address,tp,SỐ 109-110 K1 PHỐ HÀO NAM PHƯỜNG CÁT LINH QUẬN ĐỐNG ĐA THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 109-110 K1 PHỐ HÀO NAM PHƯỜNG CÁT LINH QUẬN ĐỐNG ĐA THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+5e11b5b45fca,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+5e11b5b45fca,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+5e11b5b45fca,payment_method,tp,TIỀN MẶT/CHUYỂN KHOẢN,TIỀN MẶT/CHUYỂN KHOẢN,1.0,True
+5e11b5b45fca,total_before_tax,tp,1440000.0,1440000.0,,True
+5e11b5b45fca,total_tax,tp,115200.0,115200.0,,True
+5e11b5b45fca,total_discount,tn,,,,
+5e11b5b45fca,total_payment,tp,1555200.0,1555200.0,,True
+601338cb3a15,template_code,tp,1,1,,True
+601338cb3a15,series,tp,C26MYY,C26MYY,,True
+601338cb3a15,number,tp,247,247,,True
+601338cb3a15,tax_authority_code,tp,M1-26-NEXWW-00000000250,M1-26-NEXWW-00000000250,,True
+601338cb3a15,currency,tp,VND,VND,,True
+601338cb3a15,issue_date,tp,2026-01-13,2026-01-13,,True
+601338cb3a15,seller_tax_code,tp,0101255406,0101255406,,True
+601338cb3a15,buyer_tax_code,tp,0102775246,0102775246,,True
+601338cb3a15,seller_name,tp,CÔNG TY CỔ PHẦN VĂN HOÁ HUY HOÀNG,CÔNG TY CỔ PHẦN VĂN HOÁ HUY HOÀNG,1.0,True
+601338cb3a15,seller_address,tp,SỐ 110D PHỐ NGỌC HÀ PHƯỜNG BA ĐÌNH THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 110D PHỐ NGỌC HÀ PHƯỜNG BA ĐÌNH THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+601338cb3a15,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+601338cb3a15,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+601338cb3a15,payment_method,tp,TM/CK,TM/CK,1.0,True
+601338cb3a15,total_before_tax,tp,247222.0,247222.0,,True
+601338cb3a15,total_tax,tp,19778.0,19778.0,,True
+601338cb3a15,total_discount,tn,,,,
+601338cb3a15,total_payment,tp,267000.0,267000.0,,True
+62e2ae906737,template_code,tp,1,1,,True
+62e2ae906737,series,tp,C24MTY,C24MTY,,True
+62e2ae906737,number,tp,1748,1748,,True
+62e2ae906737,tax_authority_code,tp,M1-24-KAPKM-00000001748,M1-24-KAPKM-00000001748,,True
+62e2ae906737,currency,tp,VND,VND,,True
+62e2ae906737,issue_date,tp,2024-08-31,2024-08-31,,True
+62e2ae906737,seller_tax_code,tp,0110489231,0110489231,,True
+62e2ae906737,buyer_tax_code,tp,0102775246,0102775246,,True
+62e2ae906737,seller_name,tp,CÔNG TY TNHH TASTY9,CÔNG TY TNHH TASTY9,1.0,True
+62e2ae906737,seller_address,tp,SỐ 40 TRIỆU VIỆT VƯƠNG PHƯỜNG NGUYỄN DU QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 40 TRIỆU VIỆT VƯƠNG PHƯỜNG NGUYỄN DU QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+62e2ae906737,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+62e2ae906737,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+62e2ae906737,payment_method,tp,TM/CK,TM/CK,1.0,True
+62e2ae906737,total_before_tax,tp,2156000.0,2156000.0,,True
+62e2ae906737,total_tax,tp,178880.0,178880.0,,True
+62e2ae906737,total_discount,tn,,,,
+62e2ae906737,total_payment,tp,2334880.0,2334880.0,,True
+669ef1fbd33e,template_code,tp,1,1,,True
+669ef1fbd33e,series,tp,C24MAA,C24MAA,,True
+669ef1fbd33e,number,tp,186,186,,True
+669ef1fbd33e,tax_authority_code,tp,M1-24-5TDX7-01000000185,M1-24-5TDX7-01000000185,,True
+669ef1fbd33e,currency,tp,VND,VND,,True
+669ef1fbd33e,issue_date,tp,2024-09-15,2024-09-15,,True
+669ef1fbd33e,seller_tax_code,tp,0312645652-002,0312645652-002,,True
+669ef1fbd33e,buyer_tax_code,tp,0102775246,0102775246,,True
+669ef1fbd33e,seller_name,wrong,CÔNG TY TNHH STR TSUITERU - CHI NHÁNH SỐ 1,ĐỊA ĐIỂM KINH DOANH CÔNG TY TNHH STR TSUITERU - CỬA HÀNG ITTONKEN,0.0,True
+669ef1fbd33e,seller_address,wrong,18A PHẠM HUY THÔNG PHƯỜNG NGỌC KHÁNH QUẬN BA ĐÌNH THÀNH PHỐ HÀ NỘI VIỆT NAM,60 LINH LANG PHƯỜNG CỐNG VỊ QUẬN BA ĐÌNH THÀNH PHỐ HÀ NỘI VIỆT NAM,0.7066666666666667,True
+669ef1fbd33e,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+669ef1fbd33e,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG HÀ NỘI,1.0,True
+669ef1fbd33e,payment_method,tp,TM/CK,TM/CK,1.0,True
+669ef1fbd33e,total_before_tax,tp,281000.0,281000.0,,True
+669ef1fbd33e,total_tax,tp,22480.0,22480.0,,True
+669ef1fbd33e,total_discount,tn,,,,
+669ef1fbd33e,total_payment,tp,303480.0,303480.0,,True
+6735a8cbc0ac,template_code,tp,1,1,,True
+6735a8cbc0ac,series,tp,C22TMC,C22TMC,,True
+6735a8cbc0ac,number,tp,250364,250364,,True
+6735a8cbc0ac,tax_authority_code,tp,004AC37293741646BCA0B81B8FD17BA057,004AC37293741646BCA0B81B8FD17BA057,,True
+6735a8cbc0ac,currency,tp,VND,VND,,True
+6735a8cbc0ac,issue_date,tp,2022-08-31,2022-08-31,,True
+6735a8cbc0ac,seller_tax_code,tp,0312886947-001,0312886947-001,,True
+6735a8cbc0ac,buyer_tax_code,tp,0102775246,0102775246,,True
+6735a8cbc0ac,seller_name,tp,CHI NHÁNH CÔNG TY TNHH MITRA ADIPERKASA VIỆT NAM TẠI HÀ NỘI,CHI NHÁNH CÔNG TY TNHH MITRA ADIPERKASA VIỆT NAM TẠI HÀ NỘI,1.0,True
+6735a8cbc0ac,seller_address,tp,SỐ 125-127 PHỐ BÀ TRIỆU PHƯỜNG NGUYỄN DU QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 125-127 PHỐ BÀ TRIỆU PHƯỜNG NGUYỄN DU QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+6735a8cbc0ac,buyer_name,wrong,CONG TY TNHH TIN HOC NHAT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,0.896551724137931,False
+6735a8cbc0ac,buyer_address,wrong,SO 18 NGACH 41/82 PHO VONG PHUONG DONG TAM QUAN HAI BA TRUNG HA NOI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,0.6162790697674418,False
+6735a8cbc0ac,payment_method,tn,,,,
+6735a8cbc0ac,total_before_tax,tp,1294444.0,1294444.0,,True
+6735a8cbc0ac,total_tax,tp,103556.0,103556.0,,True
+6735a8cbc0ac,total_discount,tn,,,,
+6735a8cbc0ac,total_payment,tp,1398000.0,1398000.0,,True
+6a81f4e3aa83,template_code,tp,1,1,,True
+6a81f4e3aa83,series,tp,K26DAA,K26DAA,,True
+6a81f4e3aa83,number,tp,54961639,54961639,,True
+6a81f4e3aa83,tax_authority_code,tn,,,,
+6a81f4e3aa83,currency,tp,VND,VND,,True
+6a81f4e3aa83,issue_date,tp,2026-03-30,2026-03-30,,True
+6a81f4e3aa83,seller_tax_code,tp,0100109106,0100109106,,True
+6a81f4e3aa83,buyer_tax_code,tp,0102775246,0102775246,,True
+6a81f4e3aa83,seller_name,tp,TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI,TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI,1.0,True
+6a81f4e3aa83,seller_address,tp,LÔ D26 KHU ĐÔ THỊ MỚI CẦU GIẤY PHƯỜNG CẦU GIẤY THÀNH PHỐ HÀ NỘI VIỆT NAM,LÔ D26 KHU ĐÔ THỊ MỚI CẦU GIẤY PHƯỜNG CẦU GIẤY THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+6a81f4e3aa83,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+6a81f4e3aa83,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+6a81f4e3aa83,payment_method,tp,TM/CK,TM/CK,1.0,True
+6a81f4e3aa83,total_before_tax,tp,436364.0,436364.0,,True
+6a81f4e3aa83,total_tax,tp,43636.0,43636.0,,True
+6a81f4e3aa83,total_discount,tn,,,,
+6a81f4e3aa83,total_payment,tp,480000.0,480000.0,,True
+6b02ea347b76,template_code,tp,1,1,,True
+6b02ea347b76,series,tp,C25MHB,C25MHB,,True
+6b02ea347b76,number,tp,1250934,1250934,,True
+6b02ea347b76,tax_authority_code,tp,M1-25-PY6LZ-00016157848,M1-25-PY6LZ-00016157848,,True
+6b02ea347b76,currency,tp,VND,VND,,True
+6b02ea347b76,issue_date,tp,2025-08-29,2025-08-29,,True
+6b02ea347b76,seller_tax_code,tp,0301472278,0301472278,,True
+6b02ea347b76,buyer_tax_code,tp,0102775246,0102775246,,True
+6b02ea347b76,seller_name,tp,CÔNG TY TRÁCH NHIỆM HỮU HẠN THƯƠNG MẠI VÀ DỊCH VỤ SIÊU THỊ AN LẠC,CÔNG TY TRÁCH NHIỆM HỮU HẠN THƯƠNG MẠI VÀ DỊCH VỤ SIÊU THỊ AN LẠC,1.0,True
+6b02ea347b76,seller_address,tp,SỐ 1231 KHU PHỐ 5 ĐƯỜNG QUỐC LỘ 1A PHƯỜNG AN LẠC THÀNH PHỐ HỒ CHÍ MINH VIỆT NAM,SỐ 1231 KHU PHỐ 5 ĐƯỜNG QUỐC LỘ 1A PHƯỜNG AN LẠC THÀNH PHỐ HỒ CHÍ MINH VIỆT NAM,1.0,True
+6b02ea347b76,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+6b02ea347b76,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI,1.0,True
+6b02ea347b76,payment_method,tp,TM/CK,TM/CK,1.0,True
+6b02ea347b76,total_before_tax,tp,688359.0,688359.0,,True
+6b02ea347b76,total_tax,tp,42729.0,42729.0,,True
+6b02ea347b76,total_discount,tn,,,,
+6b02ea347b76,total_payment,tp,731088.0,731088.0,,True
+6c829e938b3a,template_code,tp,1,1,,True
+6c829e938b3a,series,tp,C24TVV,C24TVV,,True
+6c829e938b3a,number,tp,8641,8641,,True
+6c829e938b3a,tax_authority_code,tp,005C0E21FBFE6343878C7760D408237654,005C0E21FBFE6343878C7760D408237654,,True
+6c829e938b3a,currency,tp,VND,VND,,True
+6c829e938b3a,issue_date,tp,2024-06-25,2024-06-25,,True
+6c829e938b3a,seller_tax_code,tp,0312788481,0312788481,,True
+6c829e938b3a,buyer_tax_code,tp,0102775246,0102775246,,True
+6c829e938b3a,seller_name,tp,CÔNG TY CỔ PHẦN IVIVU COM,CÔNG TY CỔ PHẦN IVIVU COM,1.0,True
+6c829e938b3a,seller_address,tp,LẦU 7 TÒA NHÀ ANH ĐĂNG 215 NAM KỲ KHỞI NGHĨA PHƯỜNG 07 QUẬN 3 THÀNH PHỐ HỒ CHÍ MINH,LẦU 7 TÒA NHÀ ANH ĐĂNG 215 NAM KỲ KHỞI NGHĨA PHƯỜNG 07 QUẬN 3 THÀNH PHỐ HỒ CHÍ MINH,1.0,True
+6c829e938b3a,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+6c829e938b3a,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+6c829e938b3a,payment_method,tp,TM/CK,TM/CK,1.0,True
+6c829e938b3a,total_before_tax,tp,4691481.0,4691481.0,,True
+6c829e938b3a,total_tax,tp,375319.0,375319.0,,True
+6c829e938b3a,total_discount,tn,,,,
+6c829e938b3a,total_payment,tp,5066800.0,5066800.0,,True
+784bc05fc9b2,template_code,wrong,01GTKT0/001,0,,True
+784bc05fc9b2,series,tp,HT/22E,HT/22E,,True
+784bc05fc9b2,number,tp,4608,4608,,True
+784bc05fc9b2,tax_authority_code,tn,,,,
+784bc05fc9b2,currency,tp,VND,VND,,True
+784bc05fc9b2,issue_date,tp,2022-05-02,2022-05-02,,True
+784bc05fc9b2,seller_tax_code,tp,4200619637,4200619637,,True
+784bc05fc9b2,buyer_tax_code,tp,0102775246,0102775246,,True
+784bc05fc9b2,seller_name,tp,CÔNG TY TNHH HỒ TIÊN,CÔNG TY TNHH HỒ TIÊN,1.0,True
+784bc05fc9b2,seller_address,tp,ĐƯỜNG PHẠM VĂN ĐỒNG TỔ 14 PHƯỜNG VĨNH HOÀ THÀNH PHỐ NHA TRANG TỈNH KHÁNH HÒA VIỆT NAM,ĐƯỜNG PHẠM VĂN ĐỒNG TỔ 14 PHƯỜNG VĨNH HOÀ THÀNH PHỐ NHA TRANG TỈNH KHÁNH HÒA VIỆT NAM,1.0,True
+784bc05fc9b2,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+784bc05fc9b2,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG HÀ NỘI,1.0,True
+784bc05fc9b2,payment_method,tp,TM CK,TM CK,1.0,True
+784bc05fc9b2,total_before_tax,wrong,12810004.0,12200000.0,,True
+784bc05fc9b2,total_tax,tp,1024800.0,1024800.0,,True
+784bc05fc9b2,total_discount,tn,,,,
+784bc05fc9b2,total_payment,tp,13834804.0,13834804.0,,True
+78f9a3e8a27b,template_code,tp,1,1,,True
+78f9a3e8a27b,series,tp,C26TAA,C26TAA,,True
+78f9a3e8a27b,number,tp,26,26,,True
+78f9a3e8a27b,tax_authority_code,tp,005AC60248029C400DB4EAEBABAB9A01FD,005AC60248029C400DB4EAEBABAB9A01FD,,True
+78f9a3e8a27b,currency,tp,VND,VND,,True
+78f9a3e8a27b,issue_date,tp,2026-03-25,2026-03-25,,True
+78f9a3e8a27b,seller_tax_code,tp,0111279491,0111279491,,True
+78f9a3e8a27b,buyer_tax_code,tp,0102775246,0102775246,,True
+78f9a3e8a27b,seller_name,tp,CÔNG TY TNHH ĐẦU TƯ TM VÀ DV KHÁNH AN,CÔNG TY TNHH ĐẦU TƯ TM VÀ DV KHÁNH AN,1.0,True
+78f9a3e8a27b,seller_address,tp,SỐ 57 THỢ NHUỘM PHƯỜNG CỬA NAM THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 57 THỢ NHUỘM PHƯỜNG CỬA NAM THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+78f9a3e8a27b,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+78f9a3e8a27b,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+78f9a3e8a27b,payment_method,tp,TIỀN MẶT/CHUYỂN KHOẢN,TIỀN MẶT/CHUYỂN KHOẢN,1.0,True
+78f9a3e8a27b,total_before_tax,tp,2731481.0,2731481.0,,True
+78f9a3e8a27b,total_tax,tp,218519.0,218519.0,,True
+78f9a3e8a27b,total_discount,tn,,,,
+78f9a3e8a27b,total_payment,tp,2950000.0,2950000.0,,True
+79275652226e,template_code,tp,1,1,,True
+79275652226e,series,tp,C26MLT,C26MLT,,True
+79275652226e,number,tp,189390,189390,,True
+79275652226e,tax_authority_code,tp,M1-26-EYKQA-00002643399,M1-26-EYKQA-00002643399,,True
+79275652226e,currency,tp,VND,VND,,True
+79275652226e,issue_date,tp,2026-04-27,2026-04-27,,True
+79275652226e,seller_tax_code,tp,0100956381,0100956381,,True
+79275652226e,buyer_tax_code,tp,0102775246,0102775246,,True
+79275652226e,seller_name,tp,CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG,CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG,1.0,True
+79275652226e,seller_address,tp,222 ĐƯỜNG TRẦN DUY HƯNG PHƯỜNG YÊN HÒA THÀNH PHỐ HÀ NỘI VIỆT NAM,222 ĐƯỜNG TRẦN DUY HƯNG PHƯỜNG YÊN HÒA THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+79275652226e,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+79275652226e,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI,1.0,True
+79275652226e,payment_method,tp,TM/CK,TM/CK,1.0,True
+79275652226e,total_before_tax,tp,772037.0,772037.0,,True
+79275652226e,total_tax,tp,61763.0,61763.0,,True
+79275652226e,total_discount,tn,,,,
+79275652226e,total_payment,tp,833800.0,833800.0,,True
+79bc37a971a2,template_code,tp,1,1,,True
+79bc37a971a2,series,tp,C24MYY,C24MYY,,True
+79bc37a971a2,number,tp,2277,2277,,True
+79bc37a971a2,tax_authority_code,tp,M1-24-KGITC-00000002277,M1-24-KGITC-00000002277,,True
+79bc37a971a2,currency,tp,VND,VND,,True
+79bc37a971a2,issue_date,tp,2024-08-03,2024-08-03,,True
+79bc37a971a2,seller_tax_code,tp,0110289909,0110289909,,True
+79bc37a971a2,buyer_tax_code,tp,0102775246,0102775246,,True
+79bc37a971a2,seller_name,tp,CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ LBTD,CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ LBTD,1.0,True
+79bc37a971a2,seller_address,tp,LÔ A26/D7 KHU ĐTM CẦU GIẤY SỐ 68 KHÚC THỪA DỤ PHƯỜNG DỊCH VỌNG QUẬN CẦU GIẤY THÀNH PHỐ HÀ NỘI VIỆT NAM,LÔ A26/D7 KHU ĐTM CẦU GIẤY SỐ 68 KHÚC THỪA DỤ PHƯỜNG DỊCH VỌNG QUẬN CẦU GIẤY THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+79bc37a971a2,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+79bc37a971a2,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+79bc37a971a2,payment_method,tp,TM/CK,TM/CK,1.0,True
+79bc37a971a2,total_before_tax,tp,2611000.0,2611000.0,,True
+79bc37a971a2,total_tax,tp,233240.0,233240.0,,True
+79bc37a971a2,total_discount,tn,,,,
+79bc37a971a2,total_payment,tp,2844240.0,2844240.0,,True
+7d09341f7adb,template_code,tp,1,1,,True
+7d09341f7adb,series,tp,C22THT,C22THT,,True
+7d09341f7adb,number,tp,705387,705387,,True
+7d09341f7adb,tax_authority_code,tp,006C251EBF5C0F411F88BD3611EC22CFA1,006C251EBF5C0F411F88BD3611EC22CFA1,,True
+7d09341f7adb,currency,tp,VND,VND,,True
+7d09341f7adb,issue_date,tp,2022-12-30,2022-12-30,,True
+7d09341f7adb,seller_tax_code,tp,0108075931,0108075931,,True
+7d09341f7adb,buyer_tax_code,tp,0102775246,0102775246,,True
+7d09341f7adb,seller_name,tp,CÔNG TY TNHH THƯƠNG MẠI TỔNG HỢP HTV,CÔNG TY TNHH THƯƠNG MẠI TỔNG HỢP HTV,1.0,True
+7d09341f7adb,seller_address,tp,SỐ 543 ĐƯỜNG NGUYỄN TRÃI - PHƯỜNG THANH XUÂN NAM - QUẬN THANH XUÂN - TP HÀ NỘI - VIỆT NAM,SỐ 543 ĐƯỜNG NGUYỄN TRÃI - PHƯỜNG THANH XUÂN NAM - QUẬN THANH XUÂN - TP HÀ NỘI - VIỆT NAM,1.0,True
+7d09341f7adb,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+7d09341f7adb,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,1.0,True
+7d09341f7adb,payment_method,wrong,TM CK,TM CK -,0.7142857142857143,True
+7d09341f7adb,total_before_tax,tp,12089091.0,12089091.0,,True
+7d09341f7adb,total_tax,tp,1208909.0,1208909.0,,True
+7d09341f7adb,total_discount,tn,,,,
+7d09341f7adb,total_payment,tp,13298000.0,13298000.0,,True
+7f395a4cc7f3,template_code,tp,1,1,,True
+7f395a4cc7f3,series,tp,C25MTB,C25MTB,,True
+7f395a4cc7f3,number,tp,5846,5846,,True
+7f395a4cc7f3,tax_authority_code,tp,M1-25-1IWCA-00000225677,M1-25-1IWCA-00000225677,,True
+7f395a4cc7f3,currency,tp,VND,VND,,True
+7f395a4cc7f3,issue_date,tp,2025-10-27,2025-10-27,,True
+7f395a4cc7f3,seller_tax_code,tp,0107742477,0107742477,,True
+7f395a4cc7f3,buyer_tax_code,tp,0102775246,0102775246,,True
+7f395a4cc7f3,seller_name,tp,CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN,CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN,1.0,True
+7f395a4cc7f3,seller_address,tp,SỐ 16 NGÁCH 145/49 PHỐ QUAN NHÂN PHƯỜNG THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 16 NGÁCH 145/49 PHỐ QUAN NHÂN PHƯỜNG THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+7f395a4cc7f3,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+7f395a4cc7f3,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+7f395a4cc7f3,payment_method,tp,TM/CK,TM/CK,1.0,True
+7f395a4cc7f3,total_before_tax,tp,917000.0,917000.0,,True
+7f395a4cc7f3,total_tax,tp,73360.0,73360.0,,True
+7f395a4cc7f3,total_discount,tn,,,,
+7f395a4cc7f3,total_payment,tp,990360.0,990360.0,,True
+85a75cc2bff5,template_code,tp,1,1,,True
+85a75cc2bff5,series,tp,C25MDA,C25MDA,,True
+85a75cc2bff5,number,tp,1033,1033,,True
+85a75cc2bff5,tax_authority_code,tp,M1-25-QYMJH-00000001033,M1-25-QYMJH-00000001033,,True
+85a75cc2bff5,currency,tp,VND,VND,,True
+85a75cc2bff5,issue_date,tp,2025-08-29,2025-08-29,,True
+85a75cc2bff5,seller_tax_code,tp,0402189228,0402189228,,True
+85a75cc2bff5,buyer_tax_code,tp,0102775246,0102775246,,True
+85a75cc2bff5,seller_name,tp,CÔNG TY CỔ PHẦN THƯƠNG MẠI VÀ DỊCH VỤ DAT,CÔNG TY CỔ PHẦN THƯƠNG MẠI VÀ DỊCH VỤ DAT,1.0,True
+85a75cc2bff5,seller_address,tp,91 HOÀNG VĂN THỤ PHƯỜNG HẢI CHÂU THÀNH PHỐ ĐÀ NẴNG VIỆT NAM,91 HOÀNG VĂN THỤ PHƯỜNG HẢI CHÂU THÀNH PHỐ ĐÀ NẴNG VIỆT NAM,1.0,True
+85a75cc2bff5,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+85a75cc2bff5,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+85a75cc2bff5,payment_method,tp,TM/CK,TM/CK,1.0,True
+85a75cc2bff5,total_before_tax,tp,375000.0,375000.0,,True
+85a75cc2bff5,total_tax,tp,30000.0,30000.0,,True
+85a75cc2bff5,total_discount,tn,,,,
+85a75cc2bff5,total_payment,tp,405000.0,405000.0,,True
+8614fd4d0a86,template_code,tp,1,1,,True
+8614fd4d0a86,series,tp,C26MTH,C26MTH,,True
+8614fd4d0a86,number,tp,67299,67299,,True
+8614fd4d0a86,tax_authority_code,tp,M1-26-0MZK5-00100067299,M1-26-0MZK5-00100067299,,True
+8614fd4d0a86,currency,tp,VND,VND,,True
+8614fd4d0a86,issue_date,tp,2026-08-16,2026-08-16,,True
+8614fd4d0a86,seller_tax_code,tp,0101469983,0101469983,,True
+8614fd4d0a86,buyer_tax_code,tp,0102775246,0102775246,,True
+8614fd4d0a86,seller_name,tp,CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ SEN,CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ SEN,1.0,True
+8614fd4d0a86,seller_address,tp,SỐ 614 LẠC LONG QUÂN PHƯỜNG TÂY HỒ THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 614 LẠC LONG QUÂN PHƯỜNG TÂY HỒ THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+8614fd4d0a86,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+8614fd4d0a86,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI TP HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI TP HÀ NỘI,1.0,True
+8614fd4d0a86,payment_method,tp,TM/CK,TM/CK,1.0,True
+8614fd4d0a86,total_before_tax,tp,4536060.0,4536060.0,,True
+8614fd4d0a86,total_tax,tp,363940.0,363940.0,,True
+8614fd4d0a86,total_discount,tn,,,,
+8614fd4d0a86,total_payment,tp,4900000.0,4900000.0,,True
+86e0f0555070,template_code,tp,1,1,,True
+86e0f0555070,series,tp,C26MYY,C26MYY,,True
+86e0f0555070,number,tp,1260,1260,,True
+86e0f0555070,tax_authority_code,tp,M1-26-UVAVN-10002001222,M1-26-UVAVN-10002001222,,True
+86e0f0555070,currency,tp,VND,VND,,True
+86e0f0555070,issue_date,tp,2026-09-05,2026-09-05,,True
+86e0f0555070,seller_tax_code,tp,4202003258,4202003258,,True
+86e0f0555070,buyer_tax_code,tp,0102775246,0102775246,,True
+86e0f0555070,seller_name,tp,CÔNG TY TNHH TOÀN THẮNG CAM LÂM,CÔNG TY TNHH TOÀN THẮNG CAM LÂM,1.0,True
+86e0f0555070,seller_address,tp,ĐƯỜNG CAO MINH PHI TỔ DÂN PHỐ HÒA DO 6A PHƯỜNG BẮC CAM RANH TỈNH KHÁNH HÒA VIỆT NAM,ĐƯỜNG CAO MINH PHI TỔ DÂN PHỐ HÒA DO 6A PHƯỜNG BẮC CAM RANH TỈNH KHÁNH HÒA VIỆT NAM,1.0,True
+86e0f0555070,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+86e0f0555070,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+86e0f0555070,payment_method,tp,TM/CK,TM/CK,1.0,True
+86e0f0555070,total_before_tax,tp,734000.0,734000.0,,True
+86e0f0555070,total_tax,tp,58720.0,58720.0,,True
+86e0f0555070,total_discount,tn,,,,
+86e0f0555070,total_payment,tp,792720.0,792720.0,,True
+878df92684a2,template_code,tp,1,1,,True
+878df92684a2,series,tp,C26TSN,C26TSN,,True
+878df92684a2,number,tp,2470,2470,,True
+878df92684a2,tax_authority_code,tp,0037E84C13D4074E7D8F68767BA387944E,0037E84C13D4074E7D8F68767BA387944E,,True
+878df92684a2,currency,tp,VND,VND,,True
+878df92684a2,issue_date,tp,2026-08-19,2026-08-19,,True
+878df92684a2,seller_tax_code,tp,0111136292,0111136292,,True
+878df92684a2,buyer_tax_code,tp,0102775246,0102775246,,True
+878df92684a2,seller_name,tp,CÔNG TY TNHH DVTM HUY SƠN,CÔNG TY TNHH DVTM HUY SƠN,1.0,True
+878df92684a2,seller_address,tp,KHU NỘI CHÍNH QUẬN THANH XUÂN NGÕ 27 LÊ VĂN LƯƠNG PHƯỜNG THANH XUÂN TP HÀ NỘI,KHU NỘI CHÍNH QUẬN THANH XUÂN NGÕ 27 LÊ VĂN LƯƠNG PHƯỜNG THANH XUÂN TP HÀ NỘI,1.0,True
+878df92684a2,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+878df92684a2,buyer_address,tp,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+878df92684a2,payment_method,tp,TM/CK,TM/CK,1.0,True
+878df92684a2,total_before_tax,tp,1268518.0,1268518.0,,True
+878df92684a2,total_tax,tp,101482.0,101482.0,,True
+878df92684a2,total_discount,tn,,,,
+878df92684a2,total_payment,tp,1370000.0,1370000.0,,True
+88d7ff8058fe,template_code,tp,1,1,,True
+88d7ff8058fe,series,tp,C26MNT,C26MNT,,True
+88d7ff8058fe,number,tp,1842,1842,,True
+88d7ff8058fe,tax_authority_code,tp,M1-26-14LQG-00000031116,M1-26-14LQG-00000031116,,True
+88d7ff8058fe,currency,tp,VND,VND,,True
+88d7ff8058fe,issue_date,tp,2026-03-07,2026-03-07,,True
+88d7ff8058fe,seller_tax_code,tp,0315790993,0315790993,,True
+88d7ff8058fe,buyer_tax_code,tp,0102775246,0102775246,,True
+88d7ff8058fe,seller_name,tp,CÔNG TY TNHH DỊCH VỤ AI VINA,CÔNG TY TNHH DỊCH VỤ AI VINA,1.0,True
+88d7ff8058fe,seller_address,tp,215 A1-2 NGUYỄN VĂN HƯỞNG PHƯỜNG AN KHÁNH THÀNH PHỐ HỒ CHÍ MINH VIỆT NAM,215 A1-2 NGUYỄN VĂN HƯỞNG PHƯỜNG AN KHÁNH THÀNH PHỐ HỒ CHÍ MINH VIỆT NAM,1.0,True
+88d7ff8058fe,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+88d7ff8058fe,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+88d7ff8058fe,payment_method,tp,TM/CK,TM/CK,1.0,True
+88d7ff8058fe,total_before_tax,tp,324000.0,324000.0,,True
+88d7ff8058fe,total_tax,tp,25920.0,25920.0,,True
+88d7ff8058fe,total_discount,tn,,,,
+88d7ff8058fe,total_payment,tp,349920.0,349920.0,,True
+8ad183d0c5c2,template_code,tp,1,1,,True
+8ad183d0c5c2,series,tp,C25MGG,C25MGG,,True
+8ad183d0c5c2,number,tp,247,247,,True
+8ad183d0c5c2,tax_authority_code,tp,M1-25-JY3BL-00000000247,M1-25-JY3BL-00000000247,,True
+8ad183d0c5c2,currency,tp,VND,VND,,True
+8ad183d0c5c2,issue_date,tp,2025-06-21,2025-06-21,,True
+8ad183d0c5c2,seller_tax_code,tp,0110391349,0110391349,,True
+8ad183d0c5c2,buyer_tax_code,tp,0102775246,0102775246,,True
+8ad183d0c5c2,seller_name,tp,CÔNG TY TNHH ĐẦU TƯ TRƯƠNG GIA GROUP,CÔNG TY TNHH ĐẦU TƯ TRƯƠNG GIA GROUP,1.0,True
+8ad183d0c5c2,seller_address,tp,SỐ 20 ĐƯỜNG NGUYỄN HỮU HUÂN PHƯỜNG LÝ THÁI TỔ QUẬN HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 20 ĐƯỜNG NGUYỄN HỮU HUÂN PHƯỜNG LÝ THÁI TỔ QUẬN HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+8ad183d0c5c2,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+8ad183d0c5c2,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+8ad183d0c5c2,payment_method,tp,TIỀN MẶT/CHUYỂN KHOẢN,TIỀN MẶT/CHUYỂN KHOẢN,1.0,True
+8ad183d0c5c2,total_before_tax,tp,560000.0,560000.0,,True
+8ad183d0c5c2,total_tax,tp,45400.0,45400.0,,True
+8ad183d0c5c2,total_discount,tn,,,,
+8ad183d0c5c2,total_payment,tp,605400.0,605400.0,,True
+8c2d28e15134,template_code,tp,1,1,,True
+8c2d28e15134,series,tp,C23MGG,C23MGG,,True
+8c2d28e15134,number,tp,267175,267175,,True
+8c2d28e15134,tax_authority_code,tp,M1-23-9RURF-00000267433,M1-23-9RURF-00000267433,,True
+8c2d28e15134,currency,tp,VND,VND,,True
+8c2d28e15134,issue_date,tp,2023-09-03,2023-09-03,,True
+8c2d28e15134,seller_tax_code,tp,0102721191-068,0102721191-068,,True
+8c2d28e15134,buyer_tax_code,tp,0102775246,0102775246,,True
+8c2d28e15134,seller_name,tp,CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NHÁNH MIỀN BẮC,CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NHÁNH MIỀN BẮC,1.0,True
+8c2d28e15134,seller_address,tp,TẦNG 6 TÒA NHÀ TOYOTA 315 TRƯỜNG CHINH PHƯỜNG KHƯƠNG MAI QUẬN THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,TẦNG 6 TÒA NHÀ TOYOTA 315 TRƯỜNG CHINH PHƯỜNG KHƯƠNG MAI QUẬN THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+8c2d28e15134,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+8c2d28e15134,buyer_address,tp,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+8c2d28e15134,payment_method,tp,TM/CK,TM/CK,1.0,True
+8c2d28e15134,total_before_tax,tp,1051000.0,1051000.0,,True
+8c2d28e15134,total_tax,tp,84080.0,84080.0,,True
+8c2d28e15134,total_discount,tn,,,,
+8c2d28e15134,total_payment,tp,1135080.0,1135080.0,,True
+8f403548fd45,template_code,tp,1,1,,True
+8f403548fd45,series,tp,C24MTH,C24MTH,,True
+8f403548fd45,number,tp,18741,18741,,True
+8f403548fd45,tax_authority_code,tp,M1-24-0MZK5-00100018741,M1-24-0MZK5-00100018741,,True
+8f403548fd45,currency,tp,VND,VND,,True
+8f403548fd45,issue_date,tp,2024-08-04,2024-08-04,,True
+8f403548fd45,seller_tax_code,tp,0101469983,0101469983,,True
+8f403548fd45,buyer_tax_code,tp,0102775246,0102775246,,True
+8f403548fd45,seller_name,tp,CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ SEN,CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ SEN,1.0,True
+8f403548fd45,seller_address,tp,SỐ 614 LẠC LONG QUÂN PHƯỜNG NHẬT TÂN QUẬN TÂY HỒ THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 614 LẠC LONG QUÂN PHƯỜNG NHẬT TÂN QUẬN TÂY HỒ THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+8f403548fd45,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+8f403548fd45,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+8f403548fd45,payment_method,tp,TM/CK,TM/CK,1.0,True
+8f403548fd45,total_before_tax,tp,3262963.0,3262963.0,,True
+8f403548fd45,total_tax,tp,261037.0,261037.0,,True
+8f403548fd45,total_discount,tn,,,,
+8f403548fd45,total_payment,fn,3524000.0,,,
+919f83e9eb9c,template_code,tp,1,1,,True
+919f83e9eb9c,series,tp,C22TDM,C22TDM,,True
+919f83e9eb9c,number,tp,290,290,,True
+919f83e9eb9c,tax_authority_code,tp,00222130F2B3404BB0B67B5A79B7108729,00222130F2B3404BB0B67B5A79B7108729,,True
+919f83e9eb9c,currency,tp,VND,VND,,True
+919f83e9eb9c,issue_date,tp,2022-02-12,2022-02-12,,True
+919f83e9eb9c,seller_tax_code,tp,0106840827,0106840827,,True
+919f83e9eb9c,buyer_tax_code,tp,0102775246,0102775246,,True
+919f83e9eb9c,seller_name,tp,CÔNG TY TNHH PHÂN PHỐI ĐIỆN TỬ ĐIỆN MÁY HÀ NỘI,CÔNG TY TNHH PHÂN PHỐI ĐIỆN TỬ ĐIỆN MÁY HÀ NỘI,1.0,True
+919f83e9eb9c,seller_address,tp,SỐ 11 PHỐ MỘ LAO PHƯỜNG MỘ LAO QUẬN HÀ ĐÔNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 11 PHỐ MỘ LAO PHƯỜNG MỘ LAO QUẬN HÀ ĐÔNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+919f83e9eb9c,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+919f83e9eb9c,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+919f83e9eb9c,payment_method,tp,TM/CK,TM/CK,1.0,True
+919f83e9eb9c,total_before_tax,tp,11000000.0,11000000.0,,True
+919f83e9eb9c,total_tax,tp,1100000.0,1100000.0,,True
+919f83e9eb9c,total_discount,tn,,,,
+919f83e9eb9c,total_payment,tp,12100000.0,12100000.0,,True
+933adfb028d0,template_code,tp,1,1,,True
+933adfb028d0,series,tp,C23TNT,C23TNT,,True
+933adfb028d0,number,tp,2607,2607,,True
+933adfb028d0,tax_authority_code,tp,00F3B8340F9C714E76BC79B88D98CAA8E0,00F3B8340F9C714E76BC79B88D98CAA8E0,,True
+933adfb028d0,currency,tp,VND,VND,,True
+933adfb028d0,issue_date,tp,2023-02-11,2023-02-11,,True
+933adfb028d0,seller_tax_code,tp,0315847456,0315847456,,True
+933adfb028d0,buyer_tax_code,tp,0102775246,0102775246,,True
+933adfb028d0,seller_name,tp,CÔNG TY CỔ PHẦN SOM TUM THAI,CÔNG TY CỔ PHẦN SOM TUM THAI,1.0,True
+933adfb028d0,seller_address,tp,180 PASTEUR PHƯỜNG BẾN NGHÉ QUẬN 1 THÀNH PHỐ HỒ CHÍ MINH VIỆT NAM,180 PASTEUR PHƯỜNG BẾN NGHÉ QUẬN 1 THÀNH PHỐ HỒ CHÍ MINH VIỆT NAM,1.0,True
+933adfb028d0,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+933adfb028d0,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,1.0,True
+933adfb028d0,payment_method,tp,TM/CK,TM/CK,1.0,True
+933adfb028d0,total_before_tax,tp,1192000.0,1192000.0,,True
+933adfb028d0,total_tax,tp,119200.0,119200.0,,True
+933adfb028d0,total_discount,tn,,,,
+933adfb028d0,total_payment,tp,1311200.0,1311200.0,,True
+98cddb338f43,template_code,tp,1,1,,True
+98cddb338f43,series,tp,C22TLT,C22TLT,,True
+98cddb338f43,number,tp,17259,17259,,True
+98cddb338f43,tax_authority_code,tp,008917CE7F4D0B43D2BA1DCC6FA5F80E31,008917CE7F4D0B43D2BA1DCC6FA5F80E31,,True
+98cddb338f43,currency,tp,VND,VND,,True
+98cddb338f43,issue_date,tp,2022-11-06,2022-11-06,,True
+98cddb338f43,seller_tax_code,tp,0101161194,0101161194,,True
+98cddb338f43,buyer_tax_code,tp,0102775246,0102775246,,True
+98cddb338f43,seller_name,tp,CÔNG TY CỔ PHẦN ĐẦU TƯ CÔNG NGHỆ HACOM,CÔNG TY CỔ PHẦN ĐẦU TƯ CÔNG NGHỆ HACOM,1.0,True
+98cddb338f43,seller_address,tp,SỐ 129 + 131 PHỐ LÊ THANH NGHỊ PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 129 + 131 PHỐ LÊ THANH NGHỊ PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+98cddb338f43,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+98cddb338f43,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+98cddb338f43,payment_method,tp,TM/CK,TM/CK,1.0,True
+98cddb338f43,total_before_tax,wrong,6044545.0,6044545.45,,True
+98cddb338f43,total_tax,wrong,604455.0,604454.55,,False
+98cddb338f43,total_discount,tn,,,,
+98cddb338f43,total_payment,tp,6649000.0,6649000.0,,True
+997c2f42b1ac,template_code,tp,1,1,,True
+997c2f42b1ac,series,tp,C26MXC,C26MXC,,True
+997c2f42b1ac,number,tp,1289,1289,,True
+997c2f42b1ac,tax_authority_code,tp,M1-26-TODNK-00000001326,M1-26-TODNK-00000001326,,True
+997c2f42b1ac,currency,tp,VND,VND,,True
+997c2f42b1ac,issue_date,tp,2026-02-09,2026-02-09,,True
+997c2f42b1ac,seller_tax_code,tp,1702009703,1702009703,,True
+997c2f42b1ac,buyer_tax_code,tp,0102775246,0102775246,,True
+997c2f42b1ac,seller_name,tp,CÔNG TY TNHH KHOA MINH NGUYÊN,CÔNG TY TNHH KHOA MINH NGUYÊN,1.0,True
+997c2f42b1ac,seller_address,tp,SỐ 66 TRẦN HƯNG ĐẠO KHU PHỐ 7 ĐẶC KHU PHÚ QUỐC AN GIANG VIỆT NAM,SỐ 66 TRẦN HƯNG ĐẠO KHU PHỐ 7 ĐẶC KHU PHÚ QUỐC AN GIANG VIỆT NAM,1.0,True
+997c2f42b1ac,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+997c2f42b1ac,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+997c2f42b1ac,payment_method,tp,TM/CK,TM/CK,1.0,True
+997c2f42b1ac,total_before_tax,tp,1098500.0,1098500.0,,True
+997c2f42b1ac,total_tax,tp,87880.0,87880.0,,True
+997c2f42b1ac,total_discount,tn,,,,
+997c2f42b1ac,total_payment,tp,1186380.0,1186380.0,,True
+9ab2cd0eba89,template_code,tp,1,1,,True
+9ab2cd0eba89,series,tp,C26MAC,C26MAC,,True
+9ab2cd0eba89,number,tp,1632,1632,,True
+9ab2cd0eba89,tax_authority_code,tp,M1-26-RRAJL-00000117474,M1-26-RRAJL-00000117474,,True
+9ab2cd0eba89,currency,tp,VND,VND,,True
+9ab2cd0eba89,issue_date,tp,2026-03-07,2026-03-07,,True
+9ab2cd0eba89,seller_tax_code,tp,0108951120,0108951120,,True
+9ab2cd0eba89,buyer_tax_code,tp,0102775246,0102775246,,True
+9ab2cd0eba89,seller_name,tp,CÔNG TY CỔ PHẦN ẨM THỰC MẶT TRỜI VÀNG,CÔNG TY CỔ PHẦN ẨM THỰC MẶT TRỜI VÀNG,1.0,True
+9ab2cd0eba89,seller_address,tp,SỐ 1 ĐƯỜNG 4 KTT F361 NGÕ 32 PHỐ AN DƯƠNG PHƯỜNG HỒNG HÀ THÀNH PHỐ HÀ NỘI,SỐ 1 ĐƯỜNG 4 KTT F361 NGÕ 32 PHỐ AN DƯƠNG PHƯỜNG HỒNG HÀ THÀNH PHỐ HÀ NỘI,1.0,True
+9ab2cd0eba89,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+9ab2cd0eba89,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+9ab2cd0eba89,payment_method,tp,TIỀN MẶT/CHUYỂN KHOẢN,TIỀN MẶT/CHUYỂN KHOẢN,1.0,True
+9ab2cd0eba89,total_before_tax,tp,1112000.0,1112000.0,,True
+9ab2cd0eba89,total_tax,tp,88960.0,88960.0,,True
+9ab2cd0eba89,total_discount,tn,,,,
+9ab2cd0eba89,total_payment,tp,1200960.0,1200960.0,,True
+9f153cf6e4ea,template_code,tp,1,1,,True
+9f153cf6e4ea,series,tp,C24TTP,C24TTP,,True
+9f153cf6e4ea,number,tp,486,486,,True
+9f153cf6e4ea,tax_authority_code,tp,00F4139A6E00304D9E86DBCD885F5516D0,00F4139A6E00304D9E86DBCD885F5516D0,,True
+9f153cf6e4ea,currency,tp,VND,VND,,True
+9f153cf6e4ea,issue_date,tp,2024-10-07,2024-10-07,,True
+9f153cf6e4ea,seller_tax_code,tp,0107273909,0107273909,,True
+9f153cf6e4ea,buyer_tax_code,tp,0102775246,0102775246,,True
+9f153cf6e4ea,seller_name,tp,CÔNG TY TNHH CÔNG NGHỆ THINK VIỆT NAM,CÔNG TY TNHH CÔNG NGHỆ THINK VIỆT NAM,1.0,True
+9f153cf6e4ea,seller_address,tp,SỐ 105/562 ĐƯỜNG LÁNG PHƯỜNG LÁNG HẠ QUẬN ĐỐNG ĐA THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 105/562 ĐƯỜNG LÁNG PHƯỜNG LÁNG HẠ QUẬN ĐỐNG ĐA THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+9f153cf6e4ea,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+9f153cf6e4ea,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,1.0,True
+9f153cf6e4ea,payment_method,tp,TM/CK,TM/CK,1.0,True
+9f153cf6e4ea,total_before_tax,tp,3140000.0,3140000.0,,True
+9f153cf6e4ea,total_tax,tp,314000.0,314000.0,,True
+9f153cf6e4ea,total_discount,tn,,,,
+9f153cf6e4ea,total_payment,tp,3454000.0,3454000.0,,True
+9f1ef5651c3c,template_code,tp,1,1,,True
+9f1ef5651c3c,series,tp,C23MTT,C23MTT,,True
+9f1ef5651c3c,number,tp,2050,2050,,True
+9f1ef5651c3c,tax_authority_code,tp,M1-23-EYZS7-00000002050,M1-23-EYZS7-00000002050,,True
+9f1ef5651c3c,currency,tp,VND,VND,,True
+9f1ef5651c3c,issue_date,tp,2023-06-19,2023-06-19,,True
+9f1ef5651c3c,seller_tax_code,tp,0105945224,0105945224,,True
+9f1ef5651c3c,buyer_tax_code,tp,0102775246,0102775246,,True
+9f1ef5651c3c,seller_name,tp,CÔNG TY TNHH THƯƠNG MẠI BIWON VIỆT NAM,CÔNG TY TNHH THƯƠNG MẠI BIWON VIỆT NAM,1.0,True
+9f1ef5651c3c,seller_address,tp,T0905 TẦNG 9 TÒA NHÀ KEANGNAM 72 TẦNG PHƯỜNG MỄ TRÌ QUẬN NAM TỪ LIÊM THÀNH PHỐ HÀ NỘI VIỆT NAM,T0905 TẦNG 9 TÒA NHÀ KEANGNAM 72 TẦNG PHƯỜNG MỄ TRÌ QUẬN NAM TỪ LIÊM THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+9f1ef5651c3c,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+9f1ef5651c3c,buyer_address,tp,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+9f1ef5651c3c,payment_method,tp,TM/CK,TM/CK,1.0,True
+9f1ef5651c3c,total_before_tax,tp,1100000.0,1100000.0,,True
+9f1ef5651c3c,total_tax,tp,110000.0,110000.0,,True
+9f1ef5651c3c,total_discount,tn,,,,
+9f1ef5651c3c,total_payment,tp,1210000.0,1210000.0,,True
+9f6a7ba860ae,template_code,tp,1,1,,True
+9f6a7ba860ae,series,tp,C26TVN,C26TVN,,True
+9f6a7ba860ae,number,tp,395,395,,True
+9f6a7ba860ae,tax_authority_code,tp,001FEBA13A5D6D4CEB9FF81E36C5F23DF8,001FEBA13A5D6D4CEB9FF81E36C5F23DF8,,True
+9f6a7ba860ae,currency,tp,VND,VND,,True
+9f6a7ba860ae,issue_date,tp,2026-06-01,2026-06-01,,True
+9f6a7ba860ae,seller_tax_code,tp,0109126258,0109126258,,True
+9f6a7ba860ae,buyer_tax_code,tp,0102775246,0102775246,,True
+9f6a7ba860ae,seller_name,tp,CÔNG TY TNHH THƯƠNG MẠI & DVKT PHÚC KHÁNH,CÔNG TY TNHH THƯƠNG MẠI & DVKT PHÚC KHÁNH,1.0,True
+9f6a7ba860ae,seller_address,tp,MẶT ĐƯỜNG 422 THÔN YÊN BỆ XÃ HOÀI ĐỨC THÀNH PHỐ HÀ NỘI VIỆT NAM,MẶT ĐƯỜNG 422 THÔN YÊN BỆ XÃ HOÀI ĐỨC THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+9f6a7ba860ae,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+9f6a7ba860ae,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+9f6a7ba860ae,payment_method,tp,TM/CK,TM/CK,1.0,True
+9f6a7ba860ae,total_before_tax,tp,13009259.0,13009259.0,,True
+9f6a7ba860ae,total_tax,tp,1040741.0,1040741.0,,True
+9f6a7ba860ae,total_discount,tn,,,,
+9f6a7ba860ae,total_payment,tp,14050000.0,14050000.0,,True
+9f8b858a573b,template_code,tp,1,1,,True
+9f8b858a573b,series,tp,K23TUR,K23TUR,,True
+9f8b858a573b,number,tp,32644,32644,,True
+9f8b858a573b,tax_authority_code,tn,,,,
+9f8b858a573b,currency,tp,VND,VND,,True
+9f8b858a573b,issue_date,tp,2023-02-11,2023-02-11,,True
+9f8b858a573b,seller_tax_code,tp,0315304731-001,0315304731-001,,True
+9f8b858a573b,buyer_tax_code,tp,0102775246,0102775246,,True
+9f8b858a573b,seller_name,wrong,CHI NHÁNH UNIQLO VINCOM PHẠM NGỌC THẠCH - CÔNG TY TNHH UNIQLO VIỆT NAM,CHI NHÁNH UNIQLO VINCOM PHẠM NGỌC THẠCH - CÔNG TY TNHH UNIQLO VIỆT NAM / UNIQLO VIET NAM CO LTD,0.736842105263158,True
+9f8b858a573b,seller_address,tp,TẦNG 1 VÀ TẦNG 2 TRUNG TÂM THƯƠNG MẠI VINCOM TÒA NHÀ VINCOM CENTER PHẠM NGỌC THẠCH - HÀ NỘI SỐ 02 ĐƯỜNG PHẠM NGỌC THẠCH PHƯỜNG TRUNG TỰ QUẬN ĐỐNG ĐA THÀNH PHỐ HÀ NỘI VIỆT NAM,TẦNG 1 VÀ TẦNG 2 TRUNG TÂM THƯƠNG MẠI VINCOM TÒA NHÀ VINCOM CENTER PHẠM NGỌC THẠCH - HÀ NỘI SỐ 02 ĐƯỜNG PHẠM NGỌC THẠCH PHƯỜNG TRUNG TỰ QUẬN ĐỐNG ĐA THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+9f8b858a573b,buyer_name,tp,NGUYỄN ĐẮC PHƯƠNG THẢO,NGUYỄN ĐẮC PHƯƠNG THẢO,1.0,True
+9f8b858a573b,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HBT HN,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HBT HN,1.0,True
+9f8b858a573b,payment_method,tp,TM/CK,TM/CK,1.0,True
+9f8b858a573b,total_before_tax,tp,1543636.0,1543636.0,,True
+9f8b858a573b,total_tax,tp,154364.0,154364.0,,True
+9f8b858a573b,total_discount,tn,,,,
+9f8b858a573b,total_payment,tp,1698000.0,1698000.0,,True
+a310b1980352,template_code,tp,1,1,,True
+a310b1980352,series,tp,C25TBD,C25TBD,,True
+a310b1980352,number,tp,2223,2223,,True
+a310b1980352,tax_authority_code,tp,007FE17CCD14954483AA422153C94AA766,007FE17CCD14954483AA422153C94AA766,,True
+a310b1980352,currency,tp,VND,VND,,True
+a310b1980352,issue_date,tp,2025-09-14,2025-09-14,,True
+a310b1980352,seller_tax_code,tp,0109992874,0109992874,,True
+a310b1980352,buyer_tax_code,tp,0102775246,0102775246,,True
+a310b1980352,seller_name,tp,CÔNG TY TNHH TƯ VẤN SET UP & NHƯỢNG QUYỀN KBT,CÔNG TY TNHH TƯ VẤN SET UP & NHƯỢNG QUYỀN KBT,1.0,True
+a310b1980352,seller_address,tp,SỐ 12 NGÕ 167 PHỐ TRƯƠNG ĐỊNH PHƯỜNG TƯƠNG MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 12 NGÕ 167 PHỐ TRƯƠNG ĐỊNH PHƯỜNG TƯƠNG MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+a310b1980352,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+a310b1980352,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI TP HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI TP HÀ NỘI VIỆT NAM,1.0,True
+a310b1980352,payment_method,tp,TIỀN MẶT/CHUYỂN KHOẢN,TIỀN MẶT/CHUYỂN KHOẢN,1.0,True
+a310b1980352,total_before_tax,tp,1080000.0,1080000.0,,True
+a310b1980352,total_tax,tp,86400.0,86400.0,,True
+a310b1980352,total_discount,tn,,,,
+a310b1980352,total_payment,tp,1166400.0,1166400.0,,True
+a3a5875e8caa,template_code,tp,1,1,,True
+a3a5875e8caa,series,tp,C25MAA,C25MAA,,True
+a3a5875e8caa,number,tp,1833,1833,,True
+a3a5875e8caa,tax_authority_code,tp,M1-25-YD6BZ-00000001834,M1-25-YD6BZ-00000001834,,True
+a3a5875e8caa,currency,tp,VND,VND,,True
+a3a5875e8caa,issue_date,tp,2025-12-15,2025-12-15,,True
+a3a5875e8caa,seller_tax_code,tp,0110222742,0110222742,,True
+a3a5875e8caa,buyer_tax_code,tp,0102775246,0102775246,,True
+a3a5875e8caa,seller_name,tp,CÔNG TY TNHH TTM VIETNAM,CÔNG TY TNHH TTM VIETNAM,1.0,True
+a3a5875e8caa,seller_address,tp,C002 THÁP THE MANOR ĐƯỜNG MỄ TRÌ PHƯỜNG TỪ LIÊM THÀNH PHỐ HÀ NỘI VIỆT NAM,C002 THÁP THE MANOR ĐƯỜNG MỄ TRÌ PHƯỜNG TỪ LIÊM THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+a3a5875e8caa,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+a3a5875e8caa,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+a3a5875e8caa,payment_method,tp,TM/CK,TM/CK,1.0,True
+a3a5875e8caa,total_before_tax,tp,209000.0,209000.0,,True
+a3a5875e8caa,total_tax,tp,16720.0,16720.0,,True
+a3a5875e8caa,total_discount,tn,,,,
+a3a5875e8caa,total_payment,tp,225720.0,225720.0,,True
+a5337620030c,template_code,tp,1,1,,True
+a5337620030c,series,tp,C25MGS,C25MGS,,True
+a5337620030c,number,tp,1981,1981,,True
+a5337620030c,tax_authority_code,tp,M1-25-JCRFV-00000006582,M1-25-JCRFV-00000006582,,True
+a5337620030c,currency,tp,VND,VND,,True
+a5337620030c,issue_date,tp,2025-10-26,2025-10-26,,True
+a5337620030c,seller_tax_code,tp,0110013883,0110013883,,True
+a5337620030c,buyer_tax_code,tp,0102775246,0102775246,,True
+a5337620030c,seller_name,tp,CÔNG TY TNHH GENT STEAK,CÔNG TY TNHH GENT STEAK,1.0,True
+a5337620030c,seller_address,tp,SỐ 79 ĐƯỜNG HOÀNG CẦU PHƯỜNG ĐỐNG ĐA THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 79 ĐƯỜNG HOÀNG CẦU PHƯỜNG ĐỐNG ĐA THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+a5337620030c,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+a5337620030c,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+a5337620030c,payment_method,tp,TM/CK,TM/CK,1.0,True
+a5337620030c,total_before_tax,tp,586000.0,586000.0,,True
+a5337620030c,total_tax,tp,46880.0,46880.0,,True
+a5337620030c,total_discount,tn,,,,
+a5337620030c,total_payment,tp,632880.0,632880.0,,True
+a824b4c67a26,template_code,tp,1,1,,True
+a824b4c67a26,series,tp,C26MHN,C26MHN,,True
+a824b4c67a26,number,tp,408459,408459,,True
+a824b4c67a26,tax_authority_code,tp,M1-26-1FFUA-00000408488,M1-26-1FFUA-00000408488,,True
+a824b4c67a26,currency,tp,VND,VND,,True
+a824b4c67a26,issue_date,tp,2026-08-09,2026-08-09,,True
+a824b4c67a26,seller_tax_code,tp,0303902751-001,0303902751-001,,True
+a824b4c67a26,buyer_tax_code,tp,0102775246,0102775246,,True
+a824b4c67a26,seller_name,wrong,CHI NHÁNH CÔNG TY TNHH PIZZA VIỆT NAM TẠI HÀ NỘI,PH-ROYAL CITY,0.0,True
+a824b4c67a26,seller_address,wrong,SỐ 138 PHỐ TÔN ĐỨC THẮNG PHƯỜNG Ô CHỢ DỪA THÀNH PHỐ HÀ NỘI VIỆT NAM,LÔ B2 R6-32 TẦNG B2 TTTM VINCOM TÒA NHÀ VINCOM MEGA MALL- ROYAL CITY 72A NGUYỄN TRÃI PHƯỜNG THANH XUÂN HÀ NỘI,0.0,True
+a824b4c67a26,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+a824b4c67a26,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+a824b4c67a26,payment_method,tp,TM/CK,TM/CK,1.0,True
+a824b4c67a26,total_before_tax,tp,1194780.0,1194780.0,,True
+a824b4c67a26,total_tax,tp,96220.0,96220.0,,True
+a824b4c67a26,total_discount,tn,,,,
+a824b4c67a26,total_payment,tp,1291000.0,1291000.0,,True
+af2a8f4b644e,template_code,tp,1,1,,True
+af2a8f4b644e,series,tp,C24MAA,C24MAA,,True
+af2a8f4b644e,number,tp,126004,126004,,True
+af2a8f4b644e,tax_authority_code,tp,M1-24-SQ1ET-00240213346,M1-24-SQ1ET-00240213346,,True
+af2a8f4b644e,currency,tp,VND,VND,,True
+af2a8f4b644e,issue_date,tp,2024-11-13,2024-11-13,,True
+af2a8f4b644e,seller_tax_code,tp,0102516308,0102516308,,True
+af2a8f4b644e,buyer_tax_code,tp,0102775246,0102775246,,True
+af2a8f4b644e,seller_name,tp,CÔNG TY CỔ PHẦN MEDIAMART VIỆT NAM,CÔNG TY CỔ PHẦN MEDIAMART VIỆT NAM,1.0,True
+af2a8f4b644e,seller_address,tp,SỐ 29F HAI BÀ TRƯNG PHƯỜNG TRÀNG TIỀN QUẬN HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 29F HAI BÀ TRƯNG PHƯỜNG TRÀNG TIỀN QUẬN HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+af2a8f4b644e,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+af2a8f4b644e,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+af2a8f4b644e,payment_method,tp,TM/CK,TM/CK,1.0,True
+af2a8f4b644e,total_before_tax,tp,953636.0,953636.0,,True
+af2a8f4b644e,total_tax,tp,95364.0,95364.0,,True
+af2a8f4b644e,total_discount,tn,,,,
+af2a8f4b644e,total_payment,tp,1049000.0,1049000.0,,True
+b06a0c459345,template_code,tp,1,1,,True
+b06a0c459345,series,tp,C23TKP,C23TKP,,True
+b06a0c459345,number,tp,15659,15659,,True
+b06a0c459345,tax_authority_code,tp,00B39D9D4B480C403F9353B1AB5AEA12D7,00B39D9D4B480C403F9353B1AB5AEA12D7,,True
+b06a0c459345,currency,tp,VND,VND,,True
+b06a0c459345,issue_date,tp,2023-03-26,2023-03-26,,True
+b06a0c459345,seller_tax_code,tp,0101417128,0101417128,,True
+b06a0c459345,buyer_tax_code,tp,0102775246,0102775246,,True
+b06a0c459345,seller_name,tp,CÔNG TY TNHH KỸ NGHỆ PHÚC ANH,CÔNG TY TNHH KỸ NGHỆ PHÚC ANH,1.0,True
+b06a0c459345,seller_address,tp,SỐ 152-154 ĐƯỜNG TRẦN DUY HƯNG TỔ 12 PHƯỜNG TRUNG HOÀ QUẬN CẦU GIẤY THÀNH PHỐ HÀ NỘI,SỐ 152-154 ĐƯỜNG TRẦN DUY HƯNG TỔ 12 PHƯỜNG TRUNG HOÀ QUẬN CẦU GIẤY THÀNH PHỐ HÀ NỘI,1.0,True
+b06a0c459345,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+b06a0c459345,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+b06a0c459345,payment_method,tp,VÍ ĐIỆN TỬ,VÍ ĐIỆN TỬ,1.0,True
+b06a0c459345,total_before_tax,tp,217273.0,217273.0,,True
+b06a0c459345,total_tax,tp,21727.0,21727.0,,True
+b06a0c459345,total_discount,tn,,,,
+b06a0c459345,total_payment,tp,239000.0,239000.0,,True
+b2ed0cf6a245,template_code,tp,1,1,,True
+b2ed0cf6a245,series,tp,C26MXC,C26MXC,,True
+b2ed0cf6a245,number,tp,326,326,,True
+b2ed0cf6a245,tax_authority_code,tp,M1-26-SYB9R-00000000341,M1-26-SYB9R-00000000341,,True
+b2ed0cf6a245,currency,tp,VND,VND,,True
+b2ed0cf6a245,issue_date,tp,2026-09-01,2026-09-01,,True
+b2ed0cf6a245,seller_tax_code,tp,4202055418,4202055418,,True
+b2ed0cf6a245,buyer_tax_code,tp,0102775246,0102775246,,True
+b2ed0cf6a245,seller_name,tp,CÔNG TY TNHH GIÓ XÓM CỒN,CÔNG TY TNHH GIÓ XÓM CỒN,1.0,True
+b2ed0cf6a245,seller_address,tp,202 XÓM CỒN PHƯỜNG NHA TRANG TỈNH KHÁNH HÒA VIỆT NAM,202 XÓM CỒN PHƯỜNG NHA TRANG TỈNH KHÁNH HÒA VIỆT NAM,1.0,True
+b2ed0cf6a245,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+b2ed0cf6a245,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+b2ed0cf6a245,payment_method,tp,TM/CK,TM/CK,1.0,True
+b2ed0cf6a245,total_before_tax,tp,3335858.0,3335858.0,,True
+b2ed0cf6a245,total_tax,wrong,267142.0,279142.0,,False
+b2ed0cf6a245,total_discount,tn,,,,
+b2ed0cf6a245,total_payment,tp,3603000.0,3603000.0,,True
+b3ca1137b7a7,template_code,tp,1,1,,True
+b3ca1137b7a7,series,tp,C26MLB,C26MLB,,True
+b3ca1137b7a7,number,tp,20048,20048,,True
+b3ca1137b7a7,tax_authority_code,tp,M1-26-9GKAB-02400020048,M1-26-9GKAB-02400020048,,True
+b3ca1137b7a7,currency,tp,VND,VND,,True
+b3ca1137b7a7,issue_date,tp,2026-02-19,2026-02-19,,True
+b3ca1137b7a7,seller_tax_code,tp,0309554620-005,0309554620-005,,True
+b3ca1137b7a7,buyer_tax_code,tp,0102775246,0102775246,,True
+b3ca1137b7a7,seller_name,tp,CHI NHÁNH CÔNG TY CỔ PHẦN BÌNH MINH TOÀN CẦU - CHI NHÁNH HÀ NỘI,CHI NHÁNH CÔNG TY CỔ PHẦN BÌNH MINH TOÀN CẦU - CHI NHÁNH HÀ NỘI,1.0,True
+b3ca1137b7a7,seller_address,tp,B2-03 KHU CHỨC NĂNG ĐÔ THỊ THÀNH PHỐ XANH PHƯỜNG TỪ LIÊM THÀNH PHỐ HÀ NỘI VIỆT NAM,B2-03 KHU CHỨC NĂNG ĐÔ THỊ THÀNH PHỐ XANH PHƯỜNG TỪ LIÊM THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+b3ca1137b7a7,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+b3ca1137b7a7,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+b3ca1137b7a7,payment_method,tp,TIỀN MẶT/CHUYỂN KHOẢN,TIỀN MẶT/CHUYỂN KHOẢN,1.0,True
+b3ca1137b7a7,total_before_tax,tp,194444.0,194444.0,,True
+b3ca1137b7a7,total_tax,tp,15556.0,15556.0,,True
+b3ca1137b7a7,total_discount,fp,,29000.0,,True
+b3ca1137b7a7,total_payment,tp,210000.0,210000.0,,True
+b4658ef110f1,template_code,wrong,01GTKT0/002,0,,True
+b4658ef110f1,series,tp,AD/21E,AD/21E,,True
+b4658ef110f1,number,tp,340375,340375,,True
+b4658ef110f1,tax_authority_code,tn,,,,
+b4658ef110f1,currency,tp,VND,VND,,True
+b4658ef110f1,issue_date,tp,2022-02-01,2022-02-01,,True
+b4658ef110f1,seller_tax_code,tp,0311241512-004,0311241512-004,,True
+b4658ef110f1,buyer_tax_code,tp,0102775246,0102775246,,True
+b4658ef110f1,seller_name,wrong,CÔNG TY TNHH AEON VIỆT NAM- CHI NHÁNH LONG BIÊN,CÔNG TY TNHH AEON VIỆT NAM - CHI NHÁNH LONG BIÊN,0.9791666666666666,True
+b4658ef110f1,seller_address,tp,SỐ 27 ĐƯỜNG CỔ LINH P LONG BIÊN Q LONG BIÊN TP HÀ NỘI VIỆT NAM,SỐ 27 ĐƯỜNG CỔ LINH P LONG BIÊN Q LONG BIÊN TP HÀ NỘI VIỆT NAM,1.0,True
+b4658ef110f1,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+b4658ef110f1,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,1.0,True
+b4658ef110f1,payment_method,tp,TM/CK,TM/CK,1.0,True
+b4658ef110f1,total_before_tax,wrong,715169.0,710544.0,,True
+b4658ef110f1,total_tax,wrong,71287.0,76200.0,,False
+b4658ef110f1,total_discount,tn,,,,
+b4658ef110f1,total_payment,tp,786456.0,786456.0,,True
+bcffddb16dde,template_code,tp,1,1,,True
+bcffddb16dde,series,tp,C22TNT,C22TNT,,True
+bcffddb16dde,number,tp,1459,1459,,True
+bcffddb16dde,tax_authority_code,tp,000DC0253B6A7E4AE094D9AA4BE3DD6C9A,000DC0253B6A7E4AE094D9AA4BE3DD6C9A,,True
+bcffddb16dde,currency,tp,VND,VND,,True
+bcffddb16dde,issue_date,tp,2022-05-02,2022-05-02,,True
+bcffddb16dde,seller_tax_code,tp,0107779452,0107779452,,True
+bcffddb16dde,buyer_tax_code,tp,0102775246,0102775246,,True
+bcffddb16dde,seller_name,tp,CÔNG TY TNHH DỊCH VỤ NHÀ HÀNG NGỌC TÚ,CÔNG TY TNHH DỊCH VỤ NHÀ HÀNG NGỌC TÚ,1.0,True
+bcffddb16dde,seller_address,tp,SỐ 26C TRẦN HƯNG ĐẠO PHƯỜNG PHAN CHU TRINH QUẬN HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 26C TRẦN HƯNG ĐẠO PHƯỜNG PHAN CHU TRINH QUẬN HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+bcffddb16dde,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+bcffddb16dde,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+bcffddb16dde,payment_method,tp,TIỀN MẶT HOẶC CHUYỂN KHOẢN,TIỀN MẶT HOẶC CHUYỂN KHOẢN,1.0,True
+bcffddb16dde,total_before_tax,tp,1493000.0,1493000.0,,True
+bcffddb16dde,total_tax,tp,119440.0,119440.0,,True
+bcffddb16dde,total_discount,tn,,,,
+bcffddb16dde,total_payment,tp,1612440.0,1612440.0,,True
+c0082284de07,template_code,tp,1,1,,True
+c0082284de07,series,wrong,K24TAC,C24TAC,,False
+c0082284de07,number,tp,1527142,1527142,,True
+c0082284de07,tax_authority_code,tn,,,,
+c0082284de07,currency,tp,VND,VND,,True
+c0082284de07,issue_date,tp,2024-08-15,2024-08-15,,True
+c0082284de07,seller_tax_code,tp,0104831030-091,0104831030-091,,True
+c0082284de07,buyer_tax_code,tp,0102775246,0102775246,,True
+c0082284de07,seller_name,tp,CHI NHÁNH CÔNG TY TNHH NN MỘT THÀNH VIÊN TM & XNK VIETTEL - TRUNG TÂM BÁN LẺ,CHI NHÁNH CÔNG TY TNHH NN MỘT THÀNH VIÊN TM & XNK VIETTEL - TRUNG TÂM BÁN LẺ,1.0,True
+c0082284de07,seller_address,tp,TÒA NHÀ HƯƠNG GIANG SỐ 1 NGÕ 11 DUY TÂN PHƯỜNG DỊCH VỌNG HẬU QUẬN CẦU GIẤY THÀNH PHỐ HÀ NỘI VIỆT NAM,TÒA NHÀ HƯƠNG GIANG SỐ 1 NGÕ 11 DUY TÂN PHƯỜNG DỊCH VỌNG HẬU QUẬN CẦU GIẤY THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+c0082284de07,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+c0082284de07,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG HÀ NỘI,1.0,True
+c0082284de07,payment_method,tp,TM/CK,TM/CK,1.0,True
+c0082284de07,total_before_tax,tp,1080909.0,1080909.0,,True
+c0082284de07,total_tax,tp,108091.0,108091.0,,True
+c0082284de07,total_discount,tn,,,,
+c0082284de07,total_payment,tp,1189000.0,1189000.0,,True
+c532599f9097,template_code,tp,1,1,,True
+c532599f9097,series,tp,C22THT,C22THT,,True
+c532599f9097,number,tp,705473,705473,,True
+c532599f9097,tax_authority_code,tp,0079375260E4114E108EEC1B9BCED351FD,0079375260E4114E108EEC1B9BCED351FD,,True
+c532599f9097,currency,tp,VND,VND,,True
+c532599f9097,issue_date,tp,2022-12-30,2022-12-30,,True
+c532599f9097,seller_tax_code,tp,0108075931,0108075931,,True
+c532599f9097,buyer_tax_code,tp,0102775246,0102775246,,True
+c532599f9097,seller_name,tp,CÔNG TY TNHH THƯƠNG MẠI TỔNG HỢP HTV,CÔNG TY TNHH THƯƠNG MẠI TỔNG HỢP HTV,1.0,True
+c532599f9097,seller_address,tp,SỐ 543 ĐƯỜNG NGUYỄN TRÃI - PHƯỜNG THANH XUÂN NAM - QUẬN THANH XUÂN - TP HÀ NỘI - VIỆT NAM,SỐ 543 ĐƯỜNG NGUYỄN TRÃI - PHƯỜNG THANH XUÂN NAM - QUẬN THANH XUÂN - TP HÀ NỘI - VIỆT NAM,1.0,True
+c532599f9097,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+c532599f9097,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI,1.0,True
+c532599f9097,payment_method,wrong,TM CK,TM CK -,0.7142857142857143,True
+c532599f9097,total_before_tax,tp,436364.0,436364.0,,True
+c532599f9097,total_tax,tp,43636.0,43636.0,,True
+c532599f9097,total_discount,tn,,,,
+c532599f9097,total_payment,tp,480000.0,480000.0,,True
+c5c40769d34a,template_code,tp,1,1,,True
+c5c40769d34a,series,tp,C26MRC,C26MRC,,True
+c5c40769d34a,number,tp,64110,64110,,True
+c5c40769d34a,tax_authority_code,tp,M1-26-WLC5F-00000832943,M1-26-WLC5F-00000832943,,True
+c5c40769d34a,currency,tp,VND,VND,,True
+c5c40769d34a,issue_date,tp,2026-08-30,2026-08-30,,True
+c5c40769d34a,seller_tax_code,tp,0315855270-002,0315855270-002,,True
+c5c40769d34a,buyer_tax_code,tp,0102775246,0102775246,,True
+c5c40769d34a,seller_name,tp,CHI NHÁNH CÔNG TY TNHH MUJI RETAIL VIỆT NAM TẠI HÀ NỘI,CHI NHÁNH CÔNG TY TNHH MUJI RETAIL VIỆT NAM TẠI HÀ NỘI,1.0,True
+c5c40769d34a,seller_address,tp,LÔ B1-03 TẦNG B1 & LÔ L1-01A1-A2 TẦNG L1 TTTM VINCOM CENTER METROPOLIS SỐ 29 PHỐ LIỄU GIAI PHƯỜNG NGỌC HÀ THÀNH PHỐ HÀ NỘI VIỆT NAM,LÔ B1-03 TẦNG B1 & LÔ L1-01A1-A2 TẦNG L1 TTTM VINCOM CENTER METROPOLIS SỐ 29 PHỐ LIỄU GIAI PHƯỜNG NGỌC HÀ THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+c5c40769d34a,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+c5c40769d34a,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI TP HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI TP HÀ NỘI VIỆT NAM,1.0,True
+c5c40769d34a,payment_method,tp,TM/CK,TM/CK,1.0,True
+c5c40769d34a,total_before_tax,tp,780556.0,780556.0,,True
+c5c40769d34a,total_tax,tp,62444.0,62444.0,,True
+c5c40769d34a,total_discount,tn,,,,
+c5c40769d34a,total_payment,tp,843000.0,843000.0,,True
+ce775d76a690,template_code,tp,1,1,,True
+ce775d76a690,series,tp,C25MNT,C25MNT,,True
+ce775d76a690,number,tp,1755,1755,,True
+ce775d76a690,tax_authority_code,tp,M1-25-IR0EJ-00000004714,M1-25-IR0EJ-00000004714,,True
+ce775d76a690,currency,tp,VND,VND,,True
+ce775d76a690,issue_date,tp,2025-08-09,2025-08-09,,True
+ce775d76a690,seller_tax_code,tp,0109665436,0109665436,,True
+ce775d76a690,buyer_tax_code,tp,0102775246,0102775246,,True
+ce775d76a690,seller_name,tp,CÔNG TY TNHH BẾP QUÁN,CÔNG TY TNHH BẾP QUÁN,1.0,True
+ce775d76a690,seller_address,tp,SỐ 30 PHỐ NÚI TRÚC PHƯỜNG GIẢNG VÕ THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 30 PHỐ NÚI TRÚC PHƯỜNG GIẢNG VÕ THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+ce775d76a690,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+ce775d76a690,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI,1.0,True
+ce775d76a690,payment_method,tp,TM/CK,TM/CK,1.0,True
+ce775d76a690,total_before_tax,tp,354000.0,354000.0,,True
+ce775d76a690,total_tax,tp,28320.0,28320.0,,True
+ce775d76a690,total_discount,tn,,,,
+ce775d76a690,total_payment,tp,382320.0,382320.0,,True
+d4c15ff241ee,template_code,tp,1,1,,True
+d4c15ff241ee,series,tp,C26MRT,C26MRT,,True
+d4c15ff241ee,number,tp,837,837,,True
+d4c15ff241ee,tax_authority_code,tp,M1-26-BAAET-82840000837,M1-26-BAAET-82840000837,,True
+d4c15ff241ee,currency,tp,VND,VND,,True
+d4c15ff241ee,issue_date,tp,2026-04-29,2026-04-29,,True
+d4c15ff241ee,seller_tax_code,tp,0107801274,0107801274,,True
+d4c15ff241ee,buyer_tax_code,tp,0102775246,0102775246,,True
+d4c15ff241ee,seller_name,tp,CÔNG TY TNHH KÍNH MẮT NAM HẢI,CÔNG TY TNHH KÍNH MẮT NAM HẢI,1.0,True
+d4c15ff241ee,seller_address,tp,SỐ 07 NGÁCH 67/03 PHỐ LÊ THANH NGHỊ PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 07 NGÁCH 67/03 PHỐ LÊ THANH NGHỊ PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+d4c15ff241ee,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+d4c15ff241ee,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI TP HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI TP HÀ NỘI VIỆT NAM,1.0,True
+d4c15ff241ee,payment_method,tp,TIỀN MẶT/CHUYỂN KHOẢN,TIỀN MẶT/CHUYỂN KHOẢN,1.0,True
+d4c15ff241ee,total_before_tax,tp,3171429.0,3171429.0,,True
+d4c15ff241ee,total_tax,tp,188571.0,188571.0,,True
+d4c15ff241ee,total_discount,tn,,,,
+d4c15ff241ee,total_payment,tp,3360000.0,3360000.0,,True
+d9abbffd8553,template_code,tp,1,1,,True
+d9abbffd8553,series,tp,C24TMT,C24TMT,,True
+d9abbffd8553,number,tp,19158,19158,,True
+d9abbffd8553,tax_authority_code,tp,00D09A43DD1517420C8DE05BB2EC8D9F6B,00D09A43DD1517420C8DE05BB2EC8D9F6B,,True
+d9abbffd8553,currency,tp,VND,VND,,True
+d9abbffd8553,issue_date,tp,2024-10-29,2024-10-29,,True
+d9abbffd8553,seller_tax_code,tp,0102365521,0102365521,,True
+d9abbffd8553,buyer_tax_code,tp,0102775246,0102775246,,True
+d9abbffd8553,seller_name,tp,CÔNG TY CỔ PHẦN MĨ THUẬT VÀ TRUYỀN THÔNG,CÔNG TY CỔ PHẦN MĨ THUẬT VÀ TRUYỀN THÔNG,1.0,True
+d9abbffd8553,seller_address,tp,TẦNG 12A TÒA NHÀ DIAMOND FLOWER LÔ ĐẤT C1 KHU ĐÔ THỊ TRUNG HÒA NHÂN CHÍNH PHƯỜNG NHÂN CHÍNH QUẬN THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,TẦNG 12A TÒA NHÀ DIAMOND FLOWER LÔ ĐẤT C1 KHU ĐÔ THỊ TRUNG HÒA NHÂN CHÍNH PHƯỜNG NHÂN CHÍNH QUẬN THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+d9abbffd8553,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+d9abbffd8553,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+d9abbffd8553,payment_method,tp,TM/CK,TM/CK,1.0,True
+d9abbffd8553,total_before_tax,wrong,341667.0,341666.67,,True
+d9abbffd8553,total_tax,tp,27333.0,27333.0,,True
+d9abbffd8553,total_discount,tn,,,,
+d9abbffd8553,total_payment,tp,369000.0,369000.0,,True
+da41553c09ab,template_code,tp,1,1,,True
+da41553c09ab,series,tp,C23TVS,C23TVS,,True
+da41553c09ab,number,tp,1331,1331,,True
+da41553c09ab,tax_authority_code,tp,0075FEEC3E0C3E455A9F41811B5EFA4793,0075FEEC3E0C3E455A9F41811B5EFA4793,,True
+da41553c09ab,currency,tp,VND,VND,,True
+da41553c09ab,issue_date,tp,2023-04-12,2023-04-12,,True
+da41553c09ab,seller_tax_code,tp,0107468697,0107468697,,True
+da41553c09ab,buyer_tax_code,tp,0102775246,0102775246,,True
+da41553c09ab,seller_name,tp,CÔNG TY TNHH VJS VIỆT NAM,CÔNG TY TNHH VJS VIỆT NAM,1.0,True
+da41553c09ab,seller_address,tp,SỐ 11 NGUYỄN PHONG SẮC PHƯỜNG DỊCH VỌNG HẬU QUẬN CẦU GIẤY THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 11 NGUYỄN PHONG SẮC PHƯỜNG DỊCH VỌNG HẬU QUẬN CẦU GIẤY THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+da41553c09ab,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+da41553c09ab,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+da41553c09ab,payment_method,tp,TM/CK,TM/CK,1.0,True
+da41553c09ab,total_before_tax,tp,10000000.0,10000000.0,,True
+da41553c09ab,total_tax,tp,1000000.0,1000000.0,,True
+da41553c09ab,total_discount,tn,,,,
+da41553c09ab,total_payment,tp,11000000.0,11000000.0,,True
+e52741c84915,template_code,tp,1,1,,True
+e52741c84915,series,wrong,K22TKL,C22TKL,,False
+e52741c84915,number,tp,12450,12450,,True
+e52741c84915,tax_authority_code,tn,,,,
+e52741c84915,currency,wrong,VND,VNĐ,,True
+e52741c84915,issue_date,tp,2022-06-02,2022-06-02,,True
+e52741c84915,seller_tax_code,tp,0107867370,0107867370,,True
+e52741c84915,buyer_tax_code,tp,0102775246,0102775246,,True
+e52741c84915,seller_name,tp,CÔNG TY CỔ PHẦN HÀNG KHÔNG TRE VIỆT,CÔNG TY CỔ PHẦN HÀNG KHÔNG TRE VIỆT,1.0,True
+e52741c84915,seller_address,wrong,KHU SỐ 4 KHU DU LỊCH BIỂN NHƠN LÝ - CÁT TIẾN XÃ NHƠN LÝ THÀNH PHỐ QUY NHƠN TỈNH BÌNH ĐỊNH VIỆT NAM,KHU SỐ 4 KHU DU LỊCH BIỂN NHƠN LÝ - CÁT TIẾN XÃ NHƠN LÝ THÀNH PHỐ QUY TRƯNG HÀ NỘI,0.7755102040816326,True
+e52741c84915,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+e52741c84915,buyer_address,wrong,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,0.7790697674418605,True
+e52741c84915,payment_method,tp,CK TM,CK TM,1.0,True
+e52741c84915,total_before_tax,wrong,14456000.0,13376000.0,,True
+e52741c84915,total_tax,tp,1072000.0,1072000.0,,True
+e52741c84915,total_discount,tn,,,,
+e52741c84915,total_payment,tp,15528000.0,15528000.0,,True
+e94837075018,template_code,tp,1,1,,True
+e94837075018,series,tp,C22TLT,C22TLT,,True
+e94837075018,number,tp,2253,2253,,True
+e94837075018,tax_authority_code,tp,0072AF8CA6A7C24344B0E929CED0B491A1,0072AF8CA6A7C24344B0E929CED0B491A1,,True
+e94837075018,currency,tp,VND,VND,,True
+e94837075018,issue_date,tp,2022-11-07,2022-11-07,,True
+e94837075018,seller_tax_code,tp,0315235453,0315235453,,True
+e94837075018,buyer_tax_code,tp,0102775246,0102775246,,True
+e94837075018,seller_name,tp,CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ XUẤT NHẬP KHẨU ĐẠI PHÚC LỘC THỌ,CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ XUẤT NHẬP KHẨU ĐẠI PHÚC LỘC THỌ,1.0,True
+e94837075018,seller_address,tp,X12G HƯƠNG GIANG PHƯỜNG 15 QUẬN 10 THÀNH PHỐ HỒ CHÍ MINH VIỆT NAM,X12G HƯƠNG GIANG PHƯỜNG 15 QUẬN 10 THÀNH PHỐ HỒ CHÍ MINH VIỆT NAM,1.0,True
+e94837075018,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+e94837075018,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+e94837075018,payment_method,tp,CHUYỂN KHOẢN,CHUYỂN KHOẢN,1.0,True
+e94837075018,total_before_tax,tp,629630.0,629630.0,,True
+e94837075018,total_tax,tp,50370.0,50370.0,,True
+e94837075018,total_discount,tn,,,,
+e94837075018,total_payment,tp,680000.0,680000.0,,True
+ea9a22378299,template_code,tp,1,1,,True
+ea9a22378299,series,tp,C25MAA,C25MAA,,True
+ea9a22378299,number,tp,90,90,,True
+ea9a22378299,tax_authority_code,tp,M1-25-5TDX7-01000000085,M1-25-5TDX7-01000000085,,True
+ea9a22378299,currency,tp,VND,VND,,True
+ea9a22378299,issue_date,tp,2025-04-23,2025-04-23,,True
+ea9a22378299,seller_tax_code,tp,0312645652-002,0312645652-002,,True
+ea9a22378299,buyer_tax_code,tp,0102775246,0102775246,,True
+ea9a22378299,seller_name,wrong,CÔNG TY TNHH STR TSUITERU - CHI NHÁNH SỐ 1,ĐỊA ĐIỂM KINH DOANH CÔNG TY TNHH STR TSUITERU - CỬA HÀNG ITTONKEN,0.0,True
+ea9a22378299,seller_address,wrong,18A PHẠM HUY THÔNG PHƯỜNG NGỌC KHÁNH QUẬN BA ĐÌNH THÀNH PHỐ HÀ NỘI VIỆT NAM,60 LINH LANG PHƯỜNG CỐNG VỊ QUẬN BA ĐÌNH THÀNH PHỐ HÀ NỘI VIỆT NAM,0.7066666666666667,True
+ea9a22378299,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+ea9a22378299,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG HÀ NỘI,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG HÀ NỘI,1.0,True
+ea9a22378299,payment_method,tp,TM/CK,TM/CK,1.0,True
+ea9a22378299,total_before_tax,tp,258000.0,258000.0,,True
+ea9a22378299,total_tax,tp,20640.0,20640.0,,True
+ea9a22378299,total_discount,tn,,,,
+ea9a22378299,total_payment,tp,278640.0,278640.0,,True
+eed6e1b1ce7d,template_code,tp,1,1,,True
+eed6e1b1ce7d,series,tp,K22TAC,K22TAC,,True
+eed6e1b1ce7d,number,tp,5302,5302,,True
+eed6e1b1ce7d,tax_authority_code,tn,,,,
+eed6e1b1ce7d,currency,tp,VND,VND,,True
+eed6e1b1ce7d,issue_date,tp,2022-05-12,2022-05-12,,True
+eed6e1b1ce7d,seller_tax_code,tp,0302286281-002,0302286281-002,,True
+eed6e1b1ce7d,buyer_tax_code,tp,0102775246,0102775246,,True
+eed6e1b1ce7d,seller_name,tp,CHI NHÁNH CÔNG TY CỔ PHẦN THƯƠNG MẠI NGUYỄN KIM - TRUNG TÂM MUA SẮM NGUYỄN KIM TRÀNG THI,CHI NHÁNH CÔNG TY CỔ PHẦN THƯƠNG MẠI NGUYỄN KIM - TRUNG TÂM MUA SẮM NGUYỄN KIM TRÀNG THI,1.0,True
+eed6e1b1ce7d,seller_address,tp,10B TRÀNG THI PHƯỜNG HÀNG TRỐNG QUẬN HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,10B TRÀNG THI PHƯỜNG HÀNG TRỐNG QUẬN HOÀN KIẾM THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+eed6e1b1ce7d,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+eed6e1b1ce7d,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+eed6e1b1ce7d,payment_method,tp,TM/CK,TM/CK,1.0,True
+eed6e1b1ce7d,total_before_tax,tp,6354545.0,6354545.0,,True
+eed6e1b1ce7d,total_tax,tp,635455.0,635455.0,,True
+eed6e1b1ce7d,total_discount,tn,,,,
+eed6e1b1ce7d,total_payment,tp,6990000.0,6990000.0,,True
+f1aefcb7a2a7,template_code,tp,1,1,,True
+f1aefcb7a2a7,series,tp,C26MHD,C26MHD,,True
+f1aefcb7a2a7,number,tp,31216853,31216853,,True
+f1aefcb7a2a7,tax_authority_code,tp,M1-26-B4LU1-00131519196,M1-26-B4LU1-00131519196,,True
+f1aefcb7a2a7,currency,tp,VND,VND,,True
+f1aefcb7a2a7,issue_date,tp,2026-08-23,2026-08-23,,True
+f1aefcb7a2a7,seller_tax_code,tp,0110269067,0110269067,,True
+f1aefcb7a2a7,buyer_tax_code,tp,0102775246,0102775246,,True
+f1aefcb7a2a7,seller_name,tp,CÔNG TY CỔ PHẦN DI CHUYỂN XANH VÀ THÔNG MINH GSM,CÔNG TY CỔ PHẦN DI CHUYỂN XANH VÀ THÔNG MINH GSM,1.0,True
+f1aefcb7a2a7,seller_address,tp,TÒA VĂN PHÒNG SYMPHONY ĐƯỜNG CHU HUY MÂN KHU ĐÔ THỊ VINHOMES RIVERSIDE PHƯỜNG PHÚC LỢI THÀNH PHỐ HÀ NỘI VIỆT NAM,TÒA VĂN PHÒNG SYMPHONY ĐƯỜNG CHU HUY MÂN KHU ĐÔ THỊ VINHOMES RIVERSIDE PHƯỜNG PHÚC LỢI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+f1aefcb7a2a7,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+f1aefcb7a2a7,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI TP HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI TP HÀ NỘI VIỆT NAM,1.0,True
+f1aefcb7a2a7,payment_method,tp,CK/TM,CK/TM,1.0,True
+f1aefcb7a2a7,total_before_tax,tp,32408.0,32408.0,,True
+f1aefcb7a2a7,total_tax,tp,2592.0,2592.0,,True
+f1aefcb7a2a7,total_discount,tn,,,,
+f1aefcb7a2a7,total_payment,tp,35000.0,35000.0,,True
+f3d3943c8cab,template_code,tp,1,1,,True
+f3d3943c8cab,series,tp,C26MTC,C26MTC,,True
+f3d3943c8cab,number,tp,7260,7260,,True
+f3d3943c8cab,tax_authority_code,tp,M1-26-1IWCA-00000327881,M1-26-1IWCA-00000327881,,True
+f3d3943c8cab,currency,tp,VND,VND,,True
+f3d3943c8cab,issue_date,tp,2026-05-30,2026-05-30,,True
+f3d3943c8cab,seller_tax_code,tp,0107742477,0107742477,,True
+f3d3943c8cab,buyer_tax_code,tp,0102775246,0102775246,,True
+f3d3943c8cab,seller_name,tp,CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN,CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN,1.0,True
+f3d3943c8cab,seller_address,tp,SỐ 16 NGÁCH 145/49 PHỐ QUAN NHÂN PHƯỜNG THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 16 NGÁCH 145/49 PHỐ QUAN NHÂN PHƯỜNG THANH XUÂN THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+f3d3943c8cab,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+f3d3943c8cab,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG BẠCH MAI THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+f3d3943c8cab,payment_method,tp,TM/CK,TM/CK,1.0,True
+f3d3943c8cab,total_before_tax,tp,981000.0,981000.0,,True
+f3d3943c8cab,total_tax,tp,78480.0,78480.0,,True
+f3d3943c8cab,total_discount,tn,,,,
+f3d3943c8cab,total_payment,tp,1059480.0,1059480.0,,True
+f45737ecb0f7,template_code,tp,1,1,,True
+f45737ecb0f7,series,tp,C25MYY,C25MYY,,True
+f45737ecb0f7,number,tp,2687,2687,,True
+f45737ecb0f7,tax_authority_code,tp,M1-25-4PF69-00000002687,M1-25-4PF69-00000002687,,True
+f45737ecb0f7,currency,tp,VND,VND,,True
+f45737ecb0f7,issue_date,tp,2025-06-18,2025-06-18,,True
+f45737ecb0f7,seller_tax_code,tp,0107098534,0107098534,,True
+f45737ecb0f7,buyer_tax_code,tp,0102775246,0102775246,,True
+f45737ecb0f7,seller_name,tp,CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ FBC,CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ FBC,1.0,True
+f45737ecb0f7,seller_address,tp,LK6C-04 LÀNG VIỆT KIỀU CHÂU ÂU KĐT MỖ LAO PHƯỜNG MỘ LAO QUẬN HÀ ĐÔNG THÀNH PHỐ HÀ NỘI VIỆT NAM,LK6C-04 LÀNG VIỆT KIỀU CHÂU ÂU KĐT MỖ LAO PHƯỜNG MỘ LAO QUẬN HÀ ĐÔNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+f45737ecb0f7,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+f45737ecb0f7,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+f45737ecb0f7,payment_method,tp,TM/CK,TM/CK,1.0,True
+f45737ecb0f7,total_before_tax,tp,371341.0,371341.0,,True
+f45737ecb0f7,total_tax,tp,19761.0,19761.0,,True
+f45737ecb0f7,total_discount,tn,,,,
+f45737ecb0f7,total_payment,tp,391102.0,391102.0,,True
+f92d9556595d,template_code,tp,1,1,,True
+f92d9556595d,series,tp,C23TVS,C23TVS,,True
+f92d9556595d,number,tp,2119,2119,,True
+f92d9556595d,tax_authority_code,tp,0080E9FC257A90489296DCC4D97337FF59,0080E9FC257A90489296DCC4D97337FF59,,True
+f92d9556595d,currency,tp,VND,VND,,True
+f92d9556595d,issue_date,tp,2023-06-19,2023-06-19,,True
+f92d9556595d,seller_tax_code,tp,0107468697,0107468697,,True
+f92d9556595d,buyer_tax_code,tp,0102775246,0102775246,,True
+f92d9556595d,seller_name,tp,CÔNG TY TNHH VJS VIỆT NAM,CÔNG TY TNHH VJS VIỆT NAM,1.0,True
+f92d9556595d,seller_address,tp,SỐ 11 NGUYỄN PHONG SẮC PHƯỜNG DỊCH VỌNG HẬU QUẬN CẦU GIẤY THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 11 NGUYỄN PHONG SẮC PHƯỜNG DỊCH VỌNG HẬU QUẬN CẦU GIẤY THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+f92d9556595d,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+f92d9556595d,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+f92d9556595d,payment_method,tp,TM/CK,TM/CK,1.0,True
+f92d9556595d,total_before_tax,tp,1354545.0,1354545.0,,True
+f92d9556595d,total_tax,tp,135455.0,135455.0,,True
+f92d9556595d,total_discount,tn,,,,
+f92d9556595d,total_payment,tp,1490000.0,1490000.0,,True
+fee10d5c9a81,template_code,tp,1,1,,True
+fee10d5c9a81,series,tp,C23MGS,C23MGS,,True
+fee10d5c9a81,number,tp,2369,2369,,True
+fee10d5c9a81,tax_authority_code,tp,M1-23-YQUOR-00000002369,M1-23-YQUOR-00000002369,,True
+fee10d5c9a81,currency,tp,VND,VND,,True
+fee10d5c9a81,issue_date,tp,2023-12-02,2023-12-02,,True
+fee10d5c9a81,seller_tax_code,tp,0108995939,0108995939,,True
+fee10d5c9a81,buyer_tax_code,tp,0102775246,0102775246,,True
+fee10d5c9a81,seller_name,tp,CÔNG TY TNHH GOLDEN SHARK,CÔNG TY TNHH GOLDEN SHARK,1.0,True
+fee10d5c9a81,seller_address,tp,SỐ NHÀ 27 NGÕ 1295 ĐƯỜNG GIẢI PHÓNG PHƯỜNG THỊNH LIỆT QUẬN HOÀNG MAI HÀ NỘI,SỐ NHÀ 27 NGÕ 1295 ĐƯỜNG GIẢI PHÓNG PHƯỜNG THỊNH LIỆT QUẬN HOÀNG MAI HÀ NỘI,1.0,True
+fee10d5c9a81,buyer_name,tp,CÔNG TY TNHH TIN HỌC NHẤT NAM,CÔNG TY TNHH TIN HỌC NHẤT NAM,1.0,True
+fee10d5c9a81,buyer_address,tp,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,SỐ 18 NGÁCH 41/82 PHỐ VỌNG PHƯỜNG ĐỒNG TÂM QUẬN HAI BÀ TRƯNG THÀNH PHỐ HÀ NỘI VIỆT NAM,1.0,True
+fee10d5c9a81,payment_method,tp,TIỀN MẶT/CHUYỂN KHOẢN,TIỀN MẶT/CHUYỂN KHOẢN,1.0,True
+fee10d5c9a81,total_before_tax,tp,675000.0,675000.0,,True
+fee10d5c9a81,total_tax,tp,54000.0,54000.0,,True
+fee10d5c9a81,total_discount,tn,,,,
+fee10d5c9a81,total_payment,tp,729000.0,729000.0,,True

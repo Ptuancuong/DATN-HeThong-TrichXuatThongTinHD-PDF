@@ -1,0 +1,88 @@
+{
+  "template_code": "1",
+  "series": "C23TTC",
+  "number": "16749",
+  "issue_date": "2023-11-24",
+  "tax_authority_code": "00F9D7B9D7DC19440299195D712CD3A2E7",
+  "seller_name": "CÔNG TY TNHH ĐỨC NHÂN",
+  "seller_tax_code": "0100233368",
+  "seller_address": "Số 23L Hai Bà Trưng, P.Tràng Tiền,Q. Hoàn Kiếm, TP.Hà Nội,Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 855000.0,
+  "total_tax": 68400.0,
+  "total_discount": null,
+  "total_payment": 923400.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 855000.0,
+      "tax_amount": 68400.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Mỳ Ý Với Jam Bông & Xốt Kem",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 220000.0,
+      "amount": 220000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Thêm Jam Bông",
+      "unit": "GAM",
+      "quantity": 30.0,
+      "unit_price": 666.67,
+      "amount": 20000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Thăn Bò Mỹ Nhập Khẩu Nướng Kèm Ngô Nướng, Khoai Tây Bổ Cau Chiên & Rau Trộn",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 340000.0,
+      "amount": 340000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Bánh Pizza Tôm, Sò Điệp, Cua Thanh Cỡ Nhỏ (#10 S)",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 185000.0,
+      "amount": 185000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Nước Xoài",
+      "unit": "Ly",
+      "quantity": 1.0,
+      "unit_price": 55000.0,
+      "amount": 55000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Nước Ngọt Coke Tươi",
+      "unit": "Ly",
+      "quantity": 1.0,
+      "unit_price": 35000.0,
+      "amount": 35000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

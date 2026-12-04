@@ -1,0 +1,128 @@
+{
+  "template_code": "1",
+  "series": "K23TAC",
+  "number": "141964",
+  "issue_date": "2023-01-23",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY TNHH AEON VIỆT NAM - CHI NHÁNH LONG BIÊN",
+  "seller_tax_code": "0311241512-004",
+  "seller_address": "SỐ 27, ĐƯỜNG CỔ LINH, P. LONG BIÊN, Q. LONG BIÊN, TP. HÀ NỘI, VIỆT NAM",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 579911.0,
+  "total_tax": 57989.0,
+  "total_discount": null,
+  "total_payment": 637900.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 579911.0,
+      "tax_amount": 57989.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "MI HAO HAO TOM CHUA CAY",
+      "unit": "CÁI",
+      "quantity": 10.0,
+      "unit_price": 4181.82,
+      "amount": 41818.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "MI LY MODERN LAU THAI TOM",
+      "unit": "CÁI",
+      "quantity": 2.0,
+      "unit_price": 7909.09,
+      "amount": 15818.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "BANH BAO CHAY BO SUA PHU",
+      "unit": "CÁI",
+      "quantity": 1.0,
+      "unit_price": 26909.09,
+      "amount": 26909.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "NUOC TANG LUC STING GOLD",
+      "unit": "CÁI",
+      "quantity": 2.0,
+      "unit_price": 8363.64,
+      "amount": 16728.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "MI LY HANDY HAO HAO TOM",
+      "unit": "CÁI",
+      "quantity": 3.0,
+      "unit_price": 8818.18,
+      "amount": 26455.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "CA PHE TRUNG NGUYEN CHE",
+      "unit": "CÁI",
+      "quantity": 1.0,
+      "unit_price": 97272.73,
+      "amount": 97273.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "SUA DAC ONG THO DO",
+      "unit": "CÁI",
+      "quantity": 1.0,
+      "unit_price": 23090.91,
+      "amount": 23091.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "D.CAO GILLETTE FLEXI VIBE 1",
+      "unit": "CÁI",
+      "quantity": 1.0,
+      "unit_price": 59090.91,
+      "amount": 59091.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "HC-LC KHAN TAM XANH NAVY",
+      "unit": "CÁI",
+      "quantity": 1.0,
+      "unit_price": 136363.64,
+      "amount": 136364.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "HC-LC KHAN TAM XAM DAM",
+      "unit": "CÁI",
+      "quantity": 1.0,
+      "unit_price": 136363.64,
+      "amount": 136364.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

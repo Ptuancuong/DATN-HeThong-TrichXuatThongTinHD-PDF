@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MHA",
+  "number": "70874168",
+  "issue_date": "2026-05-30",
+  "tax_authority_code": "M1-26-B4LU1-00071075168",
+  "seller_name": "CÔNG TY CỔ PHẦN DI CHUYỂN XANH VÀ THÔNG MINH GSM",
+  "seller_tax_code": "0110269067",
+  "seller_address": "Tòa Văn phòng Symphony, Đường Chu Huy Mân, Khu đô thị Vinhomes Riverside, Phường Phúc Lợi, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, TP Hà Nội, Việt Nam",
+  "payment_method": "CK/TM",
+  "currency": "VND",
+  "total_before_tax": 21519.0,
+  "total_tax": 1481.0,
+  "total_discount": 8000.0,
+  "total_payment": 23000.0,
+  "tax_breakdown": [],
+  "items": []
+}

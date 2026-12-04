@@ -1,0 +1,64 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C25TBD
+(VAT INVOICE) Số (No.): 2223
+
+Ngày (Date) 14 tháng (month) 09 năm (year) 2025
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH TƯ VẤN SET UP & NHƯỢNG QUYỀN KBT
+
+Mã số thuế (Tax code): 0 1 0 9 9 9 2 8 7 4
+Địa chỉ (Address): Số 12 ngõ 167 phố Trương Định, Phường Tương Mai, Thành phố Hà Nội, Việt Nam
+Điện thoại (Tel): 0944150199
+
+Họ tên người mua hàng (Buyer):
+
+Tên đơn vị (Company name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế (Tax code): 0102775246
+
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, TP Hà Nội, Việt Nam
+
+Số điện thoại (Phone): Email : dacthao246@gmail.com
+
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản Số tài khoản (A/C No.):
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+(No.) (Name of goods, services) (Unit) (Quantity) (Unit price) (Amount)
+
+(1) (2) (3) (4) (5) (6)=(4)x(5)
+
+1 Sườn Cay Kiểu Thái Size Nhỏ Suất 1 305.000 305.000
+
+2 Mực mai nướng sa tế Suất 1 295.000 295.000
+
+3 Nấm Hải Sản Chiên Suất 1 70.000 70.000
+
+4 Cánh Gà Chiên Sốt Chanh Suất 1 105.000 105.000
+
+5 Phở Thai xào Bò Suất 1 125.000 125.000
+
+6 Bình trà trái cây nhiệt đới Bình 1 125.000 125.000
+
+7 Sương sớm Ly 1 55.000 55.000
+
+Cộng tiền hàng (Sub total): 1.080.000
+
+Thuế suất GTGT (VAT rate): 8% Tiền thuế GTGT (VAT amount): 86.400
+
+Tổng cộng tiền thanh toán (Total payment): 1.166.400
+
+Số tiền viết bằng chữ (Amount in words): Một triệu một trăm sáu mươi sáu nghìn bốn trăm đồng.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Signature Valid
+
+Ký bởi: CÔNG TY TNHH TƯ VẤN SET UP
+& NHƯỢNG QUYỀN KBT
+Ký ngày: 14-09-2025
+
+Mã của cơ quan thuế (Tax authority code): 007FE17CCD14954483AA422153C94AA766
+Trang tra cứu : http://0109992874hd.easyinvoice.com.vn Mã tra cứu : UXJAPR2YY
+
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn)
+
+Đơn vị cung cấp giải pháp: Công ty cổ phần đầu tư công nghệ và thương mại SOFTDREAMS, MST: 0105987432, Http://easyinvoice.vn/

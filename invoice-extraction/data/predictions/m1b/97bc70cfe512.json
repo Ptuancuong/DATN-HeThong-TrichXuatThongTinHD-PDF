@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C23TAA",
+  "number": "5873",
+  "issue_date": "2023-12-19",
+  "tax_authority_code": "00A550FAF20D754048B9BA6DA6DEE39C12",
+  "seller_name": "CÔNG TY TNHH DỊCH VỤ NHÀ HÀNG VUA CHẢ CÁ",
+  "seller_tax_code": "0107270640",
+  "seller_address": "Số 48 Nguyễn Thị Định, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 1069000.0,
+  "total_tax": 85520.0,
+  "total_discount": null,
+  "total_payment": 1154520.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1069000.0,
+      "tax_amount": 85520.0
+    }
+  ],
+  "items": []
+}

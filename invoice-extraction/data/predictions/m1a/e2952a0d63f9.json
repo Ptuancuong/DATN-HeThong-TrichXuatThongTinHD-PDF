@@ -1,0 +1,173 @@
+{
+  "template_code": "1",
+  "series": "C25MNA",
+  "number": "00000086",
+  "issue_date": "2025-01-05",
+  "tax_authority_code": "M1-25-RRAJL-00000001576",
+  "seller_name": "CÔNG TY CỔ PHẦN ẨM THỰC MẶT TRỜI VÀNG",
+  "seller_tax_code": "0108951120",
+  "seller_address": "Số 1 đường 4, KTT F361, ngõ 32 Phố An Dương, Phường Yên Phụ, Quận Tây Hồ, Thành phố Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 1586000.0,
+  "total_tax": 126880.0,
+  "total_discount": null,
+  "total_payment": 1712880.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "0%",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1586000.0,
+      "tax_amount": 126880.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Sò điệp nửa mảnh có trứng (3 con)",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 199000.0,
+      "amount": 199000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Nước ngọt Coca-cola 320ml",
+      "unit": "KAN",
+      "quantity": 1.0,
+      "unit_price": 29000.0,
+      "amount": 29000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Lẩu Uyên Ương (phụ thu/bàn)",
+      "unit": "Nồi",
+      "quantity": 1.0,
+      "unit_price": 149000.0,
+      "amount": 149000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Nước ép dưa hấu nguyên chất",
+      "unit": "Cốc/ ly",
+      "quantity": 1.0,
+      "unit_price": 65000.0,
+      "amount": 65000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Lẩu Trường Xuân",
+      "unit": null,
+      "quantity": 2.0,
+      "unit_price": 119000.0,
+      "amount": 238000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Vé buffet tráng miệng TE 29k",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 29000.0,
+      "amount": 29000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Rau mầm muống_ALC",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 89000.0,
+      "amount": 89000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Vé buffet tráng miệng 39k",
+      "unit": null,
+      "quantity": 2.0,
+      "unit_price": 39000.0,
+      "amount": 78000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Mì Udon",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 49000.0,
+      "amount": 49000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Nấm linh chi nâu",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 55000.0,
+      "amount": 55000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "Ba chỉ bò Mỹ (S)",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 179000.0,
+      "amount": 179000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "Lõi vai bò Mỹ (S)",
+      "unit": null,
+      "quantity": 2.0,
+      "unit_price": 189000.0,
+      "amount": 378000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "Ngô bao tử Giải pháp Hóa đơn Điện tử được Hóa đơn Điện tử (HĐĐT)",
+      "unit": "cung cấp bởi được tra cứu trực",
+      "quantity": 1.0,
+      "unit_price": 49000.0,
+      "amount": 49.0000101360697,
+      "tax_rate": "8%"
+    }
+  ]
+}

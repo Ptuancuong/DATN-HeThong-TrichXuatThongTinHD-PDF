@@ -1,0 +1,58 @@
+{
+  "template_code": "1",
+  "series": "K23TAA",
+  "number": "52109",
+  "issue_date": "2023-01-27",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY CỔ PHẦN MEDIAMART VIỆT NAM",
+  "seller_tax_code": "0102516308",
+  "seller_address": "Số 29F Hai Bà Trưng, Phường Tràng Tiền, Quận Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1081818.0,
+  "total_tax": 108182.0,
+  "total_discount": null,
+  "total_payment": 1190000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 1081818.0,
+      "tax_amount": 108182.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Quạt sưởi CERAMIC ROLER RC-2119R",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 1081818.0,
+      "amount": 1081818.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 3,
+      "name": "Tặng bộ PMH (evoucher) trị giá đến 3 triệu",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 3,
+      "name": "Tặng ưu đãi 5% mua sản phẩm cùng thương hiệu (có giá trị sử dụng trong 24h)",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

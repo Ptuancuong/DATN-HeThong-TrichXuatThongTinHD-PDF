@@ -1,0 +1,79 @@
+CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NHÁNH MIỀN BẮC
+Tầng 6, Tòa nhà Toyota, 315 Trường Chinh, Phường Phương Liệt, Thành phố Hà Nội, Việt Nam Ký hiệu (Serial): 1C26MGG
+Mã số thuế(Tax code): 0 1 0 2 7 2 1 1 9 1 - 0 6 8 Số(No.): 31677
+
+Điện thoại (Tel): 19006622 Fax: Số bill (Bill No.): 31
+
+Website : https://ggg.com.vn/ Mã tham chiếu (Reference code): 10GG4221.03012026.158930.31
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+Ngày(Date) 03 tháng(month) 01 năm(year) 2026
+
+(BẢN THỂ HIỆN CỦA HÓA ĐƠN ĐIỆN TỬ TỪ MÁY TÍNH TIỀN)
+(EINVOICE DISPLAY VERSION)
+Mã cơ quan Thuế: M1-26-9RURF-00000031684
+
+Địa điểm bán hàng (Restaurant): Gogi House Vinhome Ocean Park (0491) Địa chỉ(Add): L4-30 TTTM Vincom Megamall Ocean Park, Xã Gia Lâm,
+Thành phố Hà Nội, Việt Nam
+Họ tên người mua hàng (Buyer) :
+Tên đơn vị(Company): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, thành phố Hà Nội, Việt Nam
+Mã số thuế(Tax code): 0102775246 Mã đơn vị QHNS (Budgetary unit code) :
+Căn cước công dân (Citizen identity number): Hình thức thanh toán (Payment method): TM/CK
+
+Thông tin đơn hàng (Order Information):
+Địa chỉ(Add):
+Người nhận hàng (Receiver): Số điện thoại (Tel):
+
+Tiền
+Thuế Thành tiền
+Đơn vị Tổng tiền Chiết Giá trước thuế
+STT Tên hàng hóa, dịch vụ Số lượng Đơn giá suất sau thuế
+tính hàng khấu thuế GTGT GTGT
+(No.) (Description) (Quantity) (Unit price) (Vat (Amount with
+(Unit) (Total) (Discount) (Amount) (Vat
+rate%) Vat) amount) www.einvoice.vn)
+-
+10 = 8 x
+1 2 3 4 5 6 = 4 x 5 7 8 = 6 - 7 9 11 = 8 + 10
+9
+
+1 Dẻ sườn Hoàng đế và Dẻ sườn xốt Galbi Suất 1 549.000 549.000 549.000 8% 43.920 592.920 0101300842
+2 Nấm nướng Đĩa 1 29.000 29.000 29.000 8% 2.320 31.320
+3 Coca Cola Lon 320ml Lon 1 29.000 29.000 29.000 10% 2.900 31.900 MST:
+4 Nước Ép Dưa Hấu Ly/cốc 1 49.000 49.000 49.000 8% 3.920 52.920 -
+Sơn
+5 Cơm bát đá nóng Suất 1 109.000 109.000 109.000 8% 8.720 117.720
+6 Combo Dẻ sườn bò và Má heo Suất 1 439.000 439.000 439.000 8% 35.120 474.120 Thái
+nghệ
+TỔNG CỘNG (GRAND TOTAL) 1.204.000 1.204.000 96.900 1.300.900 công
+Trị giá chưa thuế Tổng tiền gồm thuế
+Tổng tiền hàng Chiết khấu Tiền thuế GTGT
+Giá trị theo mức thuế GTGT Thuế suất GTGT GTGT triển
+(Total) (Discount) (VAT Amount)
+(Amount before VAT) (Amount including VAT) Phát
+Tổng tiền không kê khai thuế(Amount without VAT)
+Tổng tiền không chịu thuế(Amount non-taxable) x TNHH
+Tổng tiền chịu thuế suất 0% (Amount at 0% VAT) 0% ty
+Tổng tiền chịu thuế suất 5% (Amount at 5% VAT) 5% Công
+Tổng tiền chịu thuế suất 10% (Amount at 10% VAT) 10% 29.000 29.000 2.900 31.900
+
+Tổng tiền chịu thuế suất khác (Amount at x% VAT) 8% 1.175.000 1.175.000 94.000 1.269.000 EInvoice,
+Tổng cộng tiền thanh toán (Total amount) 1.204.000 1.204.000 96.900 1.300.900
+mềmSố tiền viết bằng chữ(Amount in words): Một triệu ba trăm nghìn chín trăm đồng
+phần
+Người mua hàng (Buyer) Đơn vị bán hàng (Seller) bởi
+(Xuất
+
+Signature Valid
+
+Ký bởi: CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NHÁNH
+
+MIỀN BẮC
+
+Ký ngày: 03/01/2026
+
+Mã nhận hóa đơn (Code for checking): IP7ULR099 tra cứu tại (Tracking): http://vat.ggg.com.vn/
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn / Need to check, compare when making, delivering, receiving invoices)
+Trang 1/1

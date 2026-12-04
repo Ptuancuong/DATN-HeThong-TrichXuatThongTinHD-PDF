@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "HT/22E",
+  "number": "0004608",
+  "issue_date": "2022-05-02",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY TNHH HỒ TIÊN",
+  "seller_tax_code": "4200619637",
+  "seller_address": "Đường Phạm Văn Đồng, tổ 14, Phường Vĩnh Hoà, Thành phố Nha Trang, Tỉnh Khánh Hòa, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, phường Đồng Tâm, quận Hai Bà Trưng, Hà Nội",
+  "payment_method": "TM, CK",
+  "currency": "VND",
+  "total_before_tax": 12200000.0,
+  "total_tax": 1024800.0,
+  "total_discount": null,
+  "total_payment": 13834804.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 12200000.0,
+      "tax_amount": 1024800.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Room Charge/Tien Phong",
+      "unit": "6.917.402",
+      "quantity": null,
+      "unit_price": null,
+      "amount": 6917402.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Room Charge/Tien Phong",
+      "unit": "6.917.402",
+      "quantity": null,
+      "unit_price": null,
+      "amount": 6917402.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

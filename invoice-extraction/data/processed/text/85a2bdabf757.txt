@@ -1,0 +1,71 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+Ký hiệu (Serial): 1C26MHD
+(VAT INVOICE)
+Ngày (Date) 25 tháng (month) 09 năm (year) 2026 Số (No.): 58078891
+MCQT: M1-26-B4LU1-00158678185
+
+Tên đơn vị bán hàng (Company's Name): CÔNG TY CỔ PHẦN DI CHUYỂN XANH VÀ THÔNG MINH GSM
+
+Mã số thuế (Tax code): 0110269067
+
+Địa chỉ (Address): Tòa Văn phòng Symphony, Đường Chu Huy Mân, Khu đô thị Vinhomes Riverside, Phường Phúc
+Lợi, Thành phố Hà Nội, Việt Nam
+
+Số điện thoại (Phone): 19002097
+
+Họ tên người mua hàng (Customer's name):
+
+Tên đơn vị mua hàng (CusName): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế (Tax code): 0102775246 Mã quan hệ ngân sách (BudRelCode):
+
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, TP Hà Nội, Việt Nam
+
+Số tài khoản (Account no.): Ngân hàng (BankName):
+
+Hình thức thanh toán(Payment method): CK/TM
+
+Thuế suất Tiền thuế STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền Thành tiền sau thuế
+GTGT GTGT (No.) (Description) (Unit price) (Quantity) (Unit price) (Total) (Amount)
+(VAT rate) (VAT amount)
+Cước phí vận chuyển mã
+1 Chuyến 1 86.167 86.167 8% 6.893 93.060 01M3C1TTSJA6702C75FCRW0TH4
+Chiết khấu thương mại/ giảm giá mã 2 Chuyến 1 4.630 4.630 8% 370 5.000
+01M3C1TTSJA6702C75FCRW0TH4
+Phí nền tảng mã 3 Chuyến 1 5.500 5.500 8% 440 5.940
+01M3C1TTSJA6702C75FCRW0TH4
+
+Tổng cộng tiền thanh toán (Grand total): 87.037 6.963 94.000
+
+Số tiền viết bằng chữ (Amount in words): Chín mươi tư nghìn đồng chẵn
+
+Biển kiểm soát phương tiện (License plate): 29E-607.84
+
+Điểm đi (Pick-up): Đảo Xanh Café, 84 Đường Đại La, Đồng Tâm, Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Điểm đến (Drop-off): Đảo Xanh Café, 84 Đường Đại La, Đồng Tâm, Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Tên hàng hóa (Goods):
+
+Tên người gửi hàng (Sender’s name):
+
+Địa chỉ người gửi hàng (Shipping address):
+
+MST/ Mã định danh người gửi hàng (Sender's Tax code/ ID):
+
+Điểm VPoint tích lũy (Cumulated VPoint): 1 Số tiền tích lũy quy đổi (Accumulated amount converted): 1.000
+
+Điểm VPoint tiêu (Consumption VPoint): Số tiền tiêu quy đổi (Converted spending amount):
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ, tên) (Ký, ghi rõ họ, tên)
+
+(Mẫu) Signature Valid
+
+Ký bởi: CÔNG TY CỔ PHẦN DI CHUYỂN XANH VÀ
+THÔNG MINH GSM
+Ký ngày: 25 / 09 / 2026
+
+(Tra cứu hóa đơn điện tử tại: https://gsm-einvoice.hilo.com.vn/, mã tra cứu: 01M3C3JHK08DCW3QQTYMXB7D54)
+Trang 1/1

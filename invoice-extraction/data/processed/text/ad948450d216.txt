@@ -1,0 +1,39 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu: 1C24TAT Số: 845 Bản thể hiện của hóa đơn điện tử
+Ngày 03 tháng 03 năm 2024
+Đơn vị bán hàng: CÔNG TY TNHH TASTY9
+Mã số thuế: 0110489231
+Địa chỉ: Số 40 Triệu Việt Vương, Phường Nguyễn Du, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Điện thoại: 0375890197
+Số tài khoản: Ngân hàng:
+Họ tên người mua hàng:
+Tên đơn vị: CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế: 0102775246
+Địa chỉ: Số 18 ngách 41/82 Vọng - Phường Đồng Tâm - Quận Hai Bà Trưng - Hà Nội.
+Số tài khoản: Ngân hàng:
+Hình thức thanh toán: TM/CK Ghi chú:
+Đơn Số Thuế Thành tiềnSTT Tên hàng hóa, dịch vụ Đơn giá Thành tiền Tiền thuế vị tính lượng suất sau thuế
+1 2 3 4 5 6 = 4 x 5 7 8 = 6 x 7 9 = 6 + 8
+1 Buffet 399k Suất 2 399.000 798.000 8% 63.840 861.840
+2 Buffet TE 399k Suất 1 199.000 199.000 8% 15.920 214.920
+3 Beer Đào Hoa Cốc 1 99.000 99.000 10% 9.900 108.900
+4 Nước Quýt Cốc 1 55.000 55.000 8% 4.400 59.400
+
+Cộng tiền hàng hóa, dịch vụ: 1.151.000 94.060
+1.245.060
+Tổng cộng tiền thanh toán:
+Số tiền viết bằng chữ: Một triệu hai trăm bốn mươi lăm nghìn không trăm sáu mươi đồng
+Tổng tiền không chịu thuế:
+Tổng tiền chịu thuế 0%:
+Tổng tiền chịu thuế 5%: Tổng tiền thuế GTGT 5%:
+Tổng tiền chịu thuế 8%: 1.052.000 Tổng tiền thuế GTGT 8%: 84.160
+Tổng tiền chịu thuế 10%: 99.000 Tổng tiền thuế GTGT 10%: 9.900
+
+Người mua hàng Người bán hàng
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+
+Ký bởi CÔNG TY TNHH TASTY9
+Ký ngày 03/03/2024
+
+Mã của cơ quan thuế: 0063402D0232FD4835B8282FA2A8A8D425
+Đơn vị cung cấp dịch vụ Hóa đơn điện tử: Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel), MST: 0100109106
+Tra cứu hóa đơn điện tử tại Website: https://vinvoice.viettel.vn/utilities/invoice-search . Mã số bí mật: CJQLL35JGW19UV8

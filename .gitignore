@@ -1,0 +1,30 @@
+# Repo PRIVATE: có cả dữ liệu hóa đơn thật. KHÔNG chuyển sang public.
+
+# Gói Kaggle quá lớn (>100MB), tạo lại bằng: python -m src.cloud_bundle pack
+invoice-extraction/data/cloud/
+
+# Môi trường, cache
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Cấu hình cục bộ của Claude Code
+.claude/settings.local.json
+
+# File tạm của Office
+~$*
+
+# File người dùng tải lên ứng dụng demo (app/demo.py) — bộ nhớ tạm khi chạy, không phải dữ liệu đồ án
+invoice-extraction/data/uploads/
+
+# Ghi chú làm việc nội bộ (giữ trên máy, không đưa lên repo)
+PROGRESS.md
+CLAUDE.md
+.claude/
+*.log
+
+# Gói kết quả Kaggle thô (đã giải nén vào data/predictions, reports) và log chạy
+invoice-extraction/notebooks/*.zip
+invoice-extraction/reports/kaggle_run_log_gd2.txt

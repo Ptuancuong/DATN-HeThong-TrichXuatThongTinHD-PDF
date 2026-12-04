@@ -1,0 +1,103 @@
+{
+  "template_code": "1",
+  "series": "C26MTM",
+  "number": "2423",
+  "issue_date": "2026-04-03",
+  "tax_authority_code": "M1-26-RCYGE-04003087018",
+  "seller_name": "CÔNG TY TNHH NEWCO 2",
+  "seller_tax_code": "0319149043",
+  "seller_address": "15B/8, đường Lê Thánh Tôn, Phường Sài Gòn, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, phường bạch mai, hà nội www.einvoice.vn",
+  "payment_method": "TM/CK -",
+  "currency": "VND",
+  "total_before_tax": 456060.0,
+  "total_tax": 36940.0,
+  "total_discount": null,
+  "total_payment": 493000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 34667.0,
+      "tax_amount": 2773.36
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 2273.0,
+      "tax_amount": 227.3
+    },
+    {
+      "tax_rate": "KCT",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "KKKNT",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dịch vụ ăn uống",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 23148.15,
+      "amount": 23148.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Chai Coca-Cola 390ml",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 22727.27,
+      "amount": 22727.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Mỳ Ý Hải Sản Xốt Pesto Mới",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 100925.93,
+      "amount": 100926.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Mỳ Ý Thịt Heo Xông Khói Xốt Kem Mới",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 100925.93,
+      "amount": 100926.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 2,
+      "name": "Pizza Ngập Vị Phô Mai Hảo Hạng 9\"",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 2,
+      "name": "Pizza Hải Sản Xốt Mayonnaise Mới 9' Đế Vừa",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 208333.33,
+      "amount": 208333.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

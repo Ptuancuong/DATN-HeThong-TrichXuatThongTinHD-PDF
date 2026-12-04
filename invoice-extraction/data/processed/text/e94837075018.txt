@@ -1,0 +1,53 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+Ký hiệu (Form):(Serial): 1C22TLT VAT INVOICE
+Bản thể hiện của hóa đơn điện tử Số (No): 00002253
+(E-Invoice viewer)
+
+Ngày (Date) 07 tháng (month) 11 năm (year) 2022
+Mã CQT (Code): 0072AF8CA6A7C24344B0E929CED0B491A1
+
+Đơn vị bán hàng (Company name): CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ XUẤT NHẬP KHẨU
+ĐẠI PHÚC LỘC THỌ
+Mã số thuế (Tax code): 0315235453
+Địa chỉ (Address): X12G Hương Giang, Phường 15, Quận 10, Thành phố Hồ Chí Minh, Việt Nam
+Điện thoại (Tel): (028) 3970 8632
+Số tài khoản (Bank account):
+Họ tên người mua hàng (Buyer):
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (Tax code): 0102775246
+Địa chỉ (Address): Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Chuyển khoản Số tài khoản (Bank account):
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền (No) (Name of goods and services) (Unit) (Quantity) (Unit price) (Amount) 0101243150
+
+1 2 3 4 5 6=4x5 MST:
+
+- 1 Bình giữ nhiệt lưỡng tính Tiger MCZ-A060 Cái 1,00 629.630,00 629.630
+(www.misa.com.vn)
+MISA
+phần
+Cổ
+ty
+Công
+
+-
+MeInvoice.vn
+Cộng tiền hàng (VAT Amount): 629.630 mềm
+Thuế suất GTGT (VAT rate): 8 % Tiền thuế GTGT (VAT amount): 50.370
+phần
+Tổng tiền thanh toán(Total amount): 680.000
+bởi
+Số tiền viết bằng chữ (Total amount in words): Sáu trăm tám mươi nghìn đồng chẵn.
+hành
+Người mua hàng (Buyer) Người bán hàng (Seller) Phát
+(Ký, ghi rõ họ, tên) (Ký, ghi rõ họ, tên)
+(Signature, full name) (Signature, full name)
+
+Ký bởi: CÔNG TY TNHH THƯƠNG MẠI
+DỊCH VỤ XUẤT NHẬP KHẨU
+ĐẠI PHÚC LỘC THỌ
+Ký ngày:07/11/2022
+(Cần kiểm tra, đối chiếu trước khi lập, giao, nhận hóa đơn)
+
+Mã tra cứu hóa đơn (Invoice code): R8IXH0LJJM5
+Tra cứu tại Website (Search on Website): https://www.meinvoice.vn/tra-cuu/

@@ -1,0 +1,12 @@
+model,vram_gb,size_gb
+qwen3:4b-instruct-2507-q4_K_M,3.88,3.88
+gemma3:4b,3.04,3.04
+llama3.2:3b,3.12,3.12
+phi4-mini:latest,3.73,3.73
+qwen2.5:3b,2.41,2.41
+gemma3:4b,3.05,3.05
+qwen3:4b-instruct-2507-q4_K_M,3.88,3.88
+qwen3:4b-instruct-2507-q4_K_M,3.88,3.88
+qwen3:4b-instruct-2507-q4_K_M,3.88,3.88
+qwen3:4b-instruct-2507-q4_K_M,4.49,4.49
+qwen3:4b-instruct-2507-q8_0,5.66,5.66

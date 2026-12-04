@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C25MGG",
+  "number": "00000247",
+  "issue_date": "2025-06-21",
+  "tax_authority_code": "M1-25-JY3BL-00000000247",
+  "seller_name": "CÔNG TY TNHH ĐẦU TƯ TRƯƠNG GIA GROUP",
+  "seller_tax_code": "0110391349",
+  "seller_address": "Số 20 đường Nguyễn Hữu Huân, Phường Lý Thái Tổ, Quận Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 560000.0,
+  "total_tax": 45400.0,
+  "total_discount": null,
+  "total_payment": 605400.0,
+  "tax_breakdown": [],
+  "items": []
+}

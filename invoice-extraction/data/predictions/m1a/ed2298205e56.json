@@ -1,0 +1,252 @@
+{
+  "template_code": "1",
+  "series": "C26MLT",
+  "number": "434613",
+  "issue_date": "2026-09-26",
+  "tax_authority_code": "M1-26-EYKQA-00006199981",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "222 đường Trần Duy Hưng, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1063134.0,
+  "total_tax": 81926.0,
+  "total_discount": null,
+  "total_payment": 1145060.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "MI GAU DO GA SOI PHO HANH PHI 63G",
+      "unit": "Gói",
+      "quantity": 2.0,
+      "unit_price": 3148.15,
+      "amount": null,
+      "tax_rate": "6.2968%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "LO5 MI CO VI HUONG GOIGIAY 60G",
+      "unit": "Lô",
+      "quantity": 1.0,
+      "unit_price": 14629.63,
+      "amount": null,
+      "tax_rate": "14.6308%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "MI TOM GIAY VI HUONG 60GR",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 2777.78,
+      "amount": null,
+      "tax_rate": "2.7788%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "RAU CAU TITSI TRAI CAY H.HOP TUI LUOI 800G",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 41666.67,
+      "amount": null,
+      "tax_rate": "41.6678%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "BCDR T.EM COLGATE 5-9Y",
+      "unit": "Cái",
+      "quantity": 2.0,
+      "unit_price": 40833.33,
+      "amount": null,
+      "tax_rate": "81.6678%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "B.QUY SOCOLA PHOMAI FRANZZI 115G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 38240.74,
+      "amount": null,
+      "tax_rate": "38.2418%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "KDR ORALCLEAN TOM& JERRY TITTI FRUTTI 75ML",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 55092.59,
+      "amount": null,
+      "tax_rate": "55.0938%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "LO2 KDR CLOSEUP SPARKLNG SMILE 100G +",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 73148.15,
+      "amount": null,
+      "tax_rate": "73.1488%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "DX LOREAL PARIS HA SUON MUOT 375ML",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 180555.56,
+      "amount": null,
+      "tax_rate": "180.557%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "SNACK POCA MUC LAN MUOI OT 60G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 9166.67,
+      "amount": null,
+      "tax_rate": "9.1678%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "SUA BICH CGHL SOCOLA 180ML",
+      "unit": "Bịch",
+      "quantity": 10.0,
+      "unit_price": 5092.59,
+      "amount": null,
+      "tax_rate": "50.9268%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "SUA BICH VNM DAU 220ML",
+      "unit": "Bịch",
+      "quantity": 1.0,
+      "unit_price": 7407.41,
+      "amount": null,
+      "tax_rate": "7.4078%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "KEO DEO CHUPA CHUPS SOUR H.TCAY VANI 30G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 11018.52,
+      "amount": null,
+      "tax_rate": "11.0198%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "SUA DAC NSPN XANH HG 380G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 17777.78,
+      "amount": null,
+      "tax_rate": "17.7788%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "BANH OREO VIET QUAT 105G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 11944.44,
+      "amount": null,
+      "tax_rate": "11.9448%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "FF BUOI HONG DA XANH TUI LUOI",
+      "unit": "Kg",
+      "quantity": 2.428,
+      "unit_price": 42857.14,
+      "amount": null,
+      "tax_rate": "104.058%"
+    },
+    {
+      "line_no": 18,
+      "kind": 1,
+      "name": "SCU MEN SONG YAKULT DAO 65ML*5",
+      "unit": "Gói",
+      "quantity": 2.0,
+      "unit_price": 24074.07,
+      "amount": null,
+      "tax_rate": "48.1488%"
+    },
+    {
+      "line_no": 19,
+      "kind": 1,
+      "name": "DG LOREAL PARIS HA SUON MUOT 400ML",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 142129.63,
+      "amount": null,
+      "tax_rate": "142.131%"
+    },
+    {
+      "line_no": 20,
+      "kind": 1,
+      "name": "SUA BICH VNM CD 220ML",
+      "unit": "Bịch",
+      "quantity": 4.0,
+      "unit_price": 7407.41,
+      "amount": null,
+      "tax_rate": "29.6308%"
+    },
+    {
+      "line_no": 21,
+      "kind": 1,
+      "name": "MI KIM CHI HAN QUOC KRF 100GR",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 11203.7,
+      "amount": null,
+      "tax_rate": "11.2048%"
+    },
+    {
+      "line_no": 22,
+      "kind": 1,
+      "name": "XX VIEN HK DUC VIET 450G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 75925.93,
+      "amount": null,
+      "tax_rate": "75.9268%"
+    },
+    {
+      "line_no": 23,
+      "kind": 1,
+      "name": "SCU FRISTI CAM SUA 180ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 24351.85,
+      "amount": null,
+      "tax_rate": "24.3528%"
+    },
+    {
+      "line_no": 24,
+      "kind": 1,
+      "name": "MI HAO HAO TOM CHUA CAY 75GR/ VERMICELLE Theo phiếu thanh toán (ticket) số 003311778 ngày 26/09/2026",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 3888.89,
+      "amount": null,
+      "tax_rate": "3.8898%"
+    }
+  ]
+}

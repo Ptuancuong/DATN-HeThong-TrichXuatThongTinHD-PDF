@@ -1,0 +1,120 @@
+CÔNG TY TNHH MÁY TÍNH NGUYỄN CÔNG
+
+Mã số thuế(Tax code): 0107568451
+
+Địa chỉ(Address): Số 17 phố Hà Kế Tấn, Phường Phương Liệt, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam
+
+Website: https://nguyencongpc.vn
+
+Email: ketoan@nguyencongpc.vn
+
+Số tài khoản (Bank account): 1023754518- Ngân hàng TMCP Ngoại thương Việt Nam - CN Hội Sở
+
+Số tài khoản (Bank account): 0991112129999 - Ngân hàng TMCP Quân Đội (MB Bank) - Chi nhánh Thăng Long
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C24TYY
+(VAT INVOICE) Số(No.): 00003862
+
+Ngày (Date) 30 tháng (month) 03 năm (year) 2024
+
+Mã CQT cấp (Code's Tax Office): 001292F08F45B84AB888C8B9A16AC05EA4
+
+Họ tên người mua hàng (Buyer):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế(Tax code): 0102775246
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt
+
+Nam
+
+Hình thức thanh toán (Payment Method): TM/CK Số tài khoản (Bank account):
+
+Đồng tiền thanh toán (Payment Currency): VND
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+(No) (Name of goods and services) (Unit) (Quantity) (Unit price) (Amount)
+
+Ổ cứng MSI 500GB SPATIUM M450 PCIe 4.0
+1 Chiếc 1,00 827.272,72 827.273
+NVMe M.2
+
+Bộ nhớ trong Corsair DDR5,5600MHz 32GB 2x16GB
+2 DIMM,Vengeance LPX Black Heatspreader,C36, Chiếc 1,00 6.354.545,45 6.354.545
+1.25V/CMK32GX5M3B5600C36
+
+Bộ nhớ trong Corsair DDR5,5600MHz 32GB 2x16GB
+DIMM,VENGEANCE RGB DDR5 Black
+3 Chiếc 4,00 2.600.000,00 10.400.000
+Heatspreader,RGB
+LED,1.25V/CMH32GX5M2B5600C40K
+
+Cộng tiền hàng (Total amount excl. VAT): 17.581.818
+
+Thuế suất GTGT (VAT rate): 10% Tiền thuế GTGT (VAT amount): 1.758.182
+
+Tổng tiền thanh toán (Total amount): 19.340.000
+
+Số tiền viết bằng chữ(Total amount in words): Mười chín triệu ba trăm bốn mươi nghìn đồng chẵn.
+
+1/2tiep theo trang truoc - trang 2/2
+
+CÔNG TY TNHH MÁY TÍNH NGUYỄN CÔNG
+
+Mã số thuế(Tax code): 0107568451
+
+Địa chỉ(Address): Số 17 phố Hà Kế Tấn, Phường Phương Liệt, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam
+
+Website: https://nguyencongpc.vn
+
+Email: ketoan@nguyencongpc.vn
+
+Số tài khoản (Bank account): 1023754518- Ngân hàng TMCP Ngoại thương Việt Nam - CN Hội Sở
+
+Số tài khoản (Bank account): 0991112129999 - Ngân hàng TMCP Quân Đội (MB Bank) - Chi nhánh Thăng Long
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C24TYY
+(VAT INVOICE) Số(No.): 00003862
+
+Ngày (Date) 30 tháng (month) 03 năm (year) 2024
+
+Mã CQT cấp (Code's Tax Office): 001292F08F45B84AB888C8B9A16AC05EA4
+
+Họ tên người mua hàng (Buyer):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế(Tax code): 0102775246
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt
+
+Nam
+
+Hình thức thanh toán (Payment Method): TM/CK Số tài khoản (Bank account):
+
+Đồng tiền thanh toán (Payment Currency): VND
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Chữ ký số (nếu có)) (Chữ ký điện tử, Chữ ký số)
+
+(Digital signature (if any)) (E-signature, Digital signature)
+
+Signature Valid
+
+Ký bởi (Signed By): CÔNG TY TNHH
+
+MÁY TÍNH NGUYỄN
+
+CÔNG
+
+Ký ngày (Signing Date): 30/03/2024
+
+Tra cứu tại Website (Search in website): https://www.meinvoice.vn/tra-cuu - Mã tra cứu hóa đơn (Invoice code): 3EC5C55R9QBW
+
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn) (You need to check invoice when issuing, delivering and receiving)
+
+Phát hành bởi phần mềm MISA meInvoice - Công ty Cổ phần MISA (www.misa.com.vn) - MST 0101243150
+
+2/2

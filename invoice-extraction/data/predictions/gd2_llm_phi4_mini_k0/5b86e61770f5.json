@@ -1,0 +1,63 @@
+{
+  "template_code": "1C25MTM",
+  "series": "C25MTM",
+  "number": "19631",
+  "issue_date": "2025-10-09",
+  "tax_authority_code": "M1-25-RUWIA-04009072651",
+  "seller_name": "Công ty TNHH Dịch Vụ Thực Phẩm Và Giải Khát Việt Nam",
+  "seller_tax_code": null,
+  "seller_address": "Tầng 2, tòa nhà Corner Stone, 16 Phan Chu Trinh, Phường Cửa Nam, TP Hà Nội, Việt Nam",
+  "buyer_name": "Số CCCD",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Bạch Mai, Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 391667.0,
+  "total_tax": 31333.0,
+  "total_discount": null,
+  "total_payment": 423000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 72651.0,
+      "tax_amount": 5850.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 72651.0,
+      "tax_amount": 7265.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Pizza Hải Sản Xốt Mayonnaise Mới 9' Đế Vừa Phần 1",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 18981.481,
+      "amount": 18981.481,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Mỳ Ý Thịt Heo Xông Khói Xốt Kem Mới Phần 1",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 10092.593,
+      "amount": 10092.593,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Mỳ Ý Hải Sản Xốt Pesto Mới Phần 1",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 10092.593,
+      "amount": 10092.593,
+      "tax_rate": "8%"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [],
+  "notes": "ĐVT 'Sản phẩm' bị ngắt dòng — đã ghép. Ô số tiền chiết khấu để trống.",
+  "reviewed": false,
+  "doc_id": "1a77ae43263b",
+  "created_at": "2026-11-25T16:39:42",
+  "updated_at": "2026-11-25T16:39:42",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

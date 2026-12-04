@@ -1,0 +1,58 @@
+{
+  "template_code": "1",
+  "series": "C26MMH",
+  "number": "06642039",
+  "issue_date": "2026-06-05",
+  "tax_authority_code": "M1-26-SJ4LW-01962165958",
+  "seller_name": "CHI NHÁNH CÔNG TY CỔ PHẦN DỊCH VỤ CÀ PHÊ CAO NGUYÊN",
+  "seller_tax_code": "0309965814-001",
+  "seller_address": "Tầng 1, tòa nhà Ocean Park, số 1 Đào Duy Anh, Phường Kim Liên, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 110185.0,
+  "total_tax": 8815.0,
+  "total_discount": null,
+  "total_payment": 119000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 110185.0,
+      "tax_amount": 8815.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Bánh Kem Hương Dâu",
+      "unit": "1",
+      "quantity": 41.667,
+      "unit_price": 41667.0,
+      "amount": 45000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Thêm Trân Châu Trắng",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 8333.0,
+      "amount": 9000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Trà Thanh Đào L",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 60185.0,
+      "amount": 65000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "K23THN",
+  "number": "1485955",
+  "issue_date": "2023-07-31",
+  "tax_authority_code": null,
+  "seller_name": "CỬA HÀNG ĐIỆN MÁY XANH TRƯỜNG CHINH",
+  "seller_tax_code": "0303217354-001",
+  "seller_address": "Số 88, đường Trường Chinh, Phường Phương Mai, Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "CK / TM / Cấn trừ công nợ",
+  "currency": "VND",
+  "total_before_tax": 995455.0,
+  "total_tax": 99546.0,
+  "total_discount": null,
+  "total_payment": 1095001.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 995455.0,
+      "tax_amount": 99546.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Quạt sạc Sunhouse SHD7115 (imei) (37221B11AAA332)",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 995.455,
+      "amount": 995455.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "C25MGG",
+  "number": "111176",
+  "issue_date": "2025-01-12",
+  "tax_authority_code": "M1-25-9RURF-00000111266",
+  "seller_name": "CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NHÁNH MIỀN BẮC",
+  "seller_tax_code": "0102719191-068",
+  "seller_address": "Tầng 1, Tòa nhà C7, đường Trần Huy Liệu, phường Giảng Võ, quận Ba Đình, TP.Hà Nội, VN",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1752000.0,
+  "total_tax": 140160.0,
+  "total_discount": null,
+  "total_payment": 1892160.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1752000.0,
+      "tax_amount": 140160.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Suất buffet Classic (NL) (S) Suất 4",
+      "unit": "S",
+      "quantity": 4.0,
+      "unit_price": 399000.0,
+      "amount": 1596000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Suất Buffet Coca Suất 4",
+      "unit": "S",
+      "quantity": 4.0,
+      "unit_price": 39000.0,
+      "amount": 156000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

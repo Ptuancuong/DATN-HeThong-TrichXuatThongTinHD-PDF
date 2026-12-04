@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C24MTH",
+  "number": "15811",
+  "issue_date": "2024-08-07",
+  "tax_authority_code": "M1-24-RUWIA-02907489616",
+  "seller_name": null,
+  "seller_tax_code": "0310362754-004",
+  "seller_address": "Tầng 2, Tòa nhà Corner Stone, 16 Phan Chu Trinh, Phường Phan Chu Trinh, Quận Hoàn Kiếm, TP. Hà Nội",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm - Quận Hai Bà Trưng - Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 382407.0,
+  "total_tax": 30593.0,
+  "total_discount": null,
+  "total_payment": 413000.0,
+  "tax_breakdown": [],
+  "items": []
+}

@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C25MGG",
+  "number": "3051957",
+  "issue_date": "2025-11-14",
+  "tax_authority_code": "M1-25-9RURF-00003055430",
+  "seller_name": "CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NHÁNH MIỀN BẮC",
+  "seller_tax_code": "0102721191-068",
+  "seller_address": "Tầng 1 Tòa Nhà C7, đường Trần Huy Liệu, Phường Giảng Võ, Thành Phố Hà Nội, việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1194000.0,
+  "total_tax": 95520.0,
+  "total_discount": null,
+  "total_payment": 1289520.0,
+  "tax_breakdown": [],
+  "items": []
+}

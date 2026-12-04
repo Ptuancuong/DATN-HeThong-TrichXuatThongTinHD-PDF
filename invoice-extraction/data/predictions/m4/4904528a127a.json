@@ -1,0 +1,138 @@
+{
+  "template_code": "1",
+  "series": "K24TBM",
+  "number": "3059",
+  "issue_date": "2024-08-02",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY CỔ PHẦN DU LỊCH VIỆT NAM VNTRAVEL",
+  "seller_tax_code": "0108886908",
+  "seller_address": "Tầng 11, tòa Peakview, số 36 Hoàng Cầu, Phường Ô Chợ Dừa, Quận Đống đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 5803703.0,
+  "total_tax": 464297.0,
+  "total_discount": null,
+  "total_payment": 6268000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 5803703.0,
+      "tax_amount": 464297.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "F5844533 - Mã đặt chỗ HAN-SGN Vé 1",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 1220000.0,
+      "amount": 1220000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "F5844533 - Mã đặt chỗ HAN-SGN Vé 1",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 1220000.0,
+      "amount": 1220000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 3,
+      "name": "V9PP6W - Số vé V9PP6W HAN-SGN DICHVU (Hành lý)",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 180000.0,
+      "amount": 180000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 3,
+      "name": "V9PP6W - Số vé V9PP6W HAN-SGN DICHVU (Chọn chỗ ngồi)",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 40000.0,
+      "amount": 40000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 3,
+      "name": "V9PP6W - Số vé V9PP6W HAN-SGN DICHVU (Chọn chỗ ngồi)",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 40000.0,
+      "amount": 40000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "SGN-HAN Vé 1",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 1320000.0,
+      "amount": 1320000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "SGN-HAN Vé 1",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 1320000.0,
+      "amount": 1320000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 3,
+      "name": "V9PP6W - Số vé V9PP6W SGN-HAN DICHVU (Hành lý)",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 180000.0,
+      "amount": 180000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 3,
+      "name": "V9PP6W - Số vé V9PP6W SGN-HAN DICHVU (Chọn chỗ ngồi)",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 40000.0,
+      "amount": 40000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 3,
+      "name": "V9PP6W - Số vé V9PP6W SGN-HAN DICHVU (Chọn chỗ ngồi)",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 40000.0,
+      "amount": 40000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 3,
+      "name": "Chiết khấu",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 185185.0,
+      "amount": 185185.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C23TYJ",
+  "number": "00005394",
+  "issue_date": "2023-11-26",
+  "tax_authority_code": "003A2A61DF8CA842F98AC96FAA75A050B3",
+  "seller_name": "CÔNG TY TNHH YJ VIETNAM",
+  "seller_tax_code": "0109324242",
+  "seller_address": "B2-R3-10, Tầng B2, Royal City, 72A Đường Nguyễn Trãi, Phường Thượng Đình, Quận Thanh Xuân, Thành Phố Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 983000.0,
+  "total_tax": 78640.0,
+  "total_discount": null,
+  "total_payment": 1061640.0,
+  "tax_breakdown": [],
+  "items": []
+}

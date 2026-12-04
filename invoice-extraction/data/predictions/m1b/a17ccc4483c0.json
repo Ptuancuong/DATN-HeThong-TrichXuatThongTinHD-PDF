@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MWI",
+  "number": "6827",
+  "issue_date": "2026-06-21",
+  "tax_authority_code": "M1-26-1IWCA-00000390041",
+  "seller_name": "CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN",
+  "seller_tax_code": "0107742477",
+  "seller_address": "Số 16, ngách 145/49, phố Quan Nhân, Phường Thanh Xuân, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1573000.0,
+  "total_tax": 126340.0,
+  "total_discount": null,
+  "total_payment": 1699340.0,
+  "tax_breakdown": [],
+  "items": []
+}

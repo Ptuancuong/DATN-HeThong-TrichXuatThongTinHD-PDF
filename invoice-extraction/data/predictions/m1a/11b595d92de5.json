@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "C24TYY",
+  "number": "00003936",
+  "issue_date": "2024-04-01",
+  "tax_authority_code": "004C572D19FDCC45CFAD053C6C83082D14",
+  "seller_name": "CÔNG TY TNHH MÁY TÍNH NGUYỄN CÔNG",
+  "seller_tax_code": "0107568451",
+  "seller_address": "Số 17 phố Hà Kế Tấn, Phường Phương Liệt, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 16672727.0,
+  "total_tax": 1667273.0,
+  "total_discount": null,
+  "total_payment": 18340000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 16672727.0,
+      "tax_amount": 1667273.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Màn hình của máy vi tính hiệu AOC 27\"W - CURVE MONITOR , MODEL : C27G2Z/74",
+      "unit": "Chiếc",
+      "quantity": 2.0,
+      "unit_price": 3572727.2,
+      "amount": 7145454.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "NGUỒN ASUS ROG-THOR-850P2-GAMING PLATINUM",
+      "unit": "850W Chiếc",
+      "quantity": 2.0,
+      "unit_price": 4763636.36,
+      "amount": 9527273.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

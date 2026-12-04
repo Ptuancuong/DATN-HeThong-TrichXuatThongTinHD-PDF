@@ -1,0 +1,143 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+(Bản thể hiện của hóa đơn điện tử) Ký hiệu (Serial No): 1C24MDT
+(Electronic invoice display) Số(No.): 4665
+
+Ngày (date) 11 tháng (month) 10 năm (year) 2024
+
+Mã của cơ quan thuế: M1-24-7Y7T1-00000016650
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH NAMA SUSHI LINH ANH
+
+Mã số thuế(Tax code): 0108865168
+
+Địa chỉ(Address): Số 42 Vũ Phạm Hàm, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam
+
+Điện thoại (Tel): Email: ketoan@namasushi.com.vn
+
+Fax: Website:
+
+Số tài khoản (A/C No):
+
+Họ tên người mua hàng (Buyer's fullname): .
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế(Tax code): 0102775246
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Căn cước công dân (Identity Card): Số điện thoại (Tel):
+
+Số tài khoản (A/C No): Tại (At):
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount)
+
+(1) (2) (3) (4) (5) (6) = (4) x (5)
+
+1 Salad cá hồi & quả bơ suất 1 118.000 118.000
+
+2 Cơm lươn suất 1 188.000 188.000
+
+3 Cá trắng suất 1 138.000 138.000
+
+4 Bánh lá hành suất 1 88.000 88.000
+
+5 Cơm cuộn hải sản sốt cay suất 1 108.000 108.000
+
+6 Sò đỏ bắc cực suất 1 158.000 158.000
+
+7 Cá hồi 10m suất 1 196.000 196.000
+
+8 Nước suối chai 1 15.000 15.000
+
+9 Coca lon 2 20.000 40.000
+
+10 Lá nori suất 1 15.000 15.000
+
+11 Nước dứa ép ly 1 50.000 50.000
+
+12 Cơm rang hải sản suất 1 128.000 128.000
+
+13 Cơm lươn suất 1 188.000 188.000
+
+14 Cá hồi suất 1 118.000 118.000
+
+15 Lá nori suất 1 15.000 15.000
+
+16 Lá nori suất 1 15.000 15.000
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: MBelmeYvei
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - CN TP HCM - MST: 0106026495-001 - SĐT: 0909 500 126)
+Trang 1/2HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+(Bản thể hiện của hóa đơn điện tử) Ký hiệu (Serial No): 1C24MDT
+(Electronic invoice display) Số(No.): 4665
+
+Ngày (date) 11 tháng (month) 10 năm (year) 2024
+
+Mã của cơ quan thuế: M1-24-7Y7T1-00000016650
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH NAMA SUSHI LINH ANH
+
+Mã số thuế(Tax code): 0108865168
+
+Địa chỉ(Address): Số 42 Vũ Phạm Hàm, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam
+
+Điện thoại (Tel): Email: ketoan@namasushi.com.vn
+
+Fax: Website:
+
+Số tài khoản (A/C No):
+
+Họ tên người mua hàng (Buyer's fullname): .
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế(Tax code): 0102775246
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Căn cước công dân (Identity Card): Số điện thoại (Tel):
+
+Số tài khoản (A/C No): Tại (At):
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount)
+
+(1) (2) (3) (4) (5) (6) = (4) x (5)
+
+17 Khăn lạnh chiếc 1 2.000 2.000
+
+Cộng tiền hàng (Total amount): 1.580.000
+
+Thuế suất GTGT (VAT rate): 8% Tiền thuế GTGT (VAT amount): 126.400
+
+Tổng cộng tiền thanh toán (Total payment): 1.706.400
+
+Số tiền viết bằng chữ(In words):Một triệu bảy trăm linh sáu nghìn bốn trăm đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+
+(Sign, Fullname) (Sign, Fullname)
+
+Signature valid
+
+Được ký bởi: CÔNG TY TNHH NAMA SUSHI LINH ANH
+
+Ngày ký: 11/10/2024 11:47 PM
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: MBelmeYvei
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - CN TP HCM - MST: 0106026495-001 - SĐT: 0909 500 126)
+Tiep theo trang truoc - trang 2/2

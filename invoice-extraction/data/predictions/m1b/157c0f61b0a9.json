@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "K25TVB",
+  "number": "2613655",
+  "issue_date": "2025-09-04",
+  "tax_authority_code": null,
+  "seller_name": "Tập đoàn Công nghiệp - Viễn Thông Quân đội",
+  "seller_tax_code": "0100109106",
+  "seller_address": "Lô D26 Khu đô thị mới Cầu Giấy, Phường Cầu Giấy, Thành phố Hà Nội",
+  "buyer_name": "Công Ty Tnhh Tin Học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, Ngách 41/82, Phố Vọng, Phường Bạch Mai, Tp Hà Nội",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 2100000.0,
+  "total_tax": 168000.0,
+  "total_discount": null,
+  "total_payment": 2268000.0,
+  "tax_breakdown": [],
+  "items": []
+}

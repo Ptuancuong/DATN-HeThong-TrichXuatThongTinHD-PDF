@@ -1,0 +1,76 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu : 1C23TAP
+Ngày 16 tháng 04 năm 2023 Số : 22397
+
+Đơn vị bán hàng : CÔNG TY CỔ PHẦN THƯƠNG MẠI MÁY TÍNH AN PHÁT
+
+Mã số thuế : 0108940873
+Địa chỉ : Tầng 5, Số 49 phố Thái Hà, Phường Trung Liệt, Quận Đống Đa, Thành phố Hà Nội, Việt Nam
+Điện thoại : 19000323 Email: giang@anphatpc.com.vn Website: www.anphatpc.com.vn
+Tài khoản : 0301000426596 tại Ngân hàng Vietcombank - CN Hoàn Kiếm - Hà Nội
+
+Họ tên người mua hàng :
+Tên đơn vị : CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế : 0102775246
+Địa chỉ : Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán : TM/CK Số tài khoản :
+
+Đơn vị Thành tiền Thuế GTGT Tổng tiền thanh
+STT Tên hàng hóa, dịch vụ Số lượng Đơn giá
+tính trước thuế % Tiền thuế toán
+
+1 2 3 4 5 6=4x5 7 8 9=6+8
+
+Chíp vi xử lý _INTEL_Raptor Lake_Core
+1 Chiếc 1 7.081.818 7.081.818 10% 708.182 7.790.000
+i5-13600KF 3.5Ghz (Giao PBH trên vỏ)
+Bảng mạch chính MSI PRO Z690-A
+2 Chiếc 1 5.362.727 5.362.727 10% 536.273 5.899.000
+WIFI DDR4
+Bộ nhớ trong Corsair DDR4, 3600MHz
+32GB 2x16GB DIMM, XMP 2.0,
+3 Chiếc 1 2.417.273 2.417.273 10% 241.727 2.659.000
+Vengeance RGB RS, RGB LED, 1.35V
+CMG32GX4M2D3600C18
+ổ cứng SSD Kingston 1024GB Kingston
+4 SSD KC3000 PCIe 4.0 Chiếc 1 2.136.364 2.136.364 10% 213.636 2.350.000
+(SKC3000S/1024G)
+EN0815_ Vỏ cây máy tính Xigmatek
+5 Chiếc 1 1.090.000 1.090.000 10% 109.000 1.199.000
+Aqua III
+
+Thuế
+Tổng hợp Tổng tiền chưa thuế Tổng tiền thuế Tổng tiền thanh toán
+suất
+
+Tổng tiền không chịu thuế: KCT
+
+Tổng tiền chịu thuế suất: 0%
+
+Tổng tiền chịu thuế suất: 5%
+
+Tổng tiền chịu thuế suất: 8%
+
+Tổng tiền chịu thuế suất: 10% 18.088.182 1.808.818 19.897.000
+
+Tổng tiền không tính thuế: KKKNT
+
+Tổng tiền chịu thuế suất: KHAC
+
+Tổng cộng: 18.088.182 1.808.818 19.897.000
+
+Số tiền viết bằng chữ: Mười chín triệu tám trăm chín mươi bảy nghìn đồng chẵn
+
+Người mua hàng Người bán hàng
+
+Signature Valid
+
+Ký bởi: CÔNG TY CỔ PHẦN THƯƠNG MẠI
+MÁY TÍNH AN PHÁT
+Ký ngày: 16- 04- 2023
+
+Mã của cơ quan thuế: 00AD210252DAC54B89A21B4F8E6B91DFEB
+Trang tra cứu: http://0108940873hd.easyinvoice.com.vn Mã tra cứu: y6A3a8P10726352625766690
+
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn)
+
+Đơn vị cung cấp giải pháp: Công ty cổ phần đầu tư công nghệ và thương mại SOFTDREAMS, MST: 0105987432, Http://easyinvoice.vn/

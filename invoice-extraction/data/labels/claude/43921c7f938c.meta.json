@@ -1,0 +1,16 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [
+    "tax_breakdown"
+  ],
+  "issues": [],
+  "notes": "",
+  "reviewed": false,
+  "doc_id": "43921c7f938c",
+  "created_at": "2026-11-25T16:36:01",
+  "updated_at": "2026-11-25T16:36:01",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

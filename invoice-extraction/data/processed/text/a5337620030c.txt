@@ -1,0 +1,127 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+(Bản thể hiện của hóa đơn điện tử) Ký hiệu (Serial No): 1C25MGS
+(Electronic invoice display) Số(No.): 1981
+
+Ngày (date) 26 tháng (month) 10 năm (year) 2025
+
+Mã của cơ quan thuế: M1-25-JCRFV-00000006582
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH GENT STEAK
+
+Mã số thuế(Tax code): 0110013883
+
+Địa chỉ(Address): số 79 Đường Hoàng Cầu, Phường Đống Đa, Thành phố Hà Nội, Việt Nam
+
+Điện thoại (Tel): Email: gentsteak@gmail.com
+
+Số tài khoản (A/C No):
+
+Họ tên người mua hàng (Buyer's fullname):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế(Tax code): 0102775246
+
+Căn cước công dân (Identity Card):
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Số tài khoản (A/C No): Tại (At):
+
+Thành tiền Thuế
+Thành tiền
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá chưa thuế suất Tiền thuế
+sau thuế
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount before (VAT (VAT amount)
+(VAT amount)
+VAT) rate)
+
+1 Soup Kem Nấm bát 1 39.000 39.000 8% 3.120 42.120
+
+2 Salad Cá Hồi - Sốt Chanh Leo đĩa 1 139.000 139.000 8% 11.120 150.120
+
+3 Hokubee Steak 200g suất 1 349.000 349.000 8% 27.920 376.920
+
+4 + Medium-Rare 1 0 0 8% 0 0
+
+5 + Sốt tiêu đen 1 0 0 8% 0 0
+
+6 + Khoai tây nghiền 1 0 0 8% 0 0
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: 7Ppmoccfnn
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - MST: 0106026495 - Hotline: 0901 80 16 18)
+Trang 1/2HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+(Bản thể hiện của hóa đơn điện tử) Ký hiệu (Serial No): 1C25MGS
+(Electronic invoice display) Số(No.): 1981
+
+Ngày (date) 26 tháng (month) 10 năm (year) 2025
+
+Mã của cơ quan thuế: M1-25-JCRFV-00000006582
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH GENT STEAK
+
+Mã số thuế(Tax code): 0110013883
+
+Địa chỉ(Address): số 79 Đường Hoàng Cầu, Phường Đống Đa, Thành phố Hà Nội, Việt Nam
+
+Điện thoại (Tel): Email: gentsteak@gmail.com
+
+Số tài khoản (A/C No):
+
+Họ tên người mua hàng (Buyer's fullname):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế(Tax code): 0102775246
+
+Căn cước công dân (Identity Card):
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Số tài khoản (A/C No): Tại (At):
+
+Thành tiền Thuế
+Thành tiền
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá chưa thuế suất Tiền thuế
+sau thuế
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount before (VAT (VAT amount)
+(VAT amount)
+VAT) rate)
+
+7 Nước ép táo ly 1 59.000 59.000 8% 4.720 63.720
+
+Thuế suất
+Tổng hợp Tổng tiền chưa thuế Tổng tiền thuế Giá trị thanh toán
+(VAT
+(Summary) (Amount before VAT) (VAT amount) (Total amount)
+rate)
+
+Tổng tiền chịu thuế suất (Total amount) : 8% 586.000 46.880 632.880
+
+Tổng cộng tiền thanh toán (Total payment): 586.000 46.880 632.880
+
+Tổng số tiền viết bằng chữ: Sáu trăm ba mươi hai nghìn tám trăm tám mươi đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+
+(Sign, Fullname) (Sign, Fullname)
+
+Signature valid
+
+Được ký bởi: CÔNG TY TNHH GENT STEAK
+
+Ngày ký: 26/10/2025 10:23 PM
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: 7Ppmoccfnn
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - MST: 0106026495 - Hotline: 0901 80 16 18)
+Tiep theo trang truoc - trang 2/2

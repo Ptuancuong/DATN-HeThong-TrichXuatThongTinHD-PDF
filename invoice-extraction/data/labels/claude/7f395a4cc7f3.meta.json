@@ -1,0 +1,14 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [],
+  "notes": "Có địa điểm kinh doanh TianLong 2; lấy tên/địa chỉ pháp nhân.",
+  "reviewed": false,
+  "doc_id": "7f395a4cc7f3",
+  "created_at": "2026-11-25T16:44:21",
+  "updated_at": "2026-11-25T16:44:21",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

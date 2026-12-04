@@ -1,0 +1,68 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C23TSN
+(VAT INVOICE)
+Số (No.): 341
+Ngày (date) 10 tháng (month) 04 năm (year) 2023
+
+Mã của Cơ quan thuế: 006C1E86D7A5444360AC47258918B8FC46
+
+Đơn vị bán hàng: CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI VÀ DỊCH VỤ SONG NGUYỄN
+
+Mã số thuế (Tax code): 0 1 0 7 4 1 0 4 9 6
+
+Địa chỉ (Address): Số B32, ngõ 66, Phố Dịch Vọng Hậu, Phường Dịch Vọng Hậu, Quận Cầu Giấy, Thành phố Hà Nội,
+Việt Nam
+
+Số tài khoản (Account No):
+
+Họ tên người mua hàng (Customer's name):
+
+Tên đơn vị (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế (Tax code): 0 1 0 2 7 7 5 2 4 6
+
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+
+Số tài khoản (Account No):
+
+Hình thức thanh toán (Payment method): TM/CK
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+(No.) (Descriptions) (Unit) (Quantity) (Unit Price) (Amount)
+(1) (2) (3) (4) (5) (6=4x5)
+
+1 Dẻ sườn non Phần 1 320.000 320.000
+
+2 Lõi vai bò Phần 1 280.000 280.000
+
+3 Lòng tống hợp Phần 1 165.000 165.000
+
+4 Ba chỉ heo sốt cay Phần 1 150.000 150.000
+
+5 Nấm đùi gà nướng Phần 1 50.000 50.000
+
+6 Nước ép Ồi hồng Bình 1 320.000 320.000
+
+7 Nước dưa hấu Ly 1 55.000 55.000
+
+8 Sườn non hảo hạng Phần 1 350.000 350.000
+
+9 Mỳ lạnh nước Bát 1 105.000 105.000
+
+Cộng tiền hàng (Total amount): 1.795.000
+
+Thuế suất GTGT (VAT rate): 10% Tiền thuế GTGT (VAT amount): 179.500
+
+Tổng cộng tiền thanh toán (Total payment): 1.974.500
+
+Số tiền viết bằng chữ (Amount in words): Một triệu chín trăm bảy mươi bốn nghìn năm trăm đồng.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+Signature Valid
+
+Ký bởi: CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI VÀ
+DỊCH VỤ SONG NGUYỄN
+Ký ngày: 10/04/2023
+
+(Tra cứu hóa đơn điện tử tại: vinvoice.vn, mã tra cứu: pn5P2351387264552628341)
+
+Đơn vị cung cấp giải pháp Hóa đơn điện tử: CÔNG TY CỔ PHẦN MEGABIZ VIỆT NAM, MST:0105844836

@@ -1,0 +1,107 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+Ký hiệu (Serial): C23TTT
+(VAT INVOICE)
+Số (No.): 00001235
+Ngày (day) 23 tháng (month) 03 năm (year) 2023
+
+Đơn vị bán hàng (Issued): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS - NHÀ HÀNG PIZZA 4PS
+TRÀNG TIỀN
+Mã số thuế (Tax code): 0 3 1 3 1 6 8 5 1 5 - 0 0 6
+Địa chỉ (Address): Số 43 Tràng Tiền, Phường Tràng Tiền, Quận Hoàn Kiếm,Thành Phố Hà Nội, Việt Nam
+Điện thoại (Phone number): 02836220500 Fax:
+Số tài khoản (Account No.): 1301-000-152-1501 tại Ngân hàng BIDV - CN Sở Giao Dịch 2
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị (Company's name): Công ty TNHH tin học Nhất Nam
+Mã số thuế (VAT code): 0 1 0 2 7 7 5 2 4 6
+Địa chỉ (Address): Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Mã của Cơ quan thuế: 001840C1F47F604ED588E018E33764A2C4
+
+Thành tiền trước Thuế suất Tiền thuế Thành tiền sau
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá
+thuế GTGT GTGT GTGT thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price)
+(Amount excluding VAT) (VAT rate) (VAT amount) (Amount including VAT)
+
+Dịch vụ ăn uống theo bill số
+DV
+298378 - 23/03/2023
+
+1 Coca Cola Phần 2 32.000 64.000 10% 6.400 70.400
+
+2 Thơm Phần 1 48.000 48.000 10% 4.800 52.800
+
+3 Pizza 4 loại phô mai nhà làm Phần 1 240.000 240.000 10% 24.000 264.000
+
+Phô mai Burrata kèm thịt nguội
+4 Phần 1 230.000 230.000 10% 23.000 253.000
+và trái cây nhiệt đới
+
+Mì Ý xốt kem với cua và xốt cà
+5 Phần 2 248.000 496.000 10% 49.600 545.600
+chua
+
+Salad cá hồi, bơ và phô mai
+6 Phần 1 148.000 148.000 10% 14.800 162.800
+Ricotta kèm xốt đậu nành
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: R6AS1C9IEE8HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+Ký hiệu (Serial): C23TTT
+(VAT INVOICE)
+Số (No.): 00001235
+Ngày (day) 23 tháng (month) 03 năm (year) 2023
+
+Đơn vị bán hàng (Issued): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS - NHÀ HÀNG PIZZA 4PS TRÀNG TIỀN
+Mã số thuế (Tax code): 0 3 1 3 1 6 8 5 1 5 - 0 0 6
+Địa chỉ (Address): Số 43 Tràng Tiền, Phường Tràng Tiền, Quận Hoàn Kiếm,Thành Phố Hà Nội, Việt Nam
+Điện thoại (Phone number): 02836220500 Fax:
+Số tài khoản (Account No.): 1301-000-152-1501 tại Ngân hàng BIDV - CN Sở Giao Dịch 2
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị (Company's name): Công ty TNHH tin học Nhất Nam
+Mã số thuế (VAT code): 0 1 0 2 7 7 5 2 4 6
+Địa chỉ (Address): Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Mã của Cơ quan thuế: 001840C1F47F604ED588E018E33764A2C4
+
+Thành tiền trước Thuế suất Tiền thuế Thành tiền sau
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá
+thuế GTGT GTGT GTGT thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price)
+(Amount excluding VAT) (VAT rate) (VAT amount) (Amount including VAT)
+
+Tổng hợp Thuế suất Trị giá trước thuế GTGT Tiền thuế GTGT Trị giá thanh toán
+(Summary) (VAT rate) (Amount excluding VAT) (VAT amount) (Amount including VAT)
+
+Hàng hóa không chịu thuế: 0 \ 0
+
+Hàng hóa chịu thuế: 0% 0 0 0
+
+Hàng hóa chịu thuế: 8% 0 0 0
+
+Hàng hóa chịu thuế: 10% 1.226.000 122.600 1.348.600
+
+Tổng cộng tiền thanh toán (Total of payment): 1.348.600
+
+Tổng số tiền viết bằng chữ (Amount in words): Một triệu ba trăm bốn mươi tám nghìn sáu trăm đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+(Signed digitally by)
+
+CHI NHÁNH CÔNG TY CỔ PHẦN
+PIZZA 4PS - NHÀ HÀNG PIZZA 4PS
+TRÀNG TIỀN
+Ngày: 23/03/2023
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn) [Tiep theo trang truoc - Trang 2/2]
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: R6AS1C9IEE8

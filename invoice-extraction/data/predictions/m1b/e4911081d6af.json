@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C24MAA",
+  "number": "00112276",
+  "issue_date": "2024-04-05",
+  "tax_authority_code": "M1-24-QPIK8-00000256443",
+  "seller_name": "CÔNG TY TNHH HAI DI LAO VIET NAM HOLDINGS",
+  "seller_tax_code": "0108392659",
+  "seller_address": "Tầng 3, TTTM Vincom Center, số 119 Trần Duy Hưng, Phường Trung Hòa, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, phường Đồng Tâm, quận Hai Bà Trưng, Hà Nội",
+  "payment_method": "CK/TM",
+  "currency": "VND",
+  "total_before_tax": 986000.0,
+  "total_tax": 78880.0,
+  "total_discount": null,
+  "total_payment": 1064880.0,
+  "tax_breakdown": [],
+  "items": []
+}

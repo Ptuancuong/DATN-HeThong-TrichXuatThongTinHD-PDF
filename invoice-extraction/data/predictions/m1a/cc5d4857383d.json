@@ -1,0 +1,232 @@
+{
+  "template_code": "1",
+  "series": "C25MLT",
+  "number": "452449",
+  "issue_date": "2025-09-16",
+  "tax_authority_code": "M1-25-EYKQA-00006215009",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "222 đường Trần Duy Hưng, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1084367.0,
+  "total_tax": 72777.0,
+  "total_discount": null,
+  "total_payment": 1157144.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "LO2 TAY B.CAU GIFT SIEU SACH 600ML",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 54629.63,
+      "amount": null,
+      "tax_rate": "54.6308%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "NRC SUNLIGHT THIEN NHIEN 750G",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 32870.37,
+      "amount": null,
+      "tax_rate": "32.8708%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "VIEN TAY TOILET MR.FRESH 3V",
+      "unit": "Cái",
+      "quantity": 2.0,
+      "unit_price": 45185.19,
+      "amount": null,
+      "tax_rate": "90.3708%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "L.NAO THUAN AN VIEN TIM 200G",
+      "unit": "Bịch",
+      "quantity": 1.0,
+      "unit_price": 15185.19,
+      "amount": null,
+      "tax_rate": "15.1858%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "CAFE WAKE UP 3IN1 SAI GON 24*19G BICH",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 51388.89,
+      "amount": null,
+      "tax_rate": "51.3898%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "BOT SAN DAY VAN DUC H 500GR",
+      "unit": "Hũ",
+      "quantity": 1.0,
+      "unit_price": 83796.3,
+      "amount": null,
+      "tax_rate": "83.7968%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "S BONG LAN HONGKONG 150G SAPOPO",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 34259.26,
+      "amount": null,
+      "tax_rate": "34.2598%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "MI LY HANDY HAO HAO TOM CHUA CAY 67G",
+      "unit": "Ly",
+      "quantity": 1.0,
+      "unit_price": 8796.3,
+      "amount": null,
+      "tax_rate": "8.7968%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "MI LY OMACHI XBH 69G MASAN",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 10555.56,
+      "amount": null,
+      "tax_rate": "10.5568%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "MI LY OMACHI SHNQ 70G MASAN",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 10370.37,
+      "amount": null,
+      "tax_rate": "10.3708%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "MI LY JIN TUONG DEN VI BO 65G",
+      "unit": "Ly",
+      "quantity": 1.0,
+      "unit_price": 10000.0,
+      "amount": null,
+      "tax_rate": "10.0008%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "STC VNM HERO CAM 110ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 16851.85,
+      "amount": null,
+      "tax_rate": "16.8528%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "SUA VNM 100% KD 110ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 20370.37,
+      "amount": null,
+      "tax_rate": "20.3708%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "SUA VNM 100% SOCOLA110ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 20370.37,
+      "amount": null,
+      "tax_rate": "20.3708%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "SUA KUN CACAO 110ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 15740.74,
+      "amount": null,
+      "tax_rate": "15.7418%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "SUA BICH VNM SOCOLA 220ML",
+      "unit": "Bịch",
+      "quantity": 5.0,
+      "unit_price": 6296.3,
+      "amount": null,
+      "tax_rate": "31.4818%"
+    },
+    {
+      "line_no": 18,
+      "kind": 1,
+      "name": "MI BO CAY HAN QUOC KRF 100GR",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 11296.3,
+      "amount": null,
+      "tax_rate": "11.2968%"
+    },
+    {
+      "line_no": 19,
+      "kind": 1,
+      "name": "SUA BICH VNM KD 220ML",
+      "unit": "Bịch",
+      "quantity": 6.0,
+      "unit_price": 6296.3,
+      "amount": null,
+      "tax_rate": "37.7788%"
+    },
+    {
+      "line_no": 20,
+      "kind": 1,
+      "name": "SCU MEN SONG PROBI DUA 65ML*5",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 18425.93,
+      "amount": null,
+      "tax_rate": "18.4268%"
+    },
+    {
+      "line_no": 21,
+      "kind": 1,
+      "name": "SCU MEN SONG PROBI 65ML*5",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 19907.41,
+      "amount": null,
+      "tax_rate": "19.9078%"
+    },
+    {
+      "line_no": 22,
+      "kind": 1,
+      "name": "SCU MEN SONG YAKULT 65ML*5 Theo phiếu thanh toán (ticket) số 004044222 ngày 16/09/2025",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 24074.07,
+      "amount": null,
+      "tax_rate": "24.0748%"
+    }
+  ]
+}

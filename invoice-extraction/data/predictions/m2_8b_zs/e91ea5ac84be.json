@@ -1,0 +1,163 @@
+{
+  "template_code": "1",
+  "series": "C26MAD",
+  "number": "86068",
+  "issue_date": "2026-09-02",
+  "tax_authority_code": "M1-26-DOWBT-10000086067",
+  "seller_name": "CHI NHÁNH CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN",
+  "seller_tax_code": "0107742477-001",
+  "seller_address": "Số 43-45 Nguyễn Thị Thập KDC Him Lam, Phường Tân Hưng, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1096000.0,
+  "total_tax": 87680.0,
+  "total_discount": 90380.0,
+  "total_payment": 1213380.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1096000.0,
+      "tax_amount": 87680.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 27000.0,
+      "tax_amount": 2700.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Trà Sâm Thảo Mộc",
+      "unit": "Lon",
+      "quantity": 1.0,
+      "unit_price": 27000.0,
+      "amount": 27000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Nước Ép Cam Tươi",
+      "unit": "Ly",
+      "quantity": 1.0,
+      "unit_price": 45000.0,
+      "amount": 45000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Nấm Linh Chi",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 45000.0,
+      "amount": 45000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Cải Bó Xôi",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 33000.0,
+      "amount": 33000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Bắp Lõi Rùa",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 165000.0,
+      "amount": 165000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Bắp Hoa",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 149000.0,
+      "amount": 149000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Miến Bạch Ngọc",
+      "unit": "Phần",
+      "quantity": 2.0,
+      "unit_price": 33000.0,
+      "amount": 66000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Khoai Tây Chiên",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 65000.0,
+      "amount": 65000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Dẻ Sườn",
+      "unit": "Phần",
+      "quantity": 2.0,
+      "unit_price": 109000.0,
+      "amount": 218000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Diềm Thăn Bò",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 109000.0,
+      "amount": 109000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "Lẩu Cay Tian Long (Cấp Độ 1)",
+      "unit": "Ngăn",
+      "quantity": 1.0,
+      "unit_price": 99000.0,
+      "amount": 99000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "Lẩu Thảo Mộc Tian Long",
+      "unit": "Ngăn",
+      "quantity": 1.0,
+      "unit_price": 99000.0,
+      "amount": 99000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "Khăn Lạnh",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 3000.0,
+      "amount": 3000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

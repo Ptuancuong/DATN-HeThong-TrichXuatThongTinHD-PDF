@@ -1,0 +1,69 @@
+CÔNG TY TNHH AEON VIỆT NAM
+Số 30, Đường Tân Thắng, Phường Sơn Kỳ, Quận
+Tân Phú, TP.Hồ Chí Minh, VN
+MST: 0311241512
+HÓA ĐƠN Mẫu số : 01GTKT0/002
+Ký hiệu : AD/21E
+GIÁ TRỊ GIA TĂNG Số tham chiếu : 0170076
+Ngày 01 tháng 02 năm 2022 Số hóa đơn : 0340375
+Mã NCC :
+Mã NV khởi tạo : cs_hadong
+
+Đơn vị bán hàng : CÔNG TY TNHH AEON VIỆT NAM- CHI NHÁNH LONG BIÊN
+Mã số thuế : 0 3 1 1 2 4 1 5 1 2 - 0 0 4
+Địa chỉ : SỐ 27, ĐƯỜNG CỔ LINH, P. LONG BIÊN, Q. LONG BIÊN, TP. HÀ NỘI,VIỆT NAM
+Điện thoại : 024 6250 7711 Fax: 024 6262 0722
+
+Đơn vị Mua hàng : CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế : 0102775246
+Địa chỉ : Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội
+Hình thức thanh toán : TM/CK
+
+Tiền
+Số Thành
+STT Mã số Tên sản phẩm ĐVT Đơn giá TS thuế thuế Cộng
+lượng tiền
+GTGT
+
+1 000000800617 DUA LEO 100G 2,44 1.895,39 4.625 5% 231 4.856
+
+2 000001298529 GILLETTE BLUE II 5+1 CÁI 1 43.545,45 43.545 10% 4.355 47.900
+
+3 000001399141 SOT ME RANG KEW CÁI 1 49.000 49.000 10% 4.900 53.900
+
+4 000001459142 MAYONNAISE 235G CÁI 1 43.545,45 43.545 10% 4.355 47.900
+
+5 000002201405 COCA-COLA 320ML CÁI 6 7.727,27 46.363 10% 4.637 51.000
+
+6 000004907077 BINH ROC 1.8L CÁI 1 99.090,91 99.091 10% 9.909 109.000
+
+7 000006135430 VOTLUOIINOXCANNGAN16 CÁI 1 66.272,73 66.273 10% 6.627 72.900
+
+8 000008273864 CHAO G1348595 26CM CÁI 1 362.727,27 362.727 10% 36.273 399.000
+
+Hàng hóa không chịu thuế Tiền thuế Thành tiền không chịu thuế
+
+Hàng hóa chịu thuế suất 0% Tiền thuế 0% Thành tiền chịu thuế 0%
+
+Hàng hóa chịu thuế suất 5% 4.625 Tiền thuế 5% 231 Thành tiền chịu thuế 5% 4.856
+
+Hàng hóa chịu thuế suất 10% 710.544 Tiền thuế 10% 71.056 Thành tiền chịu thuế 10% 781.600
+
+Hàng hóa chịu thuế suất 5%x70% Tiền thuế 5%x70% Thành tiền chịu thuế 5%x70%
+
+Hàng hóa chịu thuế suất 10%x70% Tiền thuế 10%x70% Thành tiền chịu thuế 10%x70%
+
+Tổng cộng phải thanh toán (VND): 786.456
+
+Số tiền viết bằng chữ: Bảy trăm tám mươi sáu nghìn bốn trăm năm mươi sáu đồng
+
+Người mua hàng Người bán hàng
+(Ký, ghi rõ họ tên) (Ký, đóng dấu, ghi rõ họ tên)
+
+Signature Valid
+Ký bởi: CÔNG TY TNHH AEON VIỆT NAM-
+CHI NHÁNH LONG BIÊN
+Ký ngày: 01/02/2022
+
+Mã tra cứu hóa đơn: D7JRSLH0
+Tra cứu tại website: http://hddt.aeon.com.vn

@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C23TNT",
+  "number": "00002607",
+  "issue_date": "2023-02-11",
+  "tax_authority_code": "00F3B8340F9C714E76BC79B88D98CAA8E0",
+  "seller_name": "CÔNG TY CỔ PHẦN SOM TUM THAI",
+  "seller_tax_code": "0315847456",
+  "seller_address": "180 Pasteur, Phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1192000.0,
+  "total_tax": 119200.0,
+  "total_discount": null,
+  "total_payment": 1311200.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 1192000.0,
+      "tax_amount": 119200.0
+    }
+  ],
+  "items": []
+}

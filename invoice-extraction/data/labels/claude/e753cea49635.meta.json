@@ -1,0 +1,18 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [
+    "items.tax_rate"
+  ],
+  "issues": [
+    "missing_critical: Chưa nhập number"
+  ],
+  "notes": "HĐ KHÔNG in số hóa đơn, mã CQT, mã tra cứu và chữ ký (có thể là bản xem trước/chưa phát hành) → number, tax_authority_code để trống. Số tiền in kiểu EN (dấu phẩy ngăn nghìn). Theo quy ước chốt 25/11: có giữ HĐ này trong tập không. Thuế suất in một lần cho cả HĐ; điền cho từng dòng.",
+  "reviewed": false,
+  "doc_id": "e753cea49635",
+  "created_at": "2026-11-25T16:40:06",
+  "updated_at": "2026-11-25T16:40:06",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

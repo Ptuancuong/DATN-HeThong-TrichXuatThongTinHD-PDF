@@ -1,0 +1,208 @@
+{
+  "template_code": "1",
+  "series": "C25MWI",
+  "number": "2773",
+  "issue_date": "2025-10-11",
+  "tax_authority_code": "M1-25-1IWCA-00000198578",
+  "seller_name": "CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN",
+  "seller_tax_code": "0107742477",
+  "seller_address": "Số 16, ngách 145/49, phố Quan Nhân, Phường Thanh Xuân, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1936800.0,
+  "total_tax": 154944.0,
+  "total_discount": 91200.0,
+  "total_payment": 2091744.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1936800.0,
+      "tax_amount": 154944.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Rong biển cuộn nhân tôm",
+      "unit": "Suất",
+      "quantity": 2.0,
+      "unit_price": 99000.0,
+      "amount": 198000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Dẻ sườn bò Mỹ",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 125000.0,
+      "amount": 125000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Nước lọc Dasani",
+      "unit": "Chai",
+      "quantity": 2.0,
+      "unit_price": 18000.0,
+      "amount": 36000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Nấm đông cô nhân tôm",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 99000.0,
+      "amount": 99000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Mực ống hấp Hong Kong",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 185000.0,
+      "amount": 185000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Nấm linh chi nâu",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 39000.0,
+      "amount": 39000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Ba chỉ bò Mỹ cuộn nấm",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 105000.0,
+      "amount": 105000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Cá mú hấp Hong Kong",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 330000.0,
+      "amount": 330000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Nước ép dưa hấu",
+      "unit": "Cốc",
+      "quantity": 4.0,
+      "unit_price": 39000.0,
+      "amount": 156000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Nấm đông cô nhân sò điệp",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 99000.0,
+      "amount": 99000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "Bí bao tử",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 29000.0,
+      "amount": 29000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "Bí ngòi hấp",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 29000.0,
+      "amount": 29000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "Há cảo ngọc bích nhân tôm (6 chiếc)",
+      "unit": "Suất",
+      "quantity": 3.0,
+      "unit_price": 59000.0,
+      "amount": 177000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "Bánh bao nấm",
+      "unit": "Suất",
+      "quantity": 2.0,
+      "unit_price": 59000.0,
+      "amount": 118000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "Há cảo than tre nhân tôm (6 chiếc)",
+      "unit": "Suất",
+      "quantity": 4.0,
+      "unit_price": 59000.0,
+      "amount": 236000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "Tôm hấp trứng HongKong",
+      "unit": "Hũ",
+      "quantity": 1.0,
+      "unit_price": 55000.0,
+      "amount": 55000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "Khăn ướt",
+      "unit": "Chiếc",
+      "quantity": 4.0,
+      "unit_price": 3000.0,
+      "amount": 12000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 18,
+      "kind": 3,
+      "name": "Chiết khấu",
+      "unit": null,
+      "quantity": null,
+      "unit_price": null,
+      "amount": 91200.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

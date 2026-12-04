@@ -1,0 +1,93 @@
+{
+  "template_code": "1",
+  "series": "C24MTH",
+  "number": "00018741",
+  "issue_date": "2024-08-04",
+  "tax_authority_code": "M1-24-0MZK5-00100018741",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ SEN",
+  "seller_tax_code": "0101469983",
+  "seller_address": "Số 614 Lạc Long Quân, Phường Nhật Tân, Quận Tây Hồ, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 3262963.0,
+  "total_tax": 261037.0,
+  "total_discount": null,
+  "total_payment": 3524000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "0%",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 3262963.0,
+      "tax_amount": 261037.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Suất ăn Buffet người lớn",
+      "unit": "Suất",
+      "quantity": 6.0,
+      "unit_price": 398148.0,
+      "amount": 2388888.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Suất ăn Buffet trẻ em",
+      "unit": "Suất",
+      "quantity": 2.0,
+      "unit_price": 277778.0,
+      "amount": 555556.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Khăn Lạnh",
+      "unit": "Cái",
+      "quantity": 15.0,
+      "unit_price": 1852.0,
+      "amount": 27778.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Nước ngọt Coca Lon",
+      "unit": "Lon",
+      "quantity": 3.0,
+      "unit_price": 25926.0,
+      "amount": 77778.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Nước Khoáng Chai",
+      "unit": "Chai",
+      "quantity": 5.0,
+      "unit_price": 25926.0,
+      "amount": 129630.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Nước hoa quả Cốc",
+      "unit": "Cốc",
+      "quantity": 2.0,
+      "unit_price": 41667.0,
+      "amount": 83333.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

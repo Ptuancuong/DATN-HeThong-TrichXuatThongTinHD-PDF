@@ -1,0 +1,14 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [],
+  "notes": "Dòng 16 bị chữ chân trang đè trong text layer — đã đối chiếu ảnh trang. Dòng 18 chiết khấu → kind 3. Có địa điểm kinh doanh Longwang 11; lấy tên/địa chỉ pháp nhân.",
+  "reviewed": false,
+  "doc_id": "278d0dac3845",
+  "created_at": "2026-11-25T16:36:01",
+  "updated_at": "2026-11-25T16:36:01",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

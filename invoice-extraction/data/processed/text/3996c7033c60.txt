@@ -1,0 +1,54 @@
+Đơn vị cung cấp giải pháp hóa đơn điện tử: Tổng công ty dịch vụ viễn thông - VNPT Vinaphone, MST:0106869738, Điện thoại:18001260
+
+CÔNG TY CỔ PHẦN HỒNG HÀ CAM RANH
+Mã số thuế (Tax code): 4 2 0 1 5 9 7 6 4 0 Ký hiệu (Serial): 1C26MAM
+Địa chỉ (Address): Lô D2C - Khu 1 - Khu Du lịch Bắc bán đảo
+Cam Ranh - Xã Cam Lâm - Tỉnh Khánh Hòa, Việt Nam Số (No): 00047100
+Điện thoại (Tel): (0258) 3993333
+Fax:
+Số tài khoản (Bank Account No): 112002984741
+Tại Ngân hàng (Bank name): Vietinbank - CN Khánh Hoà
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+
+Ngày (date) 03 tháng (month) 09 năm (year) 2026
+Mã của cơ quan thuế: M1-26-MHB1M-00800047100
+
+Họ tên người mua hàng (Guest name): MS. THAO Điểm bán hàng (Outlet):
+Tên Công ty (Company name): CÔNG TY TNHH TIN HỌC NHẤT NAM Lobby Lounge
+
+Số phiếu (Check No): 20003176
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành
+
+phố Hà Nội, Việt Nam
+
+Mã số thuế (VAT Code): 0102775246 CCCD (Citizen ID Card):
+
+Hình thức TT (Method of payment): Tiền mặt/Chuyển khoản
+
+Thuế
+Số lượng
+STT Tên hàng hóa, dịch vụ ĐVT Đơn giá Thành tiền suất Tiền thuế
+(Quantity
+(No) (Description) (Unit) (Unit price) (Amount) (VAT (VAT Amount)
+)
+Rate)
+1 DS Banh SoCoLa - Choco Ganache , Phần 1 85.000,00 85.000 8% 6.800,00
+2 Phí phục vụ 5% Lần 1 4.250,00 4.250 8% 340,00
+
+Cộng tiền hàng (Sub total): 89.250
+Cộng tiền hàng (Sub total): Thuế suất (VAT Rate): 0% Tiền thuế GTGT (VAT):
+Cộng tiền hàng (Sub total): Thuế suất (VAT Rate): 5% Tiền thuế GTGT (VAT):
+Cộng tiền hàng (Sub total): 89.250 Thuế suất (VAT Rate): 8% Tiền thuế GTGT (VAT): 7.140
+
+Cộng tiền hàng (Sub total): Thuế suất (VAT Rate): 10% Tiền thuế GTGT (VAT):
+Tổng cộng VND (Total amount): 96.390
+
+Số tiền viết bằng chữ (In words): Chín mươi sáu nghìn ba trăm chín mươi đồng chẵn.
+
+Người mua hàng (Guest's signature): Người bán hàng (Seller):
+(Ký, ghi rõ họ tên)/ (Sign & full name) (Ký, ghi rõ họ tên)/ (Sign & full name)
+
+Mã tra cứu hóa đơn (Invoice code): 2000317620260903
+Tra cứu tại Website (Search on Website): https://4201597640-tt78.vnpt-invoice.com.vn/

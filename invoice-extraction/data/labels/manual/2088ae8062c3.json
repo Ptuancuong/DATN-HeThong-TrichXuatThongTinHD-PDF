@@ -1,0 +1,68 @@
+{
+  "template_code": "1",
+  "series": "C24TTC",
+  "number": "1007",
+  "issue_date": "2024-01-21",
+  "tax_authority_code": "005850990183D0412EA0E47FF531FEFF9E",
+  "seller_name": "CÔNG TY TNHH ĐỨC NHÂN",
+  "seller_tax_code": "0100233368",
+  "seller_address": "Số 23L Hai Bà Trưng, P.Tràng Tiền,Q. Hoàn Kiếm, TP.Hà Nội,Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 810000.0,
+  "total_tax": 64800.0,
+  "total_discount": null,
+  "total_payment": 874800.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 810000.0,
+      "tax_amount": 64800.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Mỳ Ý Hải Sản Xốt Kem",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 230000.0,
+      "amount": 230000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Thăn Bò Mỹ Nhập Khẩu Nướng Kèm Ngô Nướng, Khoai Tây Bổ Cau Chiên & Rau Trộn",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 340000.0,
+      "amount": 340000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Nước Dưa Hấu",
+      "unit": "Ly",
+      "quantity": 1.0,
+      "unit_price": 55000.0,
+      "amount": 55000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Bánh Pizza Tôm, Sò Điệp, Cua Thanh Cỡ Nhỏ (#10 S)",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 185000.0,
+      "amount": 185000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

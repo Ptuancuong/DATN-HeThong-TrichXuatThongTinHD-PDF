@@ -1,0 +1,14 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [],
+  "notes": "Đầu trang có trụ sở V Lotus (0312225168, TP.HCM); lấy đơn vị bán hàng là Chi nhánh 3. Text layer lẫn chữ dọc lề (EInvoice) — đã bỏ.",
+  "reviewed": false,
+  "doc_id": "808ab9b85e29",
+  "created_at": "2026-11-25T16:28:22",
+  "updated_at": "2026-11-25T16:28:22",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

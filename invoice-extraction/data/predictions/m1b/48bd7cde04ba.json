@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MAB",
+  "number": "939044",
+  "issue_date": "2026-02-19",
+  "tax_authority_code": "M1-26-PYMWF-00009055617",
+  "seller_name": "CÔNG TY TNHH AEON VIỆT NAM",
+  "seller_tax_code": "0311241512",
+  "seller_address": null,
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0311241512-004",
+  "buyer_address": "Số 27, đường Cổ Linh, Phường Long Biên, TP Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": null,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": 2554200.0,
+  "tax_breakdown": [],
+  "items": []
+}

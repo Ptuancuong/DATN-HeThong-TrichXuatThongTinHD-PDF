@@ -1,0 +1,61 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C23TAA
+(VAT INVOICE) Số (No): 5873
+(Bản thể hiện của hóa đơn điện tử)
+Ngày (date) 19 tháng (month) 12 năm (year) 2023
+Mã của cơ quan thuế: 00A550FAF20D754048B9BA6DA6DEE39C12
+
+Tên đơn vị bán (Seller): CÔNG TY TNHH DỊCH VỤ NHÀ HÀNG VUA CHẢ CÁ
+
+Mã số thuế (Tax code): 0107270640
+
+Địa chỉ (Address): Số 48 Nguyễn Thị Định, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam
+
+Điện thoại (Tel): Email:
+
+Số tài khoản (A/C number): Tại (At:)
+
+Tên người mua (Buyer):
+
+Tên đơn vị (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế (Tax code): 0102775246
+
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+
+Số tài khoản (A/C number):
+
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Thành tiền
+Số Chiết Thuế Tiền thuế Thành tiền có
+STT Tên hàng hóa, dịch vụ ĐVT Đơn giá trước thuế
+lượng khấu suất GTGT thuế GTGT
+GTGT
+(Quantity
+(No) (Description) (Unit) (Unit Price) (Amount ex.VAT) (Discount) (VAT rate) (Amount VAT) (Amount)
+)
+1 2 3 4 5 6 = 4x5 7 8 9=6x8 10=(6-7)+9
+1 Gói Combo2 Combo 1 969.000 969.000 0 8% 77.520 1.046.520
+
+2 Nước ngọt Coca cola Lon 4 25.000 100.000 0 8% 8.000 108.000
+
+Tổng tiền chưa có thuế GTGT (Total amount): 1.069.000
+
+Tổng tiền chiết khấu (Total discount): 0
+
+Tổng số tiền thuế giá trị gia tăng (VAT amount): 85.520
+
+Tổng tiền thanh toán (Total payment): 1.154.520
+
+Số tiền viết bằng chữ (Amount in words): Một triệu một trăm năm mươi bốn nghìn năm trăm hai mươi đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+(Chữ ký điện tử, Chữ ký số) (Chữ ký điện tử, Chữ ký số)
+
+Signature Valid
+CÔNG TY TNHH DỊCH VỤ NHÀ
+HÀNG VUA CHẢ CÁ
+Ngày ký: 20/12/2023 07:53:17
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.vn Mã tra cứu: CE965239499E4A19
+(Khởi tạo từ Phần mềm M-INVOICE - Công ty TNHH Hóa đơn điện tử M-invoice - MST: 0106026495- SĐT : 0901 80 16 18)

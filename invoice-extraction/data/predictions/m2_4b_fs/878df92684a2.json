@@ -1,0 +1,88 @@
+{
+  "template_code": "1",
+  "series": "C26TSN",
+  "number": "00002470",
+  "issue_date": "2026-08-19",
+  "tax_authority_code": "0037E84C13D4074E7D8F68767BA387944E",
+  "seller_name": "CÔNG TY TNHH DVTM HUY SƠN",
+  "seller_tax_code": "0111136292",
+  "seller_address": "Khu nội chính quận Thanh Xuân, ngõ 27 Lê Văn Lương, Phường Thanh Xuân, TP Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Bạch Mai, Thành Phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1268518.0,
+  "total_tax": 101482.0,
+  "total_discount": null,
+  "total_payment": 1370000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1268518.0,
+      "tax_amount": 101482.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Nụ bí xào",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 60185.0,
+      "amount": 60185.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Dải lợn nướng",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 171296.0,
+      "amount": 171296.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Đuôi bò nướng ống luồng",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 263889.0,
+      "amount": 263889.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Lẩu cá quả rau cải",
+      "unit": "Nồi",
+      "quantity": 1.0,
+      "unit_price": 541667.0,
+      "amount": 541667.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Đậu tẩm hành",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 60185.0,
+      "amount": 60185.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "MÌ XÀO BÒ ĐĨA",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 171296.0,
+      "amount": 171296.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

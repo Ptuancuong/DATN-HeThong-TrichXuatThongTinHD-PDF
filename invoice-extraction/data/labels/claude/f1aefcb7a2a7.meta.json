@@ -1,0 +1,16 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [
+    "tax_breakdown"
+  ],
+  "issues": [],
+  "notes": "Không in bảng tổng hợp theo thuế suất; tax_breakdown cộng từ dòng. Phí nền tảng ở HĐ này chịu thuế 8% (khác các HĐ GSM khác là KCT).",
+  "reviewed": false,
+  "doc_id": "f1aefcb7a2a7",
+  "created_at": "2026-11-25T16:43:14",
+  "updated_at": "2026-11-25T16:43:14",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

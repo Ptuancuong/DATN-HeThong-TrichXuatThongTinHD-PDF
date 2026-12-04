@@ -1,0 +1,148 @@
+{
+  "template_code": "1",
+  "series": "C23MYY",
+  "number": "1214",
+  "issue_date": "2023-06-25",
+  "tax_authority_code": "M1-23-03OHQ-00000001214",
+  "seller_name": "CÔNG TY TNHH BẢO TUẤN ANH",
+  "seller_tax_code": "0110060403",
+  "seller_address": "Số 109-110 K1 Phố Hào Nam, Phường Cát Linh, Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành Phố Hà Nội",
+  "payment_method": "Tiền mặt",
+  "currency": "VND",
+  "total_before_tax": 924000.0,
+  "total_tax": 92400.0,
+  "total_discount": null,
+  "total_payment": 1016400.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 924000.0,
+      "tax_amount": 92400.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "CoCa",
+      "unit": "Lon",
+      "quantity": 4.0,
+      "unit_price": 22000.0,
+      "amount": 88000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Nước Suối",
+      "unit": "Chai",
+      "quantity": 2.0,
+      "unit_price": 20000.0,
+      "amount": 40000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Khoai Lang",
+      "unit": "Món",
+      "quantity": 1.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Bộ Ăn Kèm (khoai+sốt tép)",
+      "unit": "Món",
+      "quantity": 1.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Thịt dẻ sườn ex 60",
+      "unit": "Món",
+      "quantity": 6.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "LÒNG LỢN 60",
+      "unit": "Món",
+      "quantity": 2.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "THỊT ƯỚP GUMIHO 150",
+      "unit": "Món",
+      "quantity": 2.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "LÒNG BÒ 50",
+      "unit": "Món",
+      "quantity": 3.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "BÌ LỢN EX 50",
+      "unit": "Món",
+      "quantity": 1.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "CANH KIMCHI EX",
+      "unit": "Món",
+      "quantity": 2.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "CƠM RANG KIMCHI EX",
+      "unit": "Món",
+      "quantity": 3.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "Buffet 199k/ng",
+      "unit": "Món",
+      "quantity": 4.0,
+      "unit_price": 199000.0,
+      "amount": 796000.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

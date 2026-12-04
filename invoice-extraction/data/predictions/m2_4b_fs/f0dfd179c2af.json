@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "K26TUR",
+  "number": "180445",
+  "issue_date": "2026-08-08",
+  "tax_authority_code": null,
+  "seller_name": "CHI NHÁNH UNIQLO VINCOM PHẠM NGỌC THẠCH - CÔNG TY TNHH UNIQLO VIỆT NAM / UNIQLO VINCOM PHAM NGOC THANH BRANCH - UNIQLO VIET NAM CO., LTD",
+  "seller_tax_code": "0315304731-001",
+  "seller_address": "Tầng 1 và tầng 2 Trung tâm thương mại Vincom, Tòa nhà Vincom Center Phạm Ngọc Thạch - Hà Nội, Số 02 đường Phạm Ngọc Thạch, Phường Kim Liên, Thành Phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 542592.0,
+  "total_tax": 43408.0,
+  "total_discount": null,
+  "total_payment": 586000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 542592.0,
+      "tax_amount": 43408.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "BỘ SƠ SINH Cái",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 271296.0,
+      "amount": 271296.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "BỘ SƠ SINH Cái",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 271296.0,
+      "amount": 271296.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

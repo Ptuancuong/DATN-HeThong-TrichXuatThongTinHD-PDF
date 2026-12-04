@@ -1,0 +1,83 @@
+CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NHÁNH MIỀN BẮC
+
+Tầng 6, tòa nhà Toyota, 315 Trường Chinh, Phường Khương Mai, Quận Thanh Xuân, Thành phố
+Ký hiệu (Serial): 1C25MGG
+Hà Nội, Việt Nam
+Số(No.): 111176
+Mã số thuế(Tax code): 0 1 0 2 7 2 1 1 9 1 - 0 6 8
+Số bill (Bill No.): 35
+Điện thoại (Tel): 19006622 Fax:
+
+Website : https://ggg.com.vn/ Mã tham chiếu (Reference code): 10SM4926.12012025.113535.35
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+Ngày(Date) 12 tháng(month) 01 năm(year) 2025
+
+(BẢN THỂ HIỆN CỦA HÓA ĐƠN ĐIỆN TỬ TỪ MÁY TÍNH TIỀN)
+(EINVOICE DISPLAY VERSION)
+Mã cơ quan Thuế: M1-25-9RURF-00000111266
+
+Địa điểm bán hàng (Restaurant): SumoBBQ - Giang Vo HN (0583) Địa chỉ(Add): Tầng 1, Tòa nhà C7, đường Trần Huy Liệu, phường Giảng Võ,
+quận Ba Đình, TP.Hà Nội, VN
+Họ tên người mua hàng (Buyer) :
+Tên đơn vị(Company): Công ty TNHH tin học Nhất Nam
+Địa chỉ(Address): Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Mã số thuế(Tax code): 0102775246
+Căn cước công dân (Citizen identity number): Hình thức thanh toán (Payment method): TM/CK
+
+Thông tin đơn hàng (Order Information):
+Địa chỉ(Add):
+Người nhận hàng (Receiver): Số điện thoại (Tel):
+
+Tiền
+Thuế Thành tiền
+Đơn vị Tổng tiền Chiết Giá trước thuế
+STT Tên hàng hóa, dịch vụ Số lượng Đơn giá suất sau thuế
+tính hàng khấu thuế GTGT GTGT
+(No.) (Description) (Quantity) (Unit price) (Vat (Amount with
+(Unit) (Total) (Discount) (Amount) (Vat
+rate%) Vat) amount) www.einvoice.vn)
+-
+1 2 3 4 5 6 = 4 x 5 7 8 = 6 - 7 9 10 = 8 x 9 11 = 8 + 10
+
+1 Suất buffet Classic (NL) (S) Suất 4 399.000 1.596.000 1.596.000 8% 127.680 1.723.680
+2 Suất Buffet Coca Suất 4 39.000 156.000 156.000 8% 12.480 168.480 0101300842
+MST:
+
+-
+Sơn
+Thái
+TỔNG CỘNG (GRAND TOTAL) 1.752.000 1.752.000 140.160 1.892.160 nghệ
+
+Trị giá chưa thuế Tổng tiền gồm thuế công Tổng tiền hàng Chiết khấu Tiền thuế GTGT
+Giá trị theo mức thuế GTGT Thuế suất GTGT GTGT
+(Total) (Discount) (VAT Amount)
+(Amount before VAT) (Amount including VAT) triển
+Tổng tiền không kê khai thuế(Amount without VAT) Phát
+
+non-taxable)Tổng tiền không chịu thuế(Amount
+x TNHHTổng tiền chịu thuế suất 0% (Amount at 0% VAT) 0%
+ty
+at 5% VAT)Tổng tiền chịu thuế suất 5% (Amount
+5% Công (Amount at 10%Tổng tiền chịu thuế suất 10% VAT) 10%
+
+Tổng tiền chịu thuế suất khác (Amount at x% VAT) 8% 1.752.000 1.752.000 140.160 1.892.160
+
+Tổng cộng tiền thanh toán (Total amount) 1.752.000 1.752.000 140.160 1.892.160 EInvoice,
+Số tiền viết bằng chữ(Amount in words): Một triệu tám trăm chín mươi hai nghìn một trăm sáu mươi đồng mềm
+phần Người mua hàng (Buyer) Đơn vị bán hàng (Seller)
+bởi
+(Xuất
+
+Signature Valid
+
+Ký bởi: CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NHÁNH
+
+MIỀN BẮC
+
+Ký ngày: 12/01/2025
+
+Mã nhận hóa đơn (Code for checking): Y7SVW7THW tra cứu tại (Tracking): http://vat.ggg.com.vn/
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn / Need to check, compare when making, delivering, receiving invoices)
+Trang 1/1

@@ -1,0 +1,71 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số - Ký hiệu (Serial No.): 1C22TVP
+Số (Invoice No.): 00000424
+(VAT INVOICE)
+
+Ngày (day) 05 tháng (month) 02 năm (year) 2022
+
+Mã của Cơ quan thuế: 005ABD30481AD449FF81D2D86445707323
+
+Đơn vị bán (Seller): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS
+
+MST (Tax Code): 0313168515-003
+
+Địa chỉ (Address): Số 11B Ngõ Bảo Khánh, Phường Hàng Trống - Hoàn Kiếm - Thành phố Hà Nội
+
+Điện thoại (Tel.): 02836220500
+
+STK (Account No.): 1301-000-152-1501 - Ngân hàng BIDV - CN Sở Giao Dịch 2
+
+Người mua (Buyer):
+
+Đơn vị (Co. name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+MST (Tax Code): 0102775246
+
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội,
+Việt Nam
+
+HTTT (Pay. method): Tiền mặt/Chuyển khoản
+
+STK (Account No.):
+
+STT Tên hàng hóa, dịch vụ ĐVT SL Đơn giá Thành tiền
+(No.) (Description) (Unit) (Quantity) (Unit Price) (Amount)
+
+1 2 3 4 5 6 = 4 x 5
+
+Dịch vụ ăn uống theo bill số 067384 -
+DV
+05/02/2022
+
+1 Mì Ý xốt kem với cua và xốt cà chua Phần 1 233.000 233.000
+
+2 Cá hồi, bơ và phô mai Ricotta Salad Phần 1 145.000 145.000
+
+3 Coca Cola Phần 1 29.000 29.000
+
+4 Pizza 4 loại phô mai Phần 1 240.000 240.000
+
+Cộng tiền hàng (Sub total): 647.000
+
+Thuế suất GTGT (Tax rate): 10% Cộng tiền thuế GTGT (VAT amount): 64.700
+
+Tổng cộng tiền thanh toán (Total payment): 711.700
+
+Số tiền viết bằng chữ (Amount in words): Bảy trăm mười một nghìn bảy trăm đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+
+(Signed digitally by)
+
+CHI NHÁNH CÔNG TY CỔ PHẦN
+PIZZA 4PS
+
+Ngày: 05/02/2022
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: K3N7DAR3A6F

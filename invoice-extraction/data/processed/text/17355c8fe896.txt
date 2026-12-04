@@ -1,0 +1,60 @@
+HÓA ĐƠN Ký hiệu (Serial No): 1C22TGA
+Số (Invoice No): 2369 GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+Ngày (date) 01 tháng (month) 04 năm (year) 2022
+
+Mã CQT: 00B48870636D5F4C079DA466FE86AC929B
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH MR. DAK F&B
+
+Mã số thuế (Tax Code): 0108183976
+
+Địa chỉ (Address): Tòa nhà TTTM Vincom Mega Mall Royal City, 72A Nguyễn Trãi, Phường Thượng Đình, Quận Thanh Xuân,
+Thành phố Hà Nội, Việt Nam
+
+Điện thoại (Tel): 0866423226 Email: juju061297@gmail.com Website:
+
+Số tài khoản (A/C No): Tại (At):
+
+Họ tên người mua hàng (Buyer):
+
+Tên đơn vị (Company name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế (Tax code): 0102775246
+
+Địa chỉ (Address): Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Số tài khoản (A/C No):
+
+STT Tên hàng hóa dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount)
+(1) (2) (3) (4) (5) (6) = (4) x (5)
+
+1 set gà 2 người 1 329,000 329,000
+
+2 cocacola 1 15,000 15,000
+
+3 nước suối 1 10,000 10,000
+
+Cộng tiền hàng (Subtotal): 354,000
+
+Thuế suất GTGT (VAT rate): 8% Tiền thuế GTGT (VAT amount): 28,320
+
+Tổng cộng tiền thanh toán (Amount total): 382,320
+
+Số tiền viết bằng chữ (In words): Ba trăm tám mươi hai nghìn ba trăm hai mươi đồng.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+(Signature & fullname) (Signature & fullname)
+
+Signature Valid
+
+Ký bởi: CÔNG TY TNHH MR. DAK F&B
+Ký ngày: 01/04/2022
+
+Tra cứu hóa đơn tại website: https://newinvoice.com.vn Mã tra cứu: D1275840108183976
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hoá đơn)
+(Công ty Cổ phần Hóa Đơn Điện Tử NEW-INVOICE - MST: 0105937449 - Hotline: 1900 633 651)

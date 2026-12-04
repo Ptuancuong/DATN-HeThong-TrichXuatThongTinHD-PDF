@@ -1,0 +1,53 @@
+{
+  "template_code": "1",
+  "series": "C26MHA",
+  "number": "81960759",
+  "issue_date": "2026-06-16",
+  "tax_authority_code": "M1-26-B4LU1-00082168923",
+  "seller_name": "CÔNG TY CỔ PHẦN DI CHUYỂN XANH VÀ THÔNG MINH GSM",
+  "seller_tax_code": "0110269067",
+  "seller_address": "Tòa Văn phòng Symphony, Đường Chu Huy Mân, Khu đô thị Vinhomes Riverside, Phường Phúc Lợi, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, TP Hà Nội, Việt Nam",
+  "payment_method": "CK/TM",
+  "currency": "VND",
+  "total_before_tax": 17815.0,
+  "total_tax": 1185.0,
+  "total_discount": null,
+  "total_payment": 19000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 17815.0,
+      "tax_amount": 1185.0
+    },
+    {
+      "tax_rate": "KCT",
+      "taxable_amount": 3000.0,
+      "tax_amount": 3000.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Cước phí vận chuyển",
+      "unit": "Chuyến",
+      "quantity": 1.0,
+      "unit_price": 14815.0,
+      "amount": 14815.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 2,
+      "name": "Phí nền tảng",
+      "unit": "Chuyến",
+      "quantity": 1.0,
+      "unit_price": 3000.0,
+      "amount": 3000.0,
+      "tax_rate": "KCT"
+    }
+  ]
+}

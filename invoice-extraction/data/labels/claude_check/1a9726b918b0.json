@@ -1,0 +1,73 @@
+{
+  "template_code": "1",
+  "series": "C26MBE",
+  "number": "51305654",
+  "issue_date": "2026-06-22",
+  "tax_authority_code": "M1-26-CPN7O-06080509128",
+  "seller_name": "Chi nhánh Hà Nội - Công ty Cổ phần Dịch vụ Thương mại Tổng hợp Wincommerce",
+  "seller_tax_code": "0104918404-002",
+  "seller_address": "Tầng 6, Tòa nhà Trung tâm Quốc tế, số 17 Ngô Quyền, phường Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM, CK, Khác",
+  "currency": "VND",
+  "total_before_tax": 280424.0,
+  "total_tax": 20876.0,
+  "total_discount": null,
+  "total_payment": 301300.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 51905.0,
+      "tax_amount": 2595.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 228519.0,
+      "tax_amount": 18281.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "GREEN WORLD Rong biển gói 20g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 51905.0,
+      "amount": 51905.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "KINDER JOY Socola cho bé Gái 20g",
+      "unit": "QUA",
+      "quantity": 1.0,
+      "unit_price": 31389.0,
+      "amount": 31389.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "KINDER JOY Socola Cho Bé Trai 20g",
+      "unit": "QUA",
+      "quantity": 1.0,
+      "unit_price": 31389.0,
+      "amount": 31389.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "LIFEBUOY sữa tắm Thảo dược Hoa sen 800gr",
+      "unit": "CHA",
+      "quantity": 1.0,
+      "unit_price": 165741.0,
+      "amount": 165741.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

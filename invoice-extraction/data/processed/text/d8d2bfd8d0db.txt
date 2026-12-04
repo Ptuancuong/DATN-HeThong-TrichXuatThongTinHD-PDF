@@ -1,0 +1,30 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số: 01GTKT0/001
+Bản thể hiện của hóa đơn điện tử Ký hiệu: HB/21E
+Ngày 02 tháng 05 năm 2022 Số: 0006437
+Đơn vị bán hàng: CÔNG TY CỔ PHẦN XÂY DỰNG VÀ ĐẦU TƯ THƯƠNG MẠI HOÀNG HÀ
+Mã số thuế: 0106713191
+Địa chỉ: Số 26 Phù Đổng Thiên Vương, Phường Phạm Đình Hổ, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+
+Họ tên người mua hàng:
+Tên đơn vị: CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế: 0102775246
+Địa chỉ: Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán: TM/CK
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá Thành tiền
+1 2 3 4 5 6 = 4 x 5
+1 Tai nghe Bluetooth Apple Airpods Pro - CH Chiếc 1 4.172.727 4.172.727
+GX9GPDGK1059 0
+
+Cộng tiền hàng: 4.172.727
+Thuế suất GTGT: 10 % Tiền thuế GTGT: 417.273
+Tổng cộng tiền thanh toán: 4.590.000
+Số tiền viết bằng chữ: Bốn triệu năm trăm chín mươi nghìn đồng
+
+Người mua hàng Người bán hàng
+
+Ký bởi CÔNG TY CỔ PHẦN XÂY DỰNG
+VÀ ĐẦU TƯ THƯƠNG MẠI HOÀNG HÀ
+Ký ngày 02/05/2022
+
+Đơn vị cung cấp dịch vụ Hóa đơn điện tử: Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel), MST: 0100109106
+Tra cứu hóa đơn điện tử tại Website: https://sinvoice.viettel.vn/tracuuhoadon . Mã số bí mật: OH121ND119

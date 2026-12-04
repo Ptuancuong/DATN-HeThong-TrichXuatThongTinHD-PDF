@@ -1,0 +1,68 @@
+{
+  "template_code": "1C24MHG",
+  "series": "C24MHG",
+  "number": "00000501",
+  "issue_date": "2024-07-06",
+  "tax_authority_code": "M1-24-RRAJL-00000049469",
+  "seller_name": "CÔNG TY CỔ PHẦN ẨM THỰC MẶT TRỜI VÀNG",
+  "seller_tax_code": "0101360697",
+  "seller_address": "Số 1 đường 4, KTT F361, ngõ 32 Phố An Dương, Phường Yên Phụ, Quận Tây Hồ, Thành phố Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": null,
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 845000.0,
+  "total_tax": 912600.0,
+  "total_discount": null,
+  "total_payment": 845000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 845000.0,
+      "tax_amount": 912600.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Nước dứa không đá",
+      "unit": "Cốc/ ly",
+      "quantity": 1.0,
+      "unit_price": 59000.0,
+      "amount": 59000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Nước ngọt Coca-cola 320ml",
+      "unit": "KAN",
+      "quantity": 1.0,
+      "unit_price": 29000.0,
+      "amount": 29000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 3,
+      "name": "Vé buffet 329k Hotpot",
+      "unit": "Hotpot",
+      "quantity": 2.0,
+      "unit_price": 658000.0,
+      "amount": 1316000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 3,
+      "name": "Vé buffet TE 329k Hotpot",
+      "unit": "Hotpot",
+      "quantity": 1.0,
+      "unit_price": 99000.0,
+      "amount": 99000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

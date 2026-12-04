@@ -1,0 +1,73 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số - Ký hiệu (Serial No.): 1C22THS
+Số (Invoice No.): 00000088
+(VAT INVOICE)
+
+Ngày (day) 14 tháng (month) 07 năm (year) 2022
+
+Mã của Cơ quan thuế: 0011DFF95413A44172932778E1CD1D76A7
+
+Đơn vị bán (Seller): CÔNG TY CỔ PHẦN MÁY TÍNH H-SKY
+
+MST (Tax Code): 0107754426
+
+Địa chỉ (Address): Số 10, ngách 36, ngõ 378, đường Mỹ Đình, Phường Mỹ Đình 1, Quận Nam Từ Liêm, Thành
+phố Hà Nội, Việt Nam
+
+Điện thoại (Tel.): 0901268889
+
+STK (Account No.): 1903.7295.039.665 - Ngân Hàng Thương mại CP Kỹ Thương Việt Nam - (Techcombank)
+
+Người mua (Buyer):
+
+Đơn vị (Co. name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+MST (Tax Code): 0102775246
+
+Địa chỉ (Address): Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội,
+Việt Nam
+
+HTTT (Pay. method): Tiền mặt/Chuyển khoản
+
+STK (Account No.):
+
+STT Tên hàng hóa, dịch vụ ĐVT SL Đơn giá Thành tiền
+(No.) (Description) (Unit) (Quantity) (Unit Price) (Amount)
+
+1 2 3 4 5 6 = 4 x 5
+
+Bộ máy tính để bàn H-sky ĐB 22071403 Kèm
+linh kiện chi tiết:
+1.Bo mạch chủ Gigabyte B365M D2V
+2.Bộ vi xử lý CPU Intel core i5-8400
+3.Bộ nhớ ram Gskill 2x8GB/2666Mhz
+4.Ổ cứng SSD Lexar 240GB sata3
+1 Bộ 1 17.000.000 17.000.000
+5.Ổ cứng HDD Seagate 2TB sata3
+6.Nguồn máy tính Xigmatek III 450
+7.Cạc màn hình VGA Inno3D GTX 1650 4GB
+8.Vỏ máy tính Xigmatek XA 20
+9.Bàn phím Logitech K120
+10.Chuột Logitech B100
+
+Cộng tiền hàng (Sub total): 17.000.000
+
+Thuế suất GTGT (Tax rate): 10% Cộng tiền thuế GTGT (VAT amount): 1.700.000
+
+Tổng cộng tiền thanh toán (Total payment): 18.700.000
+
+Số tiền viết bằng chữ (Amount in words): Mười tám triệu bảy trăm nghìn đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+
+(Signed digitally by)
+
+CÔNG TY CỔ PHẦN MÁY TÍNH H-SKY
+
+Ngày: 14/07/2022
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: T4MEB4Z4226

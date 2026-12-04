@@ -1,0 +1,152 @@
+{
+  "template_code": "2",
+  "series": "C26TTC",
+  "number": "193",
+  "issue_date": "2026-05-04",
+  "tax_authority_code": "002DA44828BF41454C90BB7DFEBC28671E",
+  "seller_name": "NGUYỄN THỊ CHUYÊN",
+  "seller_tax_code": "008180005550",
+  "seller_address": "SN 24, ngõ 3, đường Tôn Đức Thắng, phố 11, Phường Hoa Lư, Tỉnh Ninh Bình, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, phường Bạch Mai, Hà Nội",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": null,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": 2678038.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Tiết canh dê",
+      "unit": "bát",
+      "quantity": 6.0,
+      "unit_price": 35000.0,
+      "amount": 210000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Dồi dê chiên",
+      "unit": "đĩa",
+      "quantity": 3.0,
+      "unit_price": 165000.0,
+      "amount": 495000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Dê áp chảo",
+      "unit": "đĩa",
+      "quantity": 4.0,
+      "unit_price": 230000.0,
+      "amount": 920000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Dê tái chanh",
+      "unit": "đĩa",
+      "quantity": 1.0,
+      "unit_price": 230000.0,
+      "amount": 230000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Cơm cháy sốt dê",
+      "unit": "suất",
+      "quantity": 2.0,
+      "unit_price": 160000.0,
+      "amount": 320000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Cháo dê đậu xanh",
+      "unit": "bát",
+      "quantity": 1.0,
+      "unit_price": 52000.0,
+      "amount": 52000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Rau lang xào mẻ",
+      "unit": "đĩa",
+      "quantity": 1.0,
+      "unit_price": 50000.0,
+      "amount": 50000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Cơm tám",
+      "unit": "âu",
+      "quantity": 1.0,
+      "unit_price": 50000.0,
+      "amount": 50000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Canh cua",
+      "unit": "bát",
+      "quantity": 1.0,
+      "unit_price": 50000.0,
+      "amount": 50000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Nước ngọt",
+      "unit": "lon",
+      "quantity": 4.0,
+      "unit_price": 18000.0,
+      "amount": 72000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "cơm cháy gói",
+      "unit": "gói",
+      "quantity": 3.0,
+      "unit_price": 65000.0,
+      "amount": 195000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "Nước lọc",
+      "unit": "chai",
+      "quantity": 4.0,
+      "unit_price": 12000.0,
+      "amount": 48000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 13,
+      "kind": 3,
+      "name": "Đã giảm 13,962 đồng tương ứng 20% mức tỉ lệ % để tính thuế giá trị gia tăng theo Nghị quyết số 204/2025/QH15",
+      "unit": null,
+      "quantity": null,
+      "unit_price": null,
+      "amount": 13962.0,
+      "tax_rate": null
+    }
+  ]
+}

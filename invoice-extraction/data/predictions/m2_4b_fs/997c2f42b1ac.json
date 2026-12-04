@@ -1,0 +1,98 @@
+{
+  "template_code": "1",
+  "series": "C26MXC",
+  "number": "00001289",
+  "issue_date": "2026-02-09",
+  "tax_authority_code": "M1-26-TODNK-00000001326",
+  "seller_name": "CÔNG TY TNHH KHOA MINH NGUYÊN",
+  "seller_tax_code": "1702009703",
+  "seller_address": "Số 66 Trần Hưng Đạo, Khu phố 7, Đặc khu Phú Quốc, An Giang, Việt Nam.",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1098500.0,
+  "total_tax": 87880.0,
+  "total_discount": null,
+  "total_payment": 1186380.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1098500.0,
+      "tax_amount": 87880.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "SÒ TÔ",
+      "unit": "Kg",
+      "quantity": 0.9,
+      "unit_price": 375000.0,
+      "amount": 337500.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Mực Chiên Giòn - Squid deep-fried served with French fries",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 165000.0,
+      "amount": 165000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Cơm Chiên Ghẹ - Fried rice with crab meat",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 135000.0,
+      "amount": 135000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Hàu Nướng Mỡ Hành- Grilled with scallion",
+      "unit": "CON",
+      "quantity": 4.0,
+      "unit_price": 29000.0,
+      "amount": 116000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Chanh Dây Ép -Passion fruit juice",
+      "unit": "Ly",
+      "quantity": 1.0,
+      "unit_price": 45000.0,
+      "amount": 45000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Gỏi Cá Trích - Phu Quoc Herring Salad",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 135000.0,
+      "amount": 135000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Mực Nướng Muối Ớt - Squid Grilled with salt and chilli",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 165000.0,
+      "amount": 165000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

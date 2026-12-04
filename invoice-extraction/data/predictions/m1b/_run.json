@@ -1,0 +1,21 @@
+[
+  {
+    "method": "m1b",
+    "hardware": {
+      "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "os": "Windows-11-10.0.26200-SP0",
+      "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 621.40"
+    },
+    "started": "2026-11-26T05:04:59"
+  },
+  {
+    "method": "m1b",
+    "hardware": {
+      "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "os": "Windows-11-10.0.26200-SP0",
+      "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 621.40"
+    },
+    "started": "2026-11-26T05:53:46",
+    "n_docs": 240
+  }
+]

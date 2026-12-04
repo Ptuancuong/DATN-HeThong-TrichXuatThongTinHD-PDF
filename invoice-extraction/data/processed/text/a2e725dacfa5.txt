@@ -1,0 +1,65 @@
+CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG
+Mã số thuế(Tax code): 0100956381
+Tên chi nhánh/ Siêu thị :
+Mã số thuế(Tax code):
+Địa chỉ(Address): 222 đường Trần Duy Hưng, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam
+Điện thoại (Tel) : 0932322622 Fax: 0243.784.85.57
+Số tài khoản (Account): 002-001915-001
+Ngân hàng (Bank): Ngân hàng TNHH Một thành Viên HSBC Việt Nam - Chi nhánh Hà Nội
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+
+Mã của CQT: M1-26-EYKQA-00006199982
+Ngày(Date): 26 / 09 / 2026
+Ký hiệu (Serial): 1C26MLT
+(BẢN THỂ HIỆN CỦA HÓA ĐƠN ĐIỆN TỬ)
+(EINVOICE DISPLAY VERSION) Số(No.): 434614
+
+CCCD (ID) : Số hộ chiếu (Passport number) :
+Mã đơn vị quan hệ ngân sách (Budgetary unit code):
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị(Company's name): Công ty TNHH tin học Nhất Nam
+Mã số thuế(Tax indentification number) : 0102775246
+Địa chỉ(Address) : Số 18 ngách 41/82 phố Vọng, Phường Bạch Mai, Thành phố Hà Nội
+Hình thức thanh toán (Payment method): TM/CK
+Thời hạn thanh toán (Payment term): Ngày thanh toán (Due date):
+
+Thành tiền chưa có
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thuế suất thuế GTGT www.einvoice.vn)(No.) (Description) (Unit) (Quantity) (Unit price) (VAT rate) -
+(Amount excluding VAT)
+1 B BANH MI 400G Cái 2 6.944,44 13.889 8%
+2 THACH RAU CAU ZAIZAI Kg 0,316 74.074,07 23.407 8% 0101300842
+3 TR.GA HAPPY HN SO 3 H10 47 53G Vỉ 1 24.571,43 24.571 5%
+4 TUI BIO CO TRUNG Cái 1 740,74 741 8% MST:-
+Sơn
+Thái
+nghệ
+Theo phiếu thanh toán (ticket) số 004177508 công
+ngày 26/09/2026 triển
+Cộng tiền hàng chưa có thuế GTGT (Total amount excluding VAT): 62.608 Phát
+Trị giá thanh toán
+Tổng hợp Thuế suất Trị giá chưa có thuế GTGT Tiền thuế GTGT (Amount including TNHH
+(In Summary) (VAT rate) (Amount excluding VAT) (Amount VAT) ty VAT)
+Hàng hóa không phải kê khai và tính thuế GTGT Công
+Hàng hóa không chịu thuế GTGT
+Hàng hóa chịu thuế suất: 0% EInvoice,
+Hàng hóa chịu thuế suất: 5% 24.571 1.229 25.800
+mềm
+Hàng hóa chịu thuế suất: 8% 38.037 3.043 41.080
+Hàng hóa chịu thuế suất: 10% phần
+bởiTổng cộng tiền thanh toán (Total of payment) 62.608 4.272 66.880
+Số tiền viết bằng chữ(Amount in words): Sáu mươi sáu nghìn tám trăm tám mươi đồng (Xuất
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+(Sign & full name) (Sign & full name)
+
+Signature Valid
+Ký bởi: CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ
+VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG
+Ký ngày: 26/09/2026
+
+Mã nhận hóa đơn (Code for checking): DB4C21D350 tra cứu tại (Tracking): https://hddt.centralretail.com.vn/
+(Cần kiểm tra, đối chiếu khi lập, giao nhận hóa đơn / Need to check and compare when making and delivering invoices)
+Trang 1/1

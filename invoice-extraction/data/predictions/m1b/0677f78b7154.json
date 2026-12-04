@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "K25TUR",
+  "number": "167733",
+  "issue_date": "2025-11-08",
+  "tax_authority_code": null,
+  "seller_name": "CHI NHÁNH UNIQLO VINCOM PHẠM NGỌC THẠCH - CÔNG TY TNHH",
+  "seller_tax_code": "0315304731",
+  "seller_address": "Tầng 1 và tầng 2, Trung tâm thương mại Vincom Center Phạm Ngọc Thạch, Số 02 đường Phạm Ngọc Thạch, Phường Kim Liên, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 82/41 phố Vọng, phường Bạch Mai, Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 906481.0,
+  "total_tax": 72519.0,
+  "total_discount": null,
+  "total_payment": 979000.0,
+  "tax_breakdown": [],
+  "items": []
+}

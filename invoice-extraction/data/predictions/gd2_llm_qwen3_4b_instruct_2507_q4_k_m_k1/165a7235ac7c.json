@@ -1,0 +1,58 @@
+{
+  "template_code": "1",
+  "series": "C22TMC",
+  "number": "0250528",
+  "issue_date": "2022-08-31",
+  "tax_authority_code": "002931E5D7B0874ECF8C25D3510555790B",
+  "seller_name": "CHI NHÁNH CÔNG TY TNHH MITRA ADIPERKASA VIỆT NAM TẠI HÀ NỘI",
+  "seller_tax_code": "0312886947-001",
+  "seller_address": "Số 125-127 Phố Bà Triệu, Phường Nguyễn Du, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CONG TY TNHH TIN HOC NHAT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": null,
+  "currency": "VND",
+  "total_before_tax": 858332.0,
+  "total_tax": 68668.0,
+  "total_discount": null,
+  "total_payment": 927000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 858332.0,
+      "tax_amount": 68668.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "AO THUN",
+      "unit": "Cái/PCS",
+      "quantity": 1.0,
+      "unit_price": 675000.0,
+      "amount": 675000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "NON",
+      "unit": "Cái/PCS",
+      "quantity": 1.0,
+      "unit_price": 91666.0,
+      "amount": 91666.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "NON",
+      "unit": "Cái/PCS",
+      "quantity": 1.0,
+      "unit_price": 91666.0,
+      "amount": 91666.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

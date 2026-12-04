@@ -1,0 +1,32 @@
+{
+  "template_code": "1",
+  "series": "K24TAA",
+  "number": "80337",
+  "issue_date": "2024-02-08",
+  "tax_authority_code": null,
+  "seller_name": "Số: 80337",
+  "seller_tax_code": "0102516308",
+  "seller_address": null,
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 72, đường Trường Chinh, Phường Phương Mai, Quận Tên đơn vị : CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": null,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Máy sưởi đối lưu không khí đ.tử ROLER RC- 2116A(Có đ.khiển từ xa)",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 4081818.0,
+      "amount": 4081818.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

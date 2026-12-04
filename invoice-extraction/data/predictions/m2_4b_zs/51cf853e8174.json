@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C22TNT",
+  "number": "145",
+  "issue_date": "2022-04-08",
+  "tax_authority_code": "0007CBAA371881485A8C3368C84CB34BA6",
+  "seller_name": "CHI NHÁNH 3 CÔNG TY CỔ PHẦN V LOTUS HOLDINGS",
+  "seller_tax_code": "0312225168-003",
+  "seller_address": "L2-13-14-15 , Tầng L2 TTTM Vincom Center, 29 Liễu Giai, Phường Ngọc Khánh, Quận Ba Đình, TP Hà Nội, Việt Nam.",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam.",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 39000.0,
+  "total_tax": 3120.0,
+  "total_discount": null,
+  "total_payment": 42120.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 39000.0,
+      "tax_amount": 3120.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Nước Sấu Chanh Sả Phần 1",
+      "unit": "Phần 1",
+      "quantity": 1.0,
+      "unit_price": 39000.0,
+      "amount": 39000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

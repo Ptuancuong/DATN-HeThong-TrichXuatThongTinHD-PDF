@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C25MMT",
+  "number": "00002500",
+  "issue_date": "2025-06-03",
+  "tax_authority_code": "M1-25-MYTZO-00200002500",
+  "seller_name": "CÔNG TY CỔ PHẦN MĨ THUẬT VÀ TRUYỀN THÔNG",
+  "seller_tax_code": "0102365521",
+  "seller_address": "Tầng 12A tòa nhà Diamond Flower, Lô đất C1 Khu đô thị Trung Hòa Nhân Chính, Phường Nhân Chính, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": null,
+  "currency": "VND",
+  "total_before_tax": 293233.0,
+  "total_tax": 24767.0,
+  "total_discount": null,
+  "total_payment": 318000.0,
+  "tax_breakdown": [],
+  "items": []
+}

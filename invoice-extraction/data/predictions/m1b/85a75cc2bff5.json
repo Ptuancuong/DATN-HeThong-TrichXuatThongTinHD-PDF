@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C25MDA",
+  "number": "1033",
+  "issue_date": "2025-08-29",
+  "tax_authority_code": "M1-25-QYMJH-00000001033",
+  "seller_name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI VÀ DỊCH VỤ DAT",
+  "seller_tax_code": "0402189228",
+  "seller_address": "91 Hoàng Văn Thụ, Phường Hải Châu, Thành phố Đà Nẵng, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 375000.0,
+  "total_tax": 30000.0,
+  "total_discount": null,
+  "total_payment": 405000.0,
+  "tax_breakdown": [],
+  "items": []
+}

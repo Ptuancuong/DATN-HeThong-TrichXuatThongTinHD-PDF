@@ -1,0 +1,86 @@
+CÔNG TY CỔ PHẦN CHUỖI NHÀ HÀNG SVN
+
+Địa chỉ(Address): Số 48 Phố Đào Tấn, Phường Giảng Võ, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế(Tax code): 0110271789
+
+Điện thoại (Tel): 024.6269.0611
+
+Số tài khoản (A/C No):
+
+Mở tại (At):
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+Ký hiệu (Serial No): 1C26MCE
+(Bản thể hiện của hóa đơn điện tử)
+Số(No.): 9582
+Ngày (date) 12 tháng (month) 06 năm (year) 2026
+
+Mã của cơ quan thuế: M1-26-HCLAD-00000317391
+
+Họ tên người mua hàng (Buyer's fullname):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng,Phường Bạch Mai,Thành phố Hà Nội
+
+Mã số thuế(Tax code): 0102775246
+
+Hình thức thanh toán (Payment method): TM/CK Số tài khoản (A/C No):
+
+Tại (At):
+
+Số định danh cá nhân/CCCD (Identity Card):
+
+Mã số ĐV có QHNS (Budget Unit Code): Hộ chiếu (Passport):
+
+Tiền chiết Thuế Tiền
+Thành tiền Thành tiền có
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá khấu suất thuế
+(Amount before thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price) (Discount (VAT (VAT
+VAT) (Amount)
+amount) rate) amount)
+
+10 = (6 - 7) +
+1 2 3 4 5 6 = 4 x 5 7 8 9 = 6 x 8
+9
+
+1 Combo Steak Diane 180gr combo 1 299.000 299.000 39.342 8% 20.773 280.431
+
+Combo Steak thăn ngoại
+2 combo 1 249.000 249.000 32.763 8% 17.299 233.536
+Bistro 180gr
+
+3 Mỳ Ý Sốt Kem Nấm Đĩa 1 129.000 129.000 16.974 8% 8.962 120.988
+
+4 Nước Ép Dứa Ly 1 39.000 39.000 5.132 8% 2.709 36.577
+
+5 Trà Ủ Lạnh Chanh Leo Ly 1 39.000 39.000 5.132 8% 2.709 36.577
+
+6 Khăn Lạnh Cái 1 5.000 5.000 657 8% 347 4.690
+
+Tổng tiền hàng (Total amount): 760.000
+
+Tổng tiền chiết khấu (Total discount): 100.000
+
+Tổng tiền chưa thuế GTGT (Amount without VAT): 660.000
+
+Tổng tiền thuế GTGT (VAT amount): 52.800
+
+Tổng cộng tiền thanh toán (Total payment): 712.800
+
+Số tiền viết bằng chữ(In words):Bảy trăm mười hai nghìn tám trăm đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+
+(Sign, Fullname) (Sign, Fullname)
+
+Signature valid
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/Được ký bởi: CÔNG- Mã TYtra CỔcứu:PHẦNPN_261206195517PK4RWCHUỖI NHÀ HÀNG SVN
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠNNgàyĐIỆNký:TỬ 12/06/2026M-INVOICE08:49- MST:PM0106026495 - Hotline: 0901 80 16 18)

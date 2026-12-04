@@ -1,0 +1,47 @@
+Đơn vị nhận, truyền và cung cấp giải pháp hóa đơn điện tử: Tập đoàn Bưu chính Viễn thông Việt Nam (VNPT), Điện thoại: 1800.1260
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Series): 1C24TMT
+(VAT INVOICE)
+Số (No.): 00019158 Ngày (date) 29 tháng (month) 10 năm (year) 2024
+Mã của cơ quan thuế: 00D09A43DD1517420C8DE05BB2EC8D9F6B
+
+Tên đơn vị bán hàng (ComName): CÔNG TY CỔ PHẦN MĨ THUẬT VÀ TRUYỀN THÔNG
+Mã số thuế (Tax code): 0102365521
+Địa chỉ (Address): Tầng 12A tòa nhà Diamond Flower, Lô đất C1 Khu đô thị Trung Hòa Nhân Chính, Phường Nhân
+Chính, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam
+Số điện thoại (Tel): 02473 068 789
+Số tài khoản (BankNo): 2110397532
+Ngân hàng (BankName): Ngân hàng TMCP Đầu tư và Phát triển Việt Nam - CN Hà Nội
+
+Họ tên người mua hàng (Buyer):
+
+Tên đơn vị mua hàng(CusName): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (Tax code): 0102775246
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Số tài khoản(AC No): Ngân hàng (BankName):
+Hình thức thanh toán (Payment TM/CK
+method):
+
+Tiền thuế
+Đơn vị Thuế suất Thành tiền sau
+STT Tên hàng hóa, dịch vụ Số lượng Đơn giá Thành tiền GTGT
+tính GTGT thuế(No.) (Description) (Quantity (Unit price) (Total) (VAT
+(Unit) (VAT rate) (Amount)
+amount)
+Giấy Foto A4 DOUBLE A ĐL80
+1 Ream 3 113.888,89 341.666,67 8% 27.333,33 369.000
+(TT)
+
+Tổng tiền hàng (Total): 341.667
+Tổng tiền thuế GTGT (Total VAT amount): 27.333
+Tổng tiền thanh toán (Total Amount): 369.000
+Số tiền viết bằng chữ (Total amount in words): Ba trăm sáu mươi tám nghìn chín trăm chín mươi chín đồng.
+
+Người mua hàng (Buyer) Cơ quan thuế Người bán hàng (Seller)
+Signature Valid Signature Valid
+Ký bởi: CN=TỔNG CỤC THUẾ,O=BỘ TÀI Ký bởi: CÔNG TY CỔ PHẦN MĨ THUẬT VÀ
+CHÍNH,L=Hà Nội,C=VN TRUYỀN THÔNG
+Ký ngày: 29/10/2024 Ký ngày: 29/10/2024
+
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn)
+Tra cứu hóa đơn tại website: https://0102365521-tt78.vnpt-invoice.com.vn Mã tra cứu: AAEDA66D59C344D390319077F0A33278

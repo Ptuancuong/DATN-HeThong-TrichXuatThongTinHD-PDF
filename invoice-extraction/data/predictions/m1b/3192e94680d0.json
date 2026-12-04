@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C22TYC",
+  "number": "00002592",
+  "issue_date": "2022-05-08",
+  "tax_authority_code": "0040AA19919D6A424393AED5B98241F1D8",
+  "seller_name": "CÔNG TY TNHH HAI DI LAO VIET NAM HOLDINGS",
+  "seller_tax_code": "0108392659",
+  "seller_address": "Phòng A10, tầng 29, Toà Đông, 29-01 Lotte Center Hà Nội, Số 54 Liễu Giai, Phường Cống Vị, Quận Ba Đình, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 650000.0,
+  "total_tax": 52000.0,
+  "total_discount": null,
+  "total_payment": 702000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 650000.0,
+      "tax_amount": 52000.0
+    }
+  ],
+  "items": []
+}

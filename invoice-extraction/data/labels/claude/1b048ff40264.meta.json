@@ -1,0 +1,18 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [
+    "total_before_tax",
+    "tax_breakdown",
+    "items.tax_rate"
+  ],
+  "issues": [],
+  "notes": "Mẫu cũ TT32 (khách sạn). Phí phục vụ 5% tách thành dòng riêng; thuế 8% tính trên (tiền phòng + phí phục vụ) nên total_before_tax = 1.394.784 (cộng, không in). Thuế TTĐB in 0. HĐ thay thế HĐ số 0004567 HT/22E. Theo quy ước chốt 25/11: cách biểu diễn phí phục vụ.",
+  "reviewed": false,
+  "doc_id": "1b048ff40264",
+  "created_at": "2026-11-25T16:38:28",
+  "updated_at": "2026-11-25T16:38:28",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

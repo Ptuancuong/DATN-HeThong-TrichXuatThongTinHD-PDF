@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MAA",
+  "number": "00139360",
+  "issue_date": "2026-03-27",
+  "tax_authority_code": "M1-26-QPIK8-00000139386",
+  "seller_name": "CÔNG TY TNHH HAI DI LAO VIET NAM HOLDINGS",
+  "seller_tax_code": "0108392659",
+  "seller_address": "Gian hàng số 416, Tầng 4, Trung tâm thương mại Lotte Mall Hà Nội, số 272 Võ Chí Công, Phường Tây Hồ, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, TP Hà Nội, Việt Nam.",
+  "payment_method": "CK/TM",
+  "currency": "VND",
+  "total_before_tax": 1056000.0,
+  "total_tax": 84480.0,
+  "total_discount": null,
+  "total_payment": 1140480.0,
+  "tax_breakdown": [],
+  "items": []
+}

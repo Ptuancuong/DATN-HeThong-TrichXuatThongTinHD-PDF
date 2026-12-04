@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C22TMH",
+  "number": "2137",
+  "issue_date": "2022-10-07",
+  "tax_authority_code": "00CB8C725515E24A139686F65E8130F227",
+  "seller_name": "CÔNG TY TNHH CỬU MỸ HỒ",
+  "seller_tax_code": "0106772743",
+  "seller_address": "Số 133 Bùi Thị Xuân, Phường Nguyễn Du, Quận Hai Bà Trưng, Thành phố Hà Nội.",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 748000.0,
+  "total_tax": 59840.0,
+  "total_discount": null,
+  "total_payment": 807840.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 748000.0,
+      "tax_amount": 59840.0
+    }
+  ],
+  "items": []
+}

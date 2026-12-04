@@ -1,0 +1,112 @@
+{
+  "template_code": "1",
+  "series": "C25MGG",
+  "number": "3051957",
+  "issue_date": "2025-11-14",
+  "tax_authority_code": null,
+  "seller_name": "Tầng 6, Tòa nhà Toyota, số 315 đường Trường Chinh, Phường Phương Liệt, TP. Hà Nội Ký hiệu (Serial): 1C25MGG",
+  "seller_tax_code": "0102721191-068",
+  "seller_address": "Tầng 1 Tòa Nhà C7, đường Trần Huy Liệu, Phường Giảng Võ,",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1194000.0,
+  "total_tax": 95520.0,
+  "total_discount": null,
+  "total_payment": 1289520.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Má heo tươi",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 9.90009900099001e+25,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Dẻ sườn bò Mỹ tươi",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 1.99000199000199e+29,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Thịt bò Wagyu cắt lát",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 3.89000389000389e+29,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Cơm rang cá hồi trứng tôm",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 9.90009900099001e+25,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Nấm đùi gà nướng",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 3.9000390003900086e+24,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Đậu bắp Nhật nướng",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 3.0000300003000083e+24,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Cá hồi Carpaccio",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 2.59000259000259e+29,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Nước giải khát Tropical mix",
+      "unit": "Chai/bình",
+      "quantity": 1.0,
+      "unit_price": 4.5000450004500084e+24,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Nước Chanh Leo",
+      "unit": "Ly/cốc",
+      "quantity": 1.0,
+      "unit_price": 3.5000350003500083e+24,
+      "amount": null,
+      "tax_rate": null
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+HÓA ĐƠN
+Ký hiệu: 1C22TLA
+GIÁ TRỊ GIA TĂNG Số: 12051
+(Bản thể hiện của hóa đơn điện tử)
+Ngày 13 tháng 11 năm 2022
+Mã của cơ quan thuế: 00ED79B55ED9BE41F985C531D101B5D65A
+
+CÔNG TY TNHH NAMA SUSHI LINH ANH
+Mã số thuế: 0108865168
+Địa chỉ: Số 42 Vũ Phạm Hàm, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam
+Điện thoại: Email:
+Số tài khoản:
+
+Họ và tên người mua hàng:
+
+Tên đơn vị: CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ: Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+
+Số tài khoản:
+
+Hình thức thanh toán: TM/CK Mã số thuế: 0102775246
+
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá Thành tiền
+
+1 2 3 4 5 6=4x5
+1 Cá Hồi suất 1 118.000 118.000
+2 Sò đỏ bắc cực suất 1 158.000 158.000
+3 Mai cua nướng nấm kiểu nama suất 1 158.000 158.000
+4 Cơm lươn suất 1 178.000 178.000
+5 Cá ngừ suất 1 128.000 128.000
+6 Nước suối chai 1 15.000 15.000
+
+Cộng tiền hàng hoá, dịch vụ: 755.000
+Thuế suất GTGT: 8% Tiền thuế GTGT: 60.400
+Tổng tiền thanh toán: 815.400
+Số tiền bằng chữ: Tám trăm mười lăm nghìn bốn trăm đồng
+
+Người mua hàng Người bán hàng
+
+(Chữ ký điện tử, Chữ ký số) (Chữ ký điện tử, Chữ ký số)
+
+Signature Valid
+CÔNG TY TNHH NAMA SUSHI LINH
+ANH
+Ngày ký: 14/11/2022 22:05:56
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.vn/ Mã tra cứu: 681DC593BF112ED2
+(Khởi tạo từ Phần mềm M-INVOICE - Công ty TNHH Hóa đơn điện tử M-invoice - chi nhánh Hà Nội - MST: 0106026495-002- SĐT: 0962 849 066)

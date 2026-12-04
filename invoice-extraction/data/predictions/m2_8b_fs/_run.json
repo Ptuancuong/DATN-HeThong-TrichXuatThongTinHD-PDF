@@ -1,0 +1,48 @@
+[
+  {
+    "method": "m2_8b_fs",
+    "model": "qwen3:8b",
+    "parameter_size": "8.2B",
+    "quantization": "Q4_K_M",
+    "family": "qwen3",
+    "ollama_version": "0.40.18",
+    "shots": [
+      "11c16b6772d7",
+      "df78552134b5"
+    ],
+    "no_think_switch": true,
+    "temperature": 0,
+    "seed": 42,
+    "input": "text layer PyMuPDF",
+    "hardware": {
+      "cpu": "x86_64",
+      "os": "Linux-6.18.55+-x86_64-with-glibc2.39",
+      "gpu": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04"
+    },
+    "started": "2026-11-26T01:26:36",
+    "n_docs": 87
+  },
+  {
+    "method": "m2_8b_fs",
+    "model": "qwen3:8b",
+    "parameter_size": "8.2B",
+    "quantization": "Q4_K_M",
+    "family": "qwen3",
+    "ollama_version": "0.40.18",
+    "shots": [
+      "11c16b6772d7",
+      "df78552134b5"
+    ],
+    "no_think_switch": true,
+    "temperature": 0,
+    "seed": 42,
+    "input": "text layer PyMuPDF",
+    "hardware": {
+      "cpu": "x86_64",
+      "os": "Linux-6.18.55+-x86_64-with-glibc2.39",
+      "gpu": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04"
+    },
+    "started": "2026-11-26T03:18:58",
+    "n_docs": 121
+  }
+]

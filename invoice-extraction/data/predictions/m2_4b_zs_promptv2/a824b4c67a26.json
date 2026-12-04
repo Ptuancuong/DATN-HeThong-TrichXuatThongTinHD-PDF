@@ -1,0 +1,153 @@
+{
+  "template_code": "1",
+  "series": "C26MHN",
+  "number": "00408459",
+  "issue_date": "2026-08-09",
+  "tax_authority_code": "M1-26-1FFUA-00000408488",
+  "seller_name": "PH-Royal City",
+  "seller_tax_code": "0303902751-001",
+  "seller_address": "Lô B2, R6-32, Tầng B2, TTTM VinCom, Tòa nhà Vincom Mega Mall- Royal City, 72A Nguyễn Trãi, Phường Thanh Xuân, Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK STK (Account No.)",
+  "currency": "VND",
+  "total_before_tax": 1194780.0,
+  "total_tax": 96220.0,
+  "total_discount": null,
+  "total_payment": 1291000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 31818.0,
+      "tax_amount": 3182.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1162962.0,
+      "tax_amount": 93038.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Mì Ý Kim Chi Hai Vị Xốt Kem phần 1",
+      "unit": "phần 1",
+      "quantity": 1.0,
+      "unit_price": 119.444,
+      "amount": 119444.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Mì Ý Nấm Xốt Kem phần 2",
+      "unit": "phần 2",
+      "quantity": 1.0,
+      "unit_price": 91.667,
+      "amount": 183333.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Kombucha Mãng Cầu phần 1",
+      "unit": "phần 1",
+      "quantity": 1.0,
+      "unit_price": 45.37,
+      "amount": 45370.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Trà Sữa Matcha phần 2",
+      "unit": "phần 2",
+      "quantity": 1.0,
+      "unit_price": 36.111,
+      "amount": 72222.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Món gọi thêm phần 1",
+      "unit": "phần 1",
+      "quantity": 1.0,
+      "unit_price": 91.667,
+      "amount": 91667.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Món gọi thêm phần 1",
+      "unit": "phần 1",
+      "quantity": 1.0,
+      "unit_price": 63.889,
+      "amount": 63889.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Trà Vải phần 1",
+      "unit": "phần 1",
+      "quantity": 1.0,
+      "unit_price": 36.111,
+      "amount": 36111.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Nước ngọt Pepsi Lon 320ml phần 1",
+      "unit": "phần 1",
+      "quantity": 1.0,
+      "unit_price": 31.818,
+      "amount": 31818.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Món gọi thêm phần 1",
+      "unit": "phần 1",
+      "quantity": 1.0,
+      "unit_price": 118.519,
+      "amount": 118519.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Gà không xương xóc mắm tỏi",
+      "unit": "phần 1",
+      "quantity": 1.0,
+      "unit_price": 110.185,
+      "amount": 110185.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "Bánh Pizza Hải Sản Viền Phô Mai 3 Vị",
+      "unit": "phần 1",
+      "quantity": 1.0,
+      "unit_price": 276.852,
+      "amount": 276852.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "Kombucha Xoài Thơm Nhiệt Đới",
+      "unit": "phần 1",
+      "quantity": 1.0,
+      "unit_price": 45.37,
+      "amount": 45370.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

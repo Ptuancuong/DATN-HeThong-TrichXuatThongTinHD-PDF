@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C25MHB",
+  "number": "1250934",
+  "issue_date": "2025-08-29",
+  "tax_authority_code": "M1-25-PY6LZ-00016157848",
+  "seller_name": "CÔNG TY TRÁCH NHIỆM HỮU HẠN THƯƠNG MẠI VÀ DỊCH VỤ SIÊU THỊ AN LẠC",
+  "seller_tax_code": "0301472278",
+  "seller_address": "Số 1231, khu phố 5, Đường Quốc lộ 1A, Phường An Lạc, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 688359.0,
+  "total_tax": 42729.0,
+  "total_discount": null,
+  "total_payment": 731088.0,
+  "tax_breakdown": [],
+  "items": []
+}

@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C24MHN",
+  "number": "00013785",
+  "issue_date": "2024-10-16",
+  "tax_authority_code": "M1-24-OBKS7-00000013785",
+  "seller_name": "CHI NHÁNH CÔNG TY TNHH BANYAN VIỆT NAM TẠI THÀNH PHỐ HÀ NỘI",
+  "seller_tax_code": "0314386562-002",
+  "seller_address": "Gian hàng TN-26, TTTM Vincom Megamall Times City, số 458, phố Minh Khai, Phường Vĩnh Tuy, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 5314815.0,
+  "total_tax": 425185.0,
+  "total_discount": 0.0,
+  "total_payment": 5740000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 5314815.0,
+      "tax_amount": 425185.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Vali - HJ3*018",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 5314815.0,
+      "amount": 5314815.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

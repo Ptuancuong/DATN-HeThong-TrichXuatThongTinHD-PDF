@@ -1,0 +1,108 @@
+{
+  "template_code": "1",
+  "series": "C26MAC",
+  "number": "00001632",
+  "issue_date": "2026-03-07",
+  "tax_authority_code": "M1-26-RRAJL-00000117474",
+  "seller_name": "CÔNG TY CỔ PHẦN ẨM THỰC MẶT TRỜI VÀNG",
+  "seller_tax_code": "0108951120",
+  "seller_address": "Số 1 đường 4, KTT F361, ngõ 32 Phố An Dương, Phường Hồng Hà, Thành phố Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 1112000.0,
+  "total_tax": 88960.0,
+  "total_discount": null,
+  "total_payment": 1200960.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1112000.0,
+      "tax_amount": 88960.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Bánh hải sản Hàn Quốc",
+      "unit": "không có đơn vị tính trong văn bản, nhưng có thể suy ra từ ngữ cảnh là 'cái' hoặc 'chiếc' nhưng không được ghi rõ, nên bỏ đi hoặc không ghi",
+      "quantity": 1.0,
+      "unit_price": 179000.0,
+      "amount": 179000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Cơm trộn Bibimbap Hàn Quốc",
+      "unit": "không có đơn vị tính",
+      "quantity": 1.0,
+      "unit_price": 149000.0,
+      "amount": 149000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Lẩu bò Bulgogi & nấm 4 người Nồi",
+      "unit": "nồi",
+      "quantity": 1.0,
+      "unit_price": 399000.0,
+      "amount": 399000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Mì Udon",
+      "unit": "không có đơn vị tính",
+      "quantity": 1.0,
+      "unit_price": 59000.0,
+      "amount": 59000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Nước Dasani 510ml Chai",
+      "unit": "chai",
+      "quantity": 2.0,
+      "unit_price": 25000.0,
+      "amount": 50000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Nước dưa hấu (2) Cốc/ly",
+      "unit": "cốc/ly",
+      "quantity": 2.0,
+      "unit_price": 49000.0,
+      "amount": 98000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Rau ăn lẩu",
+      "unit": "không có đơn vị tính",
+      "quantity": 1.0,
+      "unit_price": 59000.0,
+      "amount": 59000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Sa lát cá ngừ và trứng",
+      "unit": "không có đơn vị tính",
+      "quantity": 1.0,
+      "unit_price": 119000.0,
+      "amount": 119000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

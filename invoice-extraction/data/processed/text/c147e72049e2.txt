@@ -1,0 +1,112 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+Ký hiệu (Serial): C26MHT
+(VAT INVOICE)
+Số (No.): 00003721
+Ngày (day) 22 tháng (month) 01 năm (year) 2026
+
+Mã của Cơ quan thuế: M1-26-DYLVT-01901279072
+
+Đơn vị bán hàng (Issued): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS
+Mã số thuế (Tax code): 0 3 1 3 1 6 8 5 1 5 - 0 0 3
+Địa chỉ (Address): Số 11B ngõ Bảo Khánh, Phường Hoàn Kiếm, TP Hà Nội, Việt Nam
+Điện thoại (Phone number): Fax:
+Số tài khoản (Account No.):
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (VAT code): 0 1 0 2 7 7 5 2 4 6 Mã ĐVQHNS (Budget unit code):
+CCCD (Citizen ID No.): Số hộ chiếu (Passport):
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Thành tiền trước Thuế suất Tiền thuế Thành tiền sau
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá
+thuế GTGT GTGT GTGT thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price)
+(Amount excluding VAT) (VAT rate) (VAT amount) (Amount including VAT)
+
+Dịch vụ ăn uống theo bill số
+DV
+279072 - 22/01/2026
+
+Món Pizza 4 loại phô mai nhà
+1 Phần 1 124.000 124.000 8% 9.920 133.920
+làm
+
+2 Món Pizza Bò với dầu tỏi Phần 1 142.000 142.000 8% 11.360 153.360
+
+Món Salad cá hồi, bơ và phô
+3 Phần 1 158.000 158.000 8% 12.640 170.640
+mai Ricotta kèm xốt đậu nành
+
+Mì Ý xốt kem với cua và xốt cà
+4 Phần 1 254.000 254.000 8% 20.320 274.320
+chua
+
+Mì Ý xốt kem với cua và xốt cà
+5 Phần 1 134.000 134.000 8% 10.720 144.720
+chua
+
+6 Dưa hấu Phần 1 57.000 57.000 8% 4.560 61.560
+
+7 Nước uống Coca Cola Phần 1 39.000 39.000 10% 3.900 42.900
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: XP7PWS9H7Z2HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+Ký hiệu (Serial): C26MHT
+(VAT INVOICE)
+Số (No.): 00003721
+Ngày (day) 22 tháng (month) 01 năm (year) 2026
+
+Mã của Cơ quan thuế: M1-26-DYLVT-01901279072
+
+Đơn vị bán hàng (Issued): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS
+
+Mã số thuế (Tax code): 0 3 1 3 1 6 8 5 1 5 - 0 0 3
+Địa chỉ (Address): Số 11B ngõ Bảo Khánh, Phường Hoàn Kiếm, TP Hà Nội, Việt Nam
+Điện thoại (Phone number): Fax:
+Số tài khoản (Account No.):
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (VAT code): 0 1 0 2 7 7 5 2 4 6 Mã ĐVQHNS (Budget unit code):
+CCCD (Citizen ID No.): Số hộ chiếu (Passport):
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Thành tiền trước Thuế suất Tiền thuế Thành tiền sau
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá
+thuế GTGT GTGT GTGT thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price)
+(Amount excluding VAT) (VAT rate) (VAT amount) (Amount including VAT)
+
+Tổng hợp Thuế suất Trị giá trước thuế GTGT Tiền thuế GTGT Trị giá thanh toán
+(Summary) (VAT rate) (Amount excluding VAT) (VAT amount) (Amount including VAT)
+
+Hàng hóa không chịu thuế: 0 \ 0
+
+Hàng hóa chịu thuế: 0% 0 0 0
+
+Hàng hóa chịu thuế: 8% 869.000 69.520 938.520
+
+Hàng hóa chịu thuế: 10% 39.000 3.900 42.900
+
+Tổng cộng tiền thanh toán (Total of payment): 981.420
+
+Tổng số tiền viết bằng chữ (Amount in words): Chín trăm tám mươi mốt nghìn bốn trăm hai mươi đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+(Signed digitally by)
+
+CHI NHÁNH CÔNG TY CỔ PHẦN
+PIZZA 4PS
+Ngày: 22/01/2026
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn) [Tiep theo trang truoc - Trang 2/2]
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: XP7PWS9H7Z2

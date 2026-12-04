@@ -1,0 +1,202 @@
+{
+  "template_code": "1",
+  "series": "C25MLT",
+  "number": "309527",
+  "issue_date": "2025-06-28",
+  "tax_authority_code": "M1-25-EYKQA-00004223412",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "222 đường Trần Duy Hưng, Phường Trung Hòa, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 751524.0,
+  "total_tax": 69276.0,
+  "total_discount": null,
+  "total_payment": 820800.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "BANH GAO NUONG AN TU NHIEN 151.2G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 14259.26,
+      "amount": null,
+      "tax_rate": "14.2598%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "PHO DE NHAT GA 67G",
+      "unit": "Gói",
+      "quantity": 2.0,
+      "unit_price": 6388.89,
+      "amount": null,
+      "tax_rate": "12.7788%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "LAY’S WAVY THAN BO NUONG TEXAS 90GR",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 19444.44,
+      "amount": null,
+      "tax_rate": "19.4448%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "PHO THIT GA TO VIFON 120GR",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 21944.44,
+      "amount": null,
+      "tax_rate": "21.9448%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "MI OMACHI XOT BO HAM 93G",
+      "unit": "Tô",
+      "quantity": 3.0,
+      "unit_price": 11574.07,
+      "amount": null,
+      "tax_rate": "34.7228%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "TG LACTACYD GENTLE CARE 250ML",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 94090.91,
+      "amount": null,
+      "tax_rate": "94.0911%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "DG SUNSILK NGAN GAY RUNG TOC 380ML",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 94090.91,
+      "amount": null,
+      "tax_rate": "94.0911%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "DX SUNSILK NGAN GAY RUNG TOC 330ML",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 104545.45,
+      "amount": null,
+      "tax_rate": "104.545%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "SNACK OISHI PHONG MUC 32G/34G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 4629.63,
+      "amount": null,
+      "tax_rate": "4.6308%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "SUA DAC ONG THO DO HG 1KG",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 53703.7,
+      "amount": null,
+      "tax_rate": "53.7048%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "GUMS XYLYTOL STRAWBERRY MINT HU 55.1G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 24351.85,
+      "amount": null,
+      "tax_rate": "24.3528%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "MI MICOEM GA NAM GOI 70GR",
+      "unit": "Cái",
+      "quantity": 2.0,
+      "unit_price": 3611.11,
+      "amount": null,
+      "tax_rate": "7.2228%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "MI OMACHI XOT BO HAM 80G",
+      "unit": "Gói",
+      "quantity": 2.0,
+      "unit_price": 6944.44,
+      "amount": null,
+      "tax_rate": "13.8898%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "PHO BO VIFON 65GR",
+      "unit": "Gói",
+      "quantity": 2.0,
+      "unit_price": 7870.37,
+      "amount": null,
+      "tax_rate": "15.7418%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "SUA BICH VNM KD 220ML",
+      "unit": "Bịch",
+      "quantity": 5.0,
+      "unit_price": 6296.3,
+      "amount": null,
+      "tax_rate": "31.4818%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "SUA BICH VNM SOCOLA 220ML",
+      "unit": "Bịch",
+      "quantity": 5.0,
+      "unit_price": 6296.3,
+      "amount": null,
+      "tax_rate": "31.4818%"
+    },
+    {
+      "line_no": 18,
+      "kind": 1,
+      "name": "LKM ENCHANTEUR NATURELLE ROSE 50MLG",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 83181.82,
+      "amount": null,
+      "tax_rate": "83.1821%"
+    },
+    {
+      "line_no": 19,
+      "kind": 1,
+      "name": "SKM ENCH CHARMING 40G Theo phiếu thanh toán (ticket) số 007289929 ngày 28/06/2025",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 81727.27,
+      "amount": null,
+      "tax_rate": "81.7271%"
+    }
+  ]
+}

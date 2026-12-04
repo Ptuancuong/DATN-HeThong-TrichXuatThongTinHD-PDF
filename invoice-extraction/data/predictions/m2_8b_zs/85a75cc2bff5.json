@@ -1,0 +1,78 @@
+{
+  "template_code": "1",
+  "series": "C25MDA",
+  "number": "1033",
+  "issue_date": "2025-08-29",
+  "tax_authority_code": "M1-25-QYMJH-00000001033",
+  "seller_name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI VÀ DỊCH VỤ DAT",
+  "seller_tax_code": "0402189228",
+  "seller_address": "91 Hoàng Văn Thụ, Phường Hải Châu, Thành phố Đà Nẵng, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 375000.0,
+  "total_tax": 30000.0,
+  "total_discount": null,
+  "total_payment": 405000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 375000.0,
+      "tax_amount": 30000.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "BẠCH TUỘC NGÂM WASABI",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 39000.0,
+      "amount": 39000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "SALAT RAMEN XỐT MÈ RANG",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 79000.0,
+      "amount": 79000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "MISO RAMEN CAY (Spicy miso",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 79000.0,
+      "amount": 79000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "CƠM CHẢO CÁ HỒI TERIYAKI",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 89000.0,
+      "amount": 89000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "CƠM CHẢO BÒ (Beef Rice Skillet)",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 89000.0,
+      "amount": 89000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

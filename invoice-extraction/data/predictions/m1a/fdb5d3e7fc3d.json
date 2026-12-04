@@ -1,0 +1,78 @@
+{
+  "template_code": "1",
+  "series": "C23TYY",
+  "number": "146",
+  "issue_date": "2023-01-19",
+  "tax_authority_code": "001A308BA01BCC4551B1D47788E1DBB830",
+  "seller_name": "CÔNG TY TNHH BẢO TUẤN ANH",
+  "seller_tax_code": "0110060403",
+  "seller_address": "Số 109-110 K1 Phố Hào Nam, Phường Cát Linh, Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 1730000.0,
+  "total_tax": 173000.0,
+  "total_discount": null,
+  "total_payment": 1903000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 1730000.0,
+      "tax_amount": 173000.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Buffet 299k",
+      "unit": "Suất",
+      "quantity": 5.0,
+      "unit_price": 299000.0,
+      "amount": 1495000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Coca",
+      "unit": "Lon",
+      "quantity": 2.0,
+      "unit_price": 22000.0,
+      "amount": 44000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Rượu Sochu",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 129000.0,
+      "amount": 129000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Coca",
+      "unit": "Lon",
+      "quantity": 1.0,
+      "unit_price": 22000.0,
+      "amount": 22000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Nước Suối",
+      "unit": "Chai",
+      "quantity": 2.0,
+      "unit_price": 20000.0,
+      "amount": 40000.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [],
+  "notes": "Mẫu cũ TT32. HĐ thay thế cho HĐ 01GTKT0/004; BA/20E; 4446603; 05-02-2022. Text layer đan 2 cột — đã tách.",
+  "reviewed": false,
+  "doc_id": "73978cb00388",
+  "created_at": "2026-11-25T16:37:38",
+  "updated_at": "2026-11-25T16:37:38",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

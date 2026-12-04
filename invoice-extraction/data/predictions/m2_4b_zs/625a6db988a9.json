@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "C24THN",
+  "number": "6429",
+  "issue_date": "2024-07-10",
+  "tax_authority_code": "00B7567761F8064E38BBB38990757CF6FB",
+  "seller_name": "CÔNG TY CỔ PHẦN XÂY DỰNG VÀ ĐẦU TƯ THƯƠNG MẠI HOÀNG HÀ",
+  "seller_tax_code": "0106713191",
+  "seller_address": "Số 89 đường Tam Trinh, Phường Mai Động, Quận Hoàng Mai, Thành Phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 28072727.0,
+  "total_tax": 2807273.0,
+  "total_discount": null,
+  "total_payment": 30880000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 28072727.0,
+      "tax_amount": 2807273.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Bút cảm ứng Apple Pencil Pro_MX2D3ZP/A",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 3081818.0,
+      "amount": 3081818.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Apple iPad Pro M4 11inch (2024) Wifi 256GB - Space Black - 2 Bộ",
+      "unit": "Bộ",
+      "quantity": 2.0,
+      "unit_price": 24990909.0,
+      "amount": 24990909.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "template_code": "1",
+  "series": "C24MYY",
+  "number": "00002277",
+  "issue_date": "2024-08-03",
+  "tax_authority_code": "M1-24-KGITC-00000002277",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ LBTD",
+  "seller_tax_code": "0110289909",
+  "seller_address": "Lô A26/D7 Khu ĐTM Cầu Giấy, Số 68 Khúc Thừa Dụ, Phường Dịch Vọng, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 2611000.0,
+  "total_tax": 233240.0,
+  "total_discount": null,
+  "total_payment": 2844240.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1393000.0,
+      "tax_amount": 111440.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 1218000.0,
+      "tax_amount": 121800.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Khăn lạnh",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 5000.0,
+      "amount": 5000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Lạc chiên tỏi ớt",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 20000.0,
+      "amount": 20000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Tháp Blanc 1664",
+      "unit": "Tháp",
+      "quantity": 3.0,
+      "unit_price": 365000.0,
+      "amount": 1095000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Má heo nướng mắc khén",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 165000.0,
+      "amount": 165000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Củ quả luộc chấm kho quẹt.",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 99000.0,
+      "amount": 99000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Cá chẽm chiên sốt me đặc biệt",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 239000.0,
+      "amount": 239000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Nước Coca",
+      "unit": "Lon",
+      "quantity": 3.0,
+      "unit_price": 20000.0,
+      "amount": 60000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Nấm chiên hoàng kim",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 89000.0,
+      "amount": 89000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Tôm tắm sốt Thái",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 239000.0,
+      "amount": 239000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Mực cháy chà bông",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 269000.0,
+      "amount": 269000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "Nước Dasani",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 20000.0,
+      "amount": 20000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "Chân gà sốt Thái chua cay",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 99000.0,
+      "amount": 99000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "Đậu pháp hoàng kim",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 89000.0,
+      "amount": 89000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "Bia Blanc 1664",
+      "unit": "Cốc",
+      "quantity": 3.0,
+      "unit_price": 41000.0,
+      "amount": 123000.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

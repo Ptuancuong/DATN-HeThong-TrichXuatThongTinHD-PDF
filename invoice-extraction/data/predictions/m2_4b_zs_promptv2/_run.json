@@ -1,0 +1,20 @@
+[
+  {
+    "method": "m2_4b_zs",
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "parameter_size": "4.0B",
+    "quantization": "Q4_K_M",
+    "family": "qwen3",
+    "ollama_version": "0.40.18",
+    "shots": [],
+    "temperature": 0,
+    "seed": 42,
+    "input": "text layer PyMuPDF",
+    "hardware": {
+      "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "os": "Windows-11-10.0.26200-SP0",
+      "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 621.40"
+    },
+    "started": "2026-11-26T02:14:58"
+  }
+]

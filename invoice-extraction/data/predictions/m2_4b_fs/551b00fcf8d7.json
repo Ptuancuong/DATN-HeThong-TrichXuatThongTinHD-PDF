@@ -1,0 +1,73 @@
+{
+  "template_code": "0",
+  "series": "AA/21E",
+  "number": "0716968",
+  "issue_date": "2022-01-30",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY CỔ PHẦN MEDIAMART VIỆT NAM",
+  "seller_tax_code": "0102516308",
+  "seller_address": "Số 72, đường Trường Chinh, Phường Phương Mai, Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1290000.0,
+  "total_tax": 129000.0,
+  "total_discount": null,
+  "total_payment": 1419000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 1290000.0,
+      "tax_amount": 129000.0
+    },
+    {
+      "tax_rate": "0%",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Bộ nồi 3 chiếc inox 5 đáy Sunhouse 1 Bộ",
+      "unit": "Bộ",
+      "quantity": 1.0,
+      "unit_price": 900000.0,
+      "amount": 900000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Chảo từ Sunhouse 22cm SH-M22",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 162727.0,
+      "amount": 162727.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Chảo từ Elmich 26cm 2350390E/TB",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 227273.0,
+      "amount": 227273.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 4,
+      "name": "Tặng eVoucher 200K mua phụ kiện IT, phụ kiện Mobile 0101300842",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "0%"
+    }
+  ]
+}

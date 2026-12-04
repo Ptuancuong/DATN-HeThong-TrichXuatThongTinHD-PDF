@@ -1,0 +1,78 @@
+{
+  "template_code": "1",
+  "series": "C24MMH",
+  "number": "00003005",
+  "issue_date": "2024-09-04",
+  "tax_authority_code": "M1-24-OGRRI-00000005453",
+  "seller_name": "CÔNG TY TNHH PHÁT MỸ HẠNH",
+  "seller_tax_code": "0402094181",
+  "seller_address": "Lô 18A-B2 Võ Văn Kiệt, Phường Phước Mỹ, Quận Sơn Trà, Thành phố Đà Nẵng, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1520833.0,
+  "total_tax": 121667.0,
+  "total_discount": null,
+  "total_payment": 1642500.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1520833.0,
+      "tax_amount": 121667.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Nước ngọt coca lon",
+      "unit": "lon",
+      "quantity": 1.0,
+      "unit_price": 13889.0,
+      "amount": 13889.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Cơm chiên cá mặn phần",
+      "unit": "phần",
+      "quantity": 1.0,
+      "unit_price": 138889.0,
+      "amount": 138889.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Sò điệp lớn",
+      "unit": "kg",
+      "quantity": 0.45,
+      "unit_price": 972222.0,
+      "amount": 437500.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Ốc hương nhỏ loại 2",
+      "unit": "kg",
+      "quantity": 0.3,
+      "unit_price": 787037.0,
+      "amount": 236111.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Cua thịt có dây",
+      "unit": "kg",
+      "quantity": 0.75,
+      "unit_price": 925926.0,
+      "amount": 694444.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

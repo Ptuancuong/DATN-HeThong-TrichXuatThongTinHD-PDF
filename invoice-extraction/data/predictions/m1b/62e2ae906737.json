@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C24MTY",
+  "number": "1748",
+  "issue_date": "2024-08-31",
+  "tax_authority_code": "M1-24-KAPKM-00000001748",
+  "seller_name": "CÔNG TY TNHH TASTY9",
+  "seller_tax_code": "0110489231",
+  "seller_address": "Số 40 Triệu Việt Vương, Phường Nguyễn Du, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 2156000.0,
+  "total_tax": 178880.0,
+  "total_discount": null,
+  "total_payment": 2334880.0,
+  "tax_breakdown": [],
+  "items": []
+}

@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MTV",
+  "number": "2059",
+  "issue_date": "2026-03-04",
+  "tax_authority_code": "M1-26-H4C2I-00000002059",
+  "seller_name": "CÔNG TY TNHH ẨM THỰC THIÊN VƯƠNG",
+  "seller_tax_code": "0108992494",
+  "seller_address": "GH 105, Tầng 1, Toà N01A, Dự án Goldenland, Số 275 Nguyễn Trãi, Phường Khương Đình, TP Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội,Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1299000.0,
+  "total_tax": 108480.0,
+  "total_discount": null,
+  "total_payment": 1407480.0,
+  "tax_breakdown": [],
+  "items": []
+}

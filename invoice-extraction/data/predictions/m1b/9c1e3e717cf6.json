@@ -1,0 +1,21 @@
+{
+  "template_code": "01GTKT0/004",
+  "series": "BA/20E",
+  "number": "4435042",
+  "issue_date": "2022-02-04",
+  "tax_authority_code": null,
+  "seller_name": null,
+  "seller_tax_code": "0303217354-001",
+  "seller_address": null,
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, Ngách 41/82, Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành Phố Hà Nội, Việt Nam",
+  "payment_method": "CK / TM / Cấn trừ công nợ",
+  "currency": "VND",
+  "total_before_tax": null,
+  "total_tax": 5317364.0,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": []
+}

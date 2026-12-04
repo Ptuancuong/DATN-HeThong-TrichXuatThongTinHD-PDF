@@ -1,0 +1,16 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [
+    "tax_rate_product: Thuế 8% × 2,510,444 = 200,836 ≠ 201,556"
+  ],
+  "notes": "Mẫu cũ TT32. Vé máy bay: ghép hành trình vào tên dòng. Phí dịch vụ bán vé cộng thành 1 dòng; tổng thu hộ nhà chức trách thành 1 dòng thuế suất KKKNT; dòng chiết khấu → kind 3. Theo quy ước chốt 25/11: cách biểu diễn thu hộ / phí dịch vụ. Tiền thuế mỗi vé in 31.000 (làm tròn, 8% × 386.000 = 30.880) nên lệch thuế suất × tiền — đúng như HĐ gốc.",
+  "reviewed": false,
+  "doc_id": "f717173c1bb2",
+  "created_at": "2026-11-25T16:30:23",
+  "updated_at": "2026-11-25T16:30:23",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

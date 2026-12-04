@@ -1,0 +1,113 @@
+{
+  "template_code": "1",
+  "series": "C26MBE",
+  "number": "30930666",
+  "issue_date": "2026-04-20",
+  "tax_authority_code": "M1-26-CPN7O-04080509381",
+  "seller_name": "Chi nhánh Hà Nội - Công ty Cổ phần Dịch vụ Thương mại Tổng hợp Wincommerce",
+  "seller_tax_code": "0104918404-002",
+  "seller_address": "Tầng 6, Tòa nhà Trung tâm Quốc tế, số 17 Ngô Quyền, phường Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM, CK, Khác",
+  "currency": "VND",
+  "total_before_tax": 415500.0,
+  "total_tax": 29336.0,
+  "total_discount": null,
+  "total_payment": 415500.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 51905.0,
+      "tax_amount": 2595.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 334259.0,
+      "tax_amount": 26741.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "BINGGRAE Kem bánh cá Melona",
+      "unit": "CAI",
+      "quantity": 1.0,
+      "unit_price": 31944.0,
+      "amount": 31944.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "BINGGRAE Kem bánh cá Melona vị dâu",
+      "unit": "CAI",
+      "quantity": 1.0,
+      "unit_price": 31944.0,
+      "amount": 31944.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "BINGGRAE Kem bánh cá su kem 150ml",
+      "unit": "CAI",
+      "quantity": 1.0,
+      "unit_price": 33241.0,
+      "amount": 33241.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "COLGATE KĐR trắng và sáng bóng 100G",
+      "unit": "TUY",
+      "quantity": 1.0,
+      "unit_price": 50000.0,
+      "amount": 50000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "GREEN WORLD Rong biển gói 20g G1",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 51905.0,
+      "amount": 51905.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "KEWPIE Sốt mayonnaise chai 130g",
+      "unit": "CHA",
+      "quantity": 1.0,
+      "unit_price": 23333.0,
+      "amount": 23333.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "LIFEBUOY ST trà xanh khổ qua 850G/800G",
+      "unit": "CHA",
+      "quantity": 1.0,
+      "unit_price": 152778.0,
+      "amount": 152778.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "MERINO Kem Kool đậu xanh 56gT30",
+      "unit": "CAI",
+      "quantity": 2.0,
+      "unit_price": 5510.0,
+      "amount": 11019.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

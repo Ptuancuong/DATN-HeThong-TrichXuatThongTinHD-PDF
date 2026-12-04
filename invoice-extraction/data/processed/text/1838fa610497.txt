@@ -1,0 +1,42 @@
+CÔNG TY TNHH SẢN XUẤT HÀNG TIÊU DÙNG BÌNH TIÊN
+Địa chỉ (Address): 22 Lý Chiêu Hoàng, Phường Bình Phú, Thành phố Hồ Chí Minh, Việt Nam
+Điện thoại (Tel): (028) 3875 4513 Fax: (028) 3875 3443
+Email: vanthu@bitis.com.vn Website: www.bitis.com.vn
+Mã số thuế (Tax code): 0301340497
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C26MAC
+(VAT INVOICE) Số (Invoice No): 131043
+Bản thể hiện của hóa đơn điện tử
+(Electronic invoice display)
+Ngày (date) 12 tháng (month) 02 năm (year) 2026
+Đơn vị bán hàng (Seller): CÔNG TY TNHH SẢN XUẤT HÀNG TIÊU DÙNG BÌNH TIÊN - CHI NHÁNH BITI'S TẠI MIỀN NAM
+Mã số thuế (Tax code): 0301340497-035
+Địa chỉ (Address): 24 Lý Chiêu Hoàng, Phường Bình Phú, Thành phố Hồ Chí Minh, Việt Nam
+Tên cửa hàng (Store's name): CHTT BITIS TRẦN HƯNG ĐẠO
+Địa chỉ cửa hàng (Store's adress): 391B Trần Hưng Đạo. Phường Cầu kho, Quận 1, TP.Hồ Chí Minh
+Họ tên người mua hàng (Buyer): Nguyễn Đắc Phương Thảo
+Tên đơn vị (Company's name): Công ty TNHH Tin học Nhất Nam
+Địa chỉ (Address): Số 18 ngách 41/82 phố Vọng, phường bạch mai, hà nội
+Mã số thuế (Tax code): 0102775246
+Phương thức thanh toán (Payment method): TM/CK Số tài khoản (Bank account):
+Ghi chú (Note):
+STT Mã hàng Tên hàng hóa, dịch vụ Đơn Số lượng Đơn giá Thành tiền
+(No.) (Item code) (Description) vị tính (Quantity) (Unit price) (Amount)
+(Unit)
+
+1 BBG001997HOG24 Giày búp bê Bé gái Disney, Hồng, 24 Đôi 1 356.481 356.481
+
+Cộng tiền hàng (Sub total): 356.481
+Thuế suất GTGT Tiền thuế GTGT (VAT amount): 28.519
+(VAT rate):8%
+Tổng cộng tiền thanh toán (Total amount): 385.000
+Số tiền viết bằng chữ (Amount in words): Ba trăm tám mươi lăm nghìn đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Ký bởi CÔNG TY TNHH SẢN XUẤT HÀNG TIÊU DÙNG
+BÌNH TIÊN - CHI NHÁNH BITI'S TẠI MIỀN NAM
+Ký ngày 12/02/2026
+
+Đơn vị cung cấp dịch vụ Hóa đơn điện tử: Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel), MST: 0100109106
+Tra cứu hóa đơn điện tử tại Website: https://vinvoice.viettel.vn/utilities/invoice-search . Mã số bí mật: ANPFSS57IC1UV9R. Mã của cơ quan thuế: M1-26-Z8LOL-00000131076

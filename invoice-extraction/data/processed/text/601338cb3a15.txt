@@ -1,0 +1,70 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+(Bản thể hiện của hóa đơn điện tử) Ký hiệu (Serial No): 1C26MYY
+(Electronic invoice display) Số(No.): 247
+
+Ngày (date) 13 tháng (month) 01 năm (year) 2026
+
+Mã của cơ quan thuế: M1-26-NEXWW-00000000250
+
+Đơn vị bán hàng (Seller): CÔNG TY CỔ PHẦN VĂN HOÁ HUY HOÀNG
+
+Mã số thuế(Tax code): 0101255406
+
+Địa chỉ(Address): Số 110D, phố Ngọc Hà, Phường Ba Đình, Thành phố Hà Nội, Việt Nam
+
+Điện thoại (Tel): Email: ketoan@huyhoangbook.vn
+
+Fax: Website:
+
+Số tài khoản (A/C No):
+
+Họ tên người mua hàng (Buyer's fullname):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế(Tax code): 0102775246
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Căn cước công dân (Identity Card): Số điện thoại (Tel):
+
+Số tài khoản (A/C No): Tại (At):
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount)
+
+(1) (2) (3) (4) (5) (6) = (4) x (5)
+
+Kẹo Mút CPC Que Còi Thổi Hương Dâu 20Hộp x
+1 gói 1 6.481,48 6.481
+20cây x15g
+
+2 Giấy A4 double A 80grm ram 2 120.370,37 240.741
+
+Cộng tiền hàng (Total amount): 247.222
+
+Thuế suất GTGT (VAT rate): 8% Tiền thuế GTGT (VAT amount): 19.778
+
+Tổng cộng tiền thanh toán (Total payment): 267.000
+
+Số tiền viết bằng chữ(In words):Hai trăm sáu mươi bảy nghìn đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+
+(Sign, Fullname) (Sign, Fullname)
+
+Signature valid
+
+Được ký bởi: CÔNG TY CỔ PHẦN VĂN HOÁ HUY HOÀNG
+
+Ngày ký: 13/01/2026 05:31 PM
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: 4F84A5FA
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - MST: 0106026495 - Hotline: 0901 80 16 18)

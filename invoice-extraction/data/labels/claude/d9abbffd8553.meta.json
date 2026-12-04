@@ -1,0 +1,16 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [
+    "tax_breakdown"
+  ],
+  "issues": [],
+  "notes": "Thành tiền dòng in số lẻ (341.666,67); tổng in làm tròn 341.667. Số tiền bằng chữ ghi 'ba trăm sáu mươi tám nghìn chín trăm chín mươi chín' khác số 369.000 — lấy số.",
+  "reviewed": false,
+  "doc_id": "d9abbffd8553",
+  "created_at": "2026-11-25T16:42:26",
+  "updated_at": "2026-11-25T16:42:26",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

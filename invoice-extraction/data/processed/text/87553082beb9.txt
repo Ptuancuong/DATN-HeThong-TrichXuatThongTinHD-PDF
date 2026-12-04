@@ -1,0 +1,105 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+Ký hiệu (Serial): C24TVP
+(VAT INVOICE)
+Số (No.): 00004215
+Ngày (day) 03 tháng (month) 11 năm (year) 2024
+
+Đơn vị bán hàng (Issued): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS
+Mã số thuế (Tax code): 0 3 1 3 1 6 8 5 1 5 - 0 0 3
+Địa chỉ (Address): Số 11B Ngõ Bảo Khánh, Phường Hàng Trống - Hoàn Kiếm - Thành phố Hà Nội
+Điện thoại (Phone number): Fax:
+Số tài khoản (Account No.): 1301-000-152-1501 tại Ngân hàng BIDV - CN Sở Giao Dịch 2
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (VAT code): 0 1 0 2 7 7 5 2 4 6
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Mã của Cơ quan thuế: 0007E2DC7CC31F4456860C01E8810951B5
+
+Thành tiền trước Thuế suất Tiền thuế Thành tiền sau
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá
+thuế GTGT GTGT GTGT thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price)
+(Amount excluding VAT) (VAT rate) (VAT amount) (Amount including VAT)
+
+Dịch vụ ăn uống theo bill số
+DV
+181192 - 03/11/2024
+
+(H) Pizza Sashimi cá hồi kèm
+1 Phần 1 144.000 144.000 8% 11.520 155.520
+phô mai Ricotta và xốt hành
+
+2 (H) Pizza Bò với dầu tỏi Phần 1 142.000 142.000 8% 11.360 153.360
+
+Phô mai Burrata kèm thịt nguội
+3 Phần 1 129.000 129.000 8% 10.320 139.320
+và trái cây nhiệt đới
+
+Mì Ý xốt kem với cua và xốt cà
+4 Phần 1 254.000 254.000 8% 20.320 274.320
+chua
+
+5 Dưa hấu Phần 1 57.000 57.000 8% 4.560 61.560
+
+6 Coca Cola Phần 1 39.000 39.000 8% 3.120 42.120
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: LD97L2GZC6EHÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+Ký hiệu (Serial): C24TVP
+(VAT INVOICE)
+Số (No.): 00004215
+Ngày (day) 03 tháng (month) 11 năm (year) 2024
+
+Đơn vị bán hàng (Issued): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS
+Mã số thuế (Tax code): 0 3 1 3 1 6 8 5 1 5 - 0 0 3
+Địa chỉ (Address): Số 11B Ngõ Bảo Khánh, Phường Hàng Trống - Hoàn Kiếm - Thành phố Hà Nội
+Điện thoại (Phone number): Fax:
+Số tài khoản (Account No.): 1301-000-152-1501 tại Ngân hàng BIDV - CN Sở Giao Dịch 2
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (VAT code): 0 1 0 2 7 7 5 2 4 6
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Mã của Cơ quan thuế: 0007E2DC7CC31F4456860C01E8810951B5
+
+Thành tiền trước Thuế suất Tiền thuế Thành tiền sau
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá
+thuế GTGT GTGT GTGT thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price)
+(Amount excluding VAT) (VAT rate) (VAT amount) (Amount including VAT)
+
+Tổng hợp Thuế suất Trị giá trước thuế GTGT Tiền thuế GTGT Trị giá thanh toán
+(Summary) (VAT rate) (Amount excluding VAT) (VAT amount) (Amount including VAT)
+
+Hàng hóa không chịu thuế: 0 \ 0
+
+Hàng hóa chịu thuế: 0% 0 0 0
+
+Hàng hóa chịu thuế: 8% 765.000 61.200 826.200
+
+Hàng hóa chịu thuế: 10% 0 0 0
+
+Tổng cộng tiền thanh toán (Total of payment): 826.200
+
+Tổng số tiền viết bằng chữ (Amount in words): Tám trăm hai mươi sáu nghìn hai trăm đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+(Signed digitally by)
+
+CHI NHÁNH CÔNG TY CỔ PHẦN
+PIZZA 4PS
+Ngày: 03/11/2024
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn) [Tiep theo trang truoc - Trang 2/2]
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: LD97L2GZC6E

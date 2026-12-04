@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "K22TUR",
+  "number": "76184",
+  "issue_date": "2022-09-25",
+  "tax_authority_code": null,
+  "seller_name": "CHI NHÁNH UNIQLO VINCOM PHẠM NGỌC THẠCH - CÔNG TY TNHH UNIQLO VIỆT NAM / UNIQLO VIET NAM CO., LTD",
+  "seller_tax_code": "0315304731-001",
+  "seller_address": "Tầng 1 và tầng 2 Trung tâm thương mại Vincom, Tòa nhà Vincom Center Phạm Ngọc Thạch - Hà Nội, Số 02 Đường Phạm Ngọc Thạch, Phường Trung Tự, Quận Đống Đa, Thành Phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH Tin Học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1813889.0,
+  "total_tax": 145111.0,
+  "total_discount": null,
+  "total_payment": 1959000.0,
+  "tax_breakdown": [],
+  "items": []
+}

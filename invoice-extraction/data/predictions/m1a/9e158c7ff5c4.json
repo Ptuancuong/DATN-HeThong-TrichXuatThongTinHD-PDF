@@ -1,0 +1,42 @@
+{
+  "template_code": "1",
+  "series": "C22TUB",
+  "number": null,
+  "issue_date": "2022-06-24",
+  "tax_authority_code": "009D25BAA752CA49CE960F9A883BCAD2A4",
+  "seller_name": "Điện thoại : 19006622 Fax : 043.722 6354",
+  "seller_tax_code": "0102721191",
+  "seller_address": null,
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": null,
+  "currency": "VND",
+  "total_before_tax": 1157000.0,
+  "total_tax": 92560.0,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Nước ép cà rốt - cam",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 6900069000.0,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Coca Sleek can 320ml",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 3000030000.0,
+      "amount": null,
+      "tax_rate": null
+    }
+  ]
+}

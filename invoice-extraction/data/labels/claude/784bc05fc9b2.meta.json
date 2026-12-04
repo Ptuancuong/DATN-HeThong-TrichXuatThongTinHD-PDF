@@ -1,0 +1,19 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [
+    "items.amount",
+    "items.tax_rate",
+    "total_before_tax",
+    "tax_breakdown"
+  ],
+  "issues": [],
+  "notes": "Mẫu cũ TT32 (khách sạn). Cột thành tiền từng đêm in 6.917.402 = giá ĐÃ gồm phí phục vụ + VAT; tiền phòng trước thuế lấy từ 'Cộng' 12.200.000 chia đều 2 đêm. Phí phục vụ 5% tách thành dòng riêng; total_before_tax = 12.200.000 + 610.004. HĐ thay thế HĐ số 0004568. Theo quy ước chốt 25/11: thành tiền dòng là giá trị suy ra.",
+  "reviewed": false,
+  "doc_id": "784bc05fc9b2",
+  "created_at": "2026-11-25T16:38:57",
+  "updated_at": "2026-11-25T16:38:57",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

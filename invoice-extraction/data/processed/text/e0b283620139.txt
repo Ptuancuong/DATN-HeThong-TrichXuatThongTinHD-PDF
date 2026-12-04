@@ -1,0 +1,53 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+VAT INVOICE
+Ngày (Day) 31 tháng (month) 03 năm (year) 2022 Ký hiệu (Serial No.): 1C22TTA
+MCQT cấp (Verification Code): 00241040081C224784A96929A27D513E90 Số (Invoice No.): 2160 (www.fast.com.vn)
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH TÁO ĐEN SHOP
+Mã số thuế (Tax Code): 0 1 0 9 2 3 3 7 8 9 0100727825
+Địa chỉ (Address): Số 28 ngách 50/119 ngõ 310 đường Nghi Tàm (Tổ 4 cụm 1), Phường Tứ Liên, Quận Tây Hồ, Thành
+phố Hà Nội, Việt Nam MST:
+Số tài khoản
+(Account No.): 111816666666, tại Ngân hàng Vietinbank - Chi nhánh Thanh Xuân nghiệp, Điện thoại (Phone):
+Họ tên người mua hàng (Buyer): Doanh
+Tên đơn vị (Company): CÔNG TY TNHH TIN HỌC NHẤT NAM lý
+Mã số thuế (Tax Code): 0 1 0 2 7 7 5 2 4 6 Đồng tiền thanh toán (Payment currency): VND Quản
+Địa chỉ (Address): Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng , Hà Nội mềm
+Số tài khoản (Account No.): Hình thức thanh toán (Method of Payment): TM/CK
+Phần
+phần Stt Tên hàng hóa, dịch vụ Đvt Số lượng Đơn giá Thành tiền Imei ID, Serial No No. Item Unit Quantity Price Amount Cổ
+ty
+1 2 3 4 5 6 7=5x6 Công
+1 Máy tính xách tay 16-inch MacBook Cái 1 56.809.091 56.809.091 tử:
+Pro: Apple M1 Pro chip with 10-core điện LF6JYHQQRY
+CPU and 16-core GPU, 512GB SSD - đơn Space Grey
+hóa
+pháp
+giải
+cấp
+cung
+vị
+Đơn
+
+Cộng tiền hàng (Total Amount): 56.809.091
+Thuế suất GTGT (VAT Rate): 10% Tiền thuế GTGT (VAT): 5.680.909
+Tổng cộng tiền thanh toán (Total): 62.490.000
+Số tiền viết bằng chữ: Sáu mươi hai triệu, bốn trăm chín mươi nghìn đồng chẵn
+Amount (in words)
+
+Người mua hàng Người bán hàng
+Buyer Seller
+(Ký, họ tên) (Ký, họ tên, đóng dấu)
+(Signature, full name) (Signature, full name, seal)
+
+Ký bởi: CÔNG TY TNHH TÁO ĐEN
+(Signed by) SHOP
+
+Ký ngày: 31/03/2022
+(Date)
+
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn)
+(Please do check, compare when issuing, delivering and receiving invoice)
+
+Mã tra cứu hóa đơn (Invoice code): 3W0 9DD 53D 55W
+Tra cứu tại (Search on): https://einvoice.fast.com.vn

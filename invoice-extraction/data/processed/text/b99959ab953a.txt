@@ -1,0 +1,76 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+Ký hiệu (Serial): C22TVP
+(VAT INVOICE)
+Số (No.): 00002965
+Ngày (day) 25 tháng (month) 09 năm (year) 2022
+
+Đơn vị bán hàng (Issued): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS
+Mã số thuế (Tax code): 0 3 1 3 1 6 8 5 1 5 - 0 0 3
+Địa chỉ (Address): Số 11B Ngõ Bảo Khánh, Phường Hàng Trống - Hoàn Kiếm - Thành phố Hà Nội
+Điện thoại (Phone number): 02836220500 Fax:
+Số tài khoản (Account No.): 1301-000-152-1501 tại Ngân hàng BIDV - CN Sở Giao Dịch 2
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị (Company's name): Công ty TNHH tin học Nhất Nam
+Mã số thuế (VAT code): 0 1 0 2 7 7 5 2 4 6
+Địa chỉ (Address): Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Mã của Cơ quan thuế: 00904A692214B24C688099CCA1C33FEBA0
+
+Thành tiền trước Thuế suất Tiền thuế Thành tiền sau
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá
+thuế GTGT GTGT GTGT thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price)
+(Amount excluding VAT) (VAT rate) (VAT amount) (Amount including VAT)
+
+Dịch vụ ăn uống theo bill số
+DV
+098641 - 25/09/2022
+
+Salad cá hồi, bơ và phô mai
+1 Phần 1 148.000 148.000 8% 11.840 159.840
+Ricotta kèm xốt đậu nành
+
+(H) Pizza 4 loại phô mai nhà
+2 Phần 1 120.000 120.000 8% 9.600 129.600
+làm
+
+3 Coca Cola Phần 1 32.000 32.000 8% 2.560 34.560
+
+Mì Ý xốt kem với cua và xốt cà
+4 Phần 1 248.000 248.000 8% 19.840 267.840
+chua
+
+(H) Pizza Sashimi cá hồi kèm
+5 Phần 1 135.000 135.000 8% 10.800 145.800
+phô mai Ricotta và xốt hành
+
+Tổng hợp Thuế suất Trị giá trước thuế GTGT Tiền thuế GTGT Trị giá thanh toán
+(Summary) (VAT rate) (Amount excluding VAT) (VAT amount) (Amount including VAT)
+
+Hàng hóa không chịu thuế: 0 \ 0
+
+Hàng hóa chịu thuế: 0% 0 0 0
+
+Hàng hóa chịu thuế: 8% 683.000 54.640 737.640
+
+Hàng hóa chịu thuế: 10% 0 0 0
+
+Tổng cộng tiền thanh toán (Total of payment): 737.640
+
+Tổng số tiền viết bằng chữ (Amount in words): Bảy trăm ba mươi bảy nghìn sáu trăm bốn mươi đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+(Signed digitally by)
+
+CHI NHÁNH CÔNG TY CỔ PHẦN
+PIZZA 4PS
+Ngày: 25/09/2022
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: S53FH3WF6Q7

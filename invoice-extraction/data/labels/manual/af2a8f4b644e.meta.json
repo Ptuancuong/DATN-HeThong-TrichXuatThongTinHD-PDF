@@ -1,0 +1,23 @@
+{
+  "annotator": "cường",
+  "split": "dev",
+  "mode": "label",
+  "prefilled_fields": [
+    "buyer_name",
+    "buyer_tax_code",
+    "currency"
+  ],
+  "derived_fields": [],
+  "issues_acknowledged": [],
+  "notes": "",
+  "tool_version": "1",
+  "prelabel": "claude-opus-5-5",
+  "changed_from_prelabel": [],
+  "doc_id": "af2a8f4b644e",
+  "created_at": "2026-11-26T04:38:23",
+  "updated_at": "2026-11-26T04:38:23",
+  "seconds_spent": 12.0,
+  "n_saves": 1,
+  "prelabel_derived_fields": [],
+  "derived_backfilled": "2026-11-26"
+}

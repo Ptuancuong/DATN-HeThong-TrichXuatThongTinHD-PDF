@@ -1,0 +1,139 @@
+CÔNG TY CỔ PHẦN CHUỖI NHÀ HÀNG SVN
+
+Địa chỉ(Address): Số 48 phố Đào Tấn, Phường Cống Vị, Quận Ba Đình, Thành phố Hà Nội, Việt
+
+Nam
+Mã số thuế(Tax code): 0110271789
+
+Điện thoại (Tel): 024.6269.0611
+
+Số tài khoản (A/C No):
+
+Mở tại (At):
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+Ký hiệu (Serial No): 1C25MCK
+(Bản thể hiện của hóa đơn điện tử)
+Số(No.): 4124
+Ngày (date) 06 tháng (month) 06 năm (year) 2025
+
+Mã của cơ quan thuế: M1-25-HCLAD-10000207736
+
+Họ tên người mua hàng (Buyer's fullname):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế(Tax code): 0102775246
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Số tài khoản (A/C No): Tại (At):
+
+Tiền chiết Thuế Tiền
+Thành tiền Thành tiền có
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá khấu suất thuế
+(Amount before thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price) (Discount (VAT (VAT
+VAT) (Amount)
+amount) rate) amount)
+
+1 2 3 4 5 6 = 4 x 5 7 8 9 = 6 x 8 10 = (6 - 7) + 9
+
+Seafood Chowder ( Súp
+1 Đĩa 1 29.000 29.000 2.123 8% 2.150 29.027
+Hải Sản )
+
+French Fried ( Khoai Tây
+2 Đĩa 1 49.000 49.000 3.587 8% 3.633 49.046
+Chiên )
+
+3 Steak & Frite Đĩa 1 249.000 249.000 18.228 8% 18.462 249.234
+
+4 Mỳ Ý Sốt Kem Nấm Đĩa 1 129.000 129.000 9.444 8% 9.564 129.120
+
+Mỳ Ý Cá Hồi & Mực Sốt
+5 Đĩa 1 149.000 149.000 10.908 8% 11.047 149.139
+Tomyum
+
+6 Nước Ép Dưa Hấu Ly 1 39.000 39.000 2.855 8% 2.892 39.037
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: 64_250606195119AD6GS
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - MST: 0106026495 - Hotline: 0901 80 16 18)
+Trang 1/2CÔNG TY CỔ PHẦN CHUỖI NHÀ HÀNG SVN
+
+Địa chỉ(Address): Số 48 phố Đào Tấn, Phường Cống Vị, Quận Ba Đình, Thành phố Hà Nội, Việt
+
+Nam
+Mã số thuế(Tax code): 0110271789
+
+Điện thoại (Tel): 024.6269.0611
+
+Số tài khoản (A/C No):
+
+Mở tại (At):
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+Ký hiệu (Serial No): 1C25MCK
+(Bản thể hiện của hóa đơn điện tử)
+Số(No.): 4124
+Ngày (date) 06 tháng (month) 06 năm (year) 2025
+
+Mã của cơ quan thuế: M1-25-HCLAD-10000207736
+
+Họ tên người mua hàng (Buyer's fullname):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế(Tax code): 0102775246
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Số tài khoản (A/C No): Tại (At):
+
+Tiền chiết Thuế Tiền
+Thành tiền Thành tiền có
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá khấu suất thuế
+(Amount before thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price) (Discount (VAT (VAT
+VAT) (Amount)
+amount) rate) amount)
+
+1 2 3 4 5 6 = 4 x 5 7 8 9 = 6 x 8 10 = (6 - 7) + 9
+
+7 Nước Ép Dứa Ly 1 39.000 39.000 2.855 8% 2.892 39.037
+
+Tổng tiền hàng (Total amount): 683.000
+
+Tổng tiền chiết khấu (Total discount): 50.000
+
+Tổng tiền chưa thuế GTGT (Amount without VAT): 633.000
+
+Tổng tiền thuế GTGT (VAT amount): 50.640
+
+Tổng cộng tiền thanh toán (Total payment): 683.640
+
+Số tiền viết bằng chữ(In words):Sáu trăm tám mươi ba nghìn sáu trăm bốn mươi đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+
+(Sign, Fullname) (Sign, Fullname)
+
+Signature valid
+
+Được ký bởi: CÔNG TY CỔ PHẦN CHUỖI NHÀ HÀNG SVN
+
+Ngày ký: 06/06/2025 08:53 PM
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: 64_250606195119AD6GS
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - MST: 0106026495 - Hotline: 0901 80 16 18)
+Tiep theo trang truoc - trang 2/2

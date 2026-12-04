@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C23TAQ",
+  "number": "821",
+  "issue_date": "2023-02-26",
+  "tax_authority_code": "005C4E3F0A457142EA912DCBD422FC8F2C",
+  "seller_name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI VÀ DỊCH VỤ SBO VIỆT NAM",
+  "seller_tax_code": "0106840873",
+  "seller_address": "Số 11, nhà H9, TT trường ĐHSP Hà Nội, Phường Dịch Vọng Hậu, Quận Cầu Giấy, Thành Phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 502000.0,
+  "total_tax": 50200.0,
+  "total_discount": null,
+  "total_payment": 552200.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 502000.0,
+      "tax_amount": 50200.0
+    }
+  ],
+  "items": []
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "method": "m1a",
+    "templates": [
+      "bkav_tonghop",
+      "easyinvoice",
+      "minvoice_selectpdf",
+      "misa_hiqpdf_congtienhang",
+      "misa_hiqpdf_tonghop",
+      "thaison_congtienhang",
+      "thaison_tongcong",
+      "viettel_fop"
+    ],
+    "input": "text layer + bbox (PyMuPDF)",
+    "hardware": {
+      "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "os": "Windows-11-10.0.26200-SP0",
+      "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 621.40"
+    },
+    "started": "2026-12-03T02:07:20",
+    "n_docs": 240
+  },
+  {
+    "method": "m1a",
+    "templates": [
+      "bkav_tonghop",
+      "easyinvoice",
+      "minvoice_selectpdf",
+      "misa_hiqpdf_congtienhang",
+      "misa_hiqpdf_tonghop",
+      "thaison_congtienhang",
+      "thaison_tongcong",
+      "viettel_fop"
+    ],
+    "input": "text layer + bbox (PyMuPDF)",
+    "hardware": {
+      "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "os": "Windows-11-10.0.26200-SP0",
+      "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 621.40"
+    },
+    "started": "2026-12-03T02:07:41",
+    "n_docs": 121
+  }
+]

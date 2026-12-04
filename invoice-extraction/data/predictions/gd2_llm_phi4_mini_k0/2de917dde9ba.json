@@ -1,0 +1,163 @@
+{
+  "template_code": "1",
+  "series": "K26TUL",
+  "number": "315494",
+  "issue_date": "2026-07-18",
+  "tax_authority_code": "0315304731",
+  "seller_name": "CÔNG TY TNHH UNIQLO VIỆT NAM / UNIQLO VIET NAM CO., LTD",
+  "seller_tax_code": null,
+  "seller_address": "Tầng 1, 2 và 3, Tòa nhà Hanoitourist, số 01 phố Bà Triệu, Phường Cửa Nam, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 314815.815,
+  "total_tax": 265185.0,
+  "total_discount": null,
+  "total_payment": 3410000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 314815.815,
+      "tax_amount": 265185.0
+    },
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "0%",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "0%",
+      "taxable_amount": 148.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "KKKNT",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "W ÁO SƠ-MI Cái 1",
+      "unit": "unit",
+      "quantity": 1.0,
+      "unit_price": 635.185,
+      "amount": 635.185,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "W ÁO THUN UT Cái 1",
+      "unit": "unit",
+      "quantity": 1.0,
+      "unit_price": 362.037,
+      "amount": 362.037,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "M QUẦN LÓT Cái 1",
+      "unit": "unit",
+      "quantity": 1.0,
+      "unit_price": 116.667,
+      "amount": 116.667,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "BT PYJAMA Cái 1",
+      "unit": "unit",
+      "quantity": 1.0,
+      "unit_price": 271.296,
+      "amount": 271.296,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "MŨ LƯỠI TRAI Cái 1",
+      "unit": "unit",
+      "quantity": 1.0,
+      "unit_price": 362.037,
+      "amount": 362.037,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "W ÁO SƠ-MI Cái 1",
+      "unit": "unit",
+      "quantity": 1.0,
+      "unit_price": 635.185,
+      "amount": 635.185,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "M ÁO THUN UT Cái 1",
+      "unit": "unit",
+      "quantity": 1.0,
+      "unit_price": 362.037,
+      "amount": 362.037,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "BT PYJAMA Cái 1",
+      "unit": "unit",
+      "quantity": 1.0,
+      "unit_price": 271.296,
+      "amount": 271.296,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "K ÁO THUN Cái 1",
+      "unit": "unit",
+      "quantity": 1.0,
+      "unit_price": 180.556,
+      "amount": 180.556,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "M QUẦN LÓT Cái 1",
+      "unit": "unit",
+      "quantity": 1.0,
+      "unit_price": 116.667,
+      "amount": 116.667,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "Shopping Bag Cái 1",
+      "unit": "bag",
+      "quantity": 1.0,
+      "unit_price": 1.852,
+      "amount": 1.852,
+      "tax_rate": "8%"
+    }
+  ]
+}

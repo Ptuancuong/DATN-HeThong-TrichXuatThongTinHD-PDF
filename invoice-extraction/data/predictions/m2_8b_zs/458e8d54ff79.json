@@ -1,0 +1,118 @@
+{
+  "template_code": "1",
+  "series": "C23TSN",
+  "number": "341",
+  "issue_date": "2023-04-10",
+  "tax_authority_code": "006C1E86D7A5444360AC47258918B8FC46",
+  "seller_name": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI VÀ DỊCH VỤ SONG NGUYỄN",
+  "seller_tax_code": "0107410496",
+  "seller_address": "Số B32, ngõ 66, Phố Dịch Vọng Hậu, Phường Dịch Vọng Hậu, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1795000.0,
+  "total_tax": 179500.0,
+  "total_discount": null,
+  "total_payment": 1974500.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 1795000.0,
+      "tax_amount": 179500.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dẻ sườn non",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 320000.0,
+      "amount": 320000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Lõi vai bò",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 280000.0,
+      "amount": 280000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Lòng tống hợp",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 165000.0,
+      "amount": 165000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Ba chỉ heo sốt cay",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 150000.0,
+      "amount": 150000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Nấm đùi gà nướng",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 50000.0,
+      "amount": 50000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Nước ép Ồi hồng",
+      "unit": "Bình",
+      "quantity": 1.0,
+      "unit_price": 320000.0,
+      "amount": 320000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Nước dưa hấu",
+      "unit": "Ly",
+      "quantity": 1.0,
+      "unit_price": 55000.0,
+      "amount": 55000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Sườn non hảo hạng",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 350000.0,
+      "amount": 350000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Mỳ lạnh nước Bát",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 105000.0,
+      "amount": 105000.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

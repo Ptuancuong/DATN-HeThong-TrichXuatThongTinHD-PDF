@@ -1,0 +1,57 @@
+Mã của Cơ quan thuế: 004AC37293741646BCA0B81B8FD17BA057
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG/VAT INVOICE
+
+TÊN KHÁCH HÀNG/ CUSTOMER NAME MẪU SỐ/DOCUMENT NO:
+CONG TY TNHH TIN HOC NHAT NAM .
+NGÀY HÓA ĐƠN/ISSUE DATE: 31/08/2022
+
+ĐỊA CHỈ/ADDRESS: SO 18 NGACH 41/82 PHO VONG, PHUONG TRANG/PAGE: 1/1
+DONG TAM, QUAN HAI BA TRUNG, HA NOI
+MẪU SỐ/SIGN OF INVOICE: 1
+MÃ SỐ THUẾ/TAXCODE: 0 1 0 2 7 7 5 2 4 6
+KÝ HIỆU/ SERIES: C22TMC
+
+SỐ/NO: 0250364
+
+CHI NHÁNH CÔNG TY TNHH MITRA ADIPERKASA VIỆT NAM
+TẠI HÀ NỘI
+
+Số 125-127 Phố Bà Triệu, Phường Nguyễn Du, Quận Hai Bà Trưng,
+Thành phố Hà Nội, Việt Nam
+
+MA SO THUE/TAXCODE: 0 3 1 2 8 8 6 9 4 7 - 0 0 1
+
+SỐ ĐƠN HÀNG/ORDER NUMBER: 832957
+
+MÃ KHO/S.C: 12272
+
+STT/ SỐ THAM KHẢO/ TÊN HÀNG HÓA/ ĐƠN GIÁ/ ĐƠN VỊ TÍNH/ SỐ LƯỢNG/ THÀNH TIỀN/
+
+No REFERENCE DESCRIPTION UNIT PRICE UNIT QUANTITY AMOUNT
+
+1 0132369880054 NON 184.259 Cái/PCS 1 184.259
+
+2 0585475061506 AO JACKET CHONG GI 1.110.185 Cái/PCS 1 1.110.185
+
+THÀNH TIỀN CHƯA THUẾ/ THUẾ SUẤT/ TIỀN THUẾ GTGT/
+TOTAL AMOUNT WITHOUT VAT VAT RATE VAT AMOUNT
+
+1.294.444 8% 103.556
+
+THÀNH TIỀN CÓ THUẾ/ 1.398.000
+TOTAL AMOUNT WITH VAT Một triệu ba trăm chín mươi tám nghìn
+đồng chẵn
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+(Signed digitally by)
+
+CHI NHÁNH CÔNG TY TNHH MITRA
+ADIPERKASA VIỆT NAM TẠI HÀ NỘI
+Ngày: 31/08/2022
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: W4Y7QA60KK3

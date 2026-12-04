@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C22TNT",
+  "number": "1137",
+  "issue_date": "2022-04-08",
+  "tax_authority_code": "00F548929ADD9B4C069760E630E76F9F89",
+  "seller_name": "CHI NHÁNH 3 CÔNG TY CỔ PHẦN V LOTUS HOLDINGS",
+  "seller_tax_code": "0312225168",
+  "seller_address": "10 Đường 23, Khu phố 2, Phường An Khánh, Thành phố Thủ Số: 1137",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam.",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 196000.0,
+  "total_tax": 15680.0,
+  "total_discount": null,
+  "total_payment": 211680.0,
+  "tax_breakdown": [],
+  "items": []
+}

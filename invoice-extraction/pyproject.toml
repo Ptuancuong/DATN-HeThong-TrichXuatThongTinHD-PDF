@@ -1,0 +1,9 @@
+[project]
+name = "invoice-extraction"
+version = "0.1.0"
+description = "Trích xuất thông tin hóa đơn GTGT điện tử (PDF): so sánh phương pháp truyền thống và AI end-to-end"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

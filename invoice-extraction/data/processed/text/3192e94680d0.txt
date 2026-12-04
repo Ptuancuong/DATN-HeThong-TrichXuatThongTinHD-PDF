@@ -1,0 +1,81 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C22TYC
+(VAT INVOICE) Số(No.): 00002592
+
+Ngày (Date) 08 tháng (month) 05 năm (year) 2022
+
+Mã CQT (Code): 0040AA19919D6A424393AED5B98241F1D8
+
+CÔNG TY TNHH HAI DI LAO VIET NAM HOLDINGS
+
+Mã số thuế(Tax code): 0108392659
+
+Địa chỉ(Address): Phòng A10, tầng 29, Toà Đông, 29-01 Lotte Center Hà Nội, Số 54 Liễu Giai, Phường Cống Vị, Quận Ba Đình, Thành phố Hà Nội,
+
+Việt Nam
+
+Điện thoại (Tel): 0919 309 046 Email: hoadondientuhaidilao@gmail.com
+
+Số tài khoản (Bank account):
+
+Họ tên người mua hàng (Buyer):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế(Tax code): 0102775246
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+
+Hình thức thanh toán (Payment method): TM/CK
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+(No) (Name of goods and services) (Unit) (Quantity) (Unit price) (Amount)
+
+1 Lẩu dầu cay không vụn phần 1,00 70.000 70.000
+
+2 Lẩu nấm phần 1,00 40.000 40.000
+
+3 Tempura Tôm Phần 1,00 50.000 50.000
+
+4 Nấm linh chi nâu Phần 2,00 40.000 80.000
+
+5 Thịt dê Haidilao Nửa Phần 1,00 90.000 90.000
+
+6 Cơm hải sản Phần 1,00 50.000 50.000
+
+7 Mì ăn liền Phần 1,00 10.000 10.000
+
+8 Thịt bắp bò ( nửa phần) Nửa Phần 1,00 80.000 80.000
+
+9 Thịt Bò HaiDilao Nửa Phần 1,00 100.000 100.000
+
+10 Đồ uống tự chọn Phần 2,00 10.000 20.000
+
+11 Gia vị tự chọn Phần 2,00 30.000 60.000
+
+Cộng tiền hàng (Total amount excl. VAT): 650.000
+
+Thuế suất GTGT (VAT rate): 8 % Tiền thuế GTGT (VAT amount): 52.000
+
+Tổng tiền thanh toán (Total amount): 702.000
+
+Số tiền viết bằng chữ(Total amount in words): Bảy trăm linh hai nghìn đồng chẵn.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ, tên) (Ký, ghi rõ họ, tên)
+
+(Signature, full name) (Signature, full name)
+
+Signature Valid
+
+Ký bởi (Signed By): CÔNG TY TNHH HAI DI
+
+LAO VIET NAM HOLDINGS
+
+Ký ngày (Signing Date): 08/05/2022
+
+Tra cứu tại Website (Search in website): https://www.meinvoice.vn/tra-cuu - Mã tra cứu hóa đơn (Invoice code): B9I6FN20X5R
+
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn) (You need to check invoice when issuing, delivering and receiving)
+
+Phát hành bởi phần mềm MISA meInvoice - Công ty Cổ phần MISA (www.misa.vn) - MST 0101243150

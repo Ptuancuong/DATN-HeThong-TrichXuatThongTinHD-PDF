@@ -1,0 +1,74 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+(Bản thể hiện của hóa đơn điện tử) Ký hiệu (Serial No): 1C25MAA
+(Electronic invoice display) Số(No.): 1833
+
+Ngày (date) 15 tháng (month) 12 năm (year) 2025
+
+Mã của cơ quan thuế: M1-25-YD6BZ-00000001834
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH TTM VIETNAM
+
+Mã số thuế(Tax code): 0110222742
+
+Địa chỉ(Address): C002, Tháp The Manor, Đường Mễ Trì, Phường Từ Liêm, Thành phố Hà Nội, Việt Nam
+
+Điện thoại (Tel): Email:
+
+Số tài khoản (A/C No):
+
+Họ tên người mua hàng (Buyer's fullname):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế(Tax code): 0102775246
+
+Căn cước công dân (Identity Card):
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Số tài khoản (A/C No): Tại (At):
+
+Thành tiền Thuế
+Thành tiền
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá chưa thuế suất Tiền thuế
+sau thuế
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount before (VAT (VAT amount)
+(VAT amount)
+VAT) rate)
+
+set mỳ tan tan truyền thống 1
+1 set 1 159.000 159.000 8% 12.720 171.720
+người size lớn
+
+2 sủi gà mini đĩa 1 50.000 50.000 8% 4.000 54.000
+
+Thuế suất
+Tổng hợp Tổng tiền chưa thuế Tổng tiền thuế Giá trị thanh toán
+(VAT
+(Summary) (Amount before VAT) (VAT amount) (Total amount)
+rate)
+
+Tổng tiền chịu thuế suất (Total amount) : 8% 209.000 16.720 225.720
+
+Tổng cộng tiền thanh toán (Total payment): 209.000 16.720 225.720
+
+Tổng số tiền viết bằng chữ: Hai trăm hai mươi lăm nghìn bảy trăm hai mươi đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+
+(Sign, Fullname) (Sign, Fullname)
+
+Signature valid
+
+Được ký bởi: CÔNG TY TNHH TTM VIETNAM
+
+Ngày ký: 15/12/2025 05:24 PM
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: 6B7AB261
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - MST: 0106026495 - Hotline: 0901 80 16 18)

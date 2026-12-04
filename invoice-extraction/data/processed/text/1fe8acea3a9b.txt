@@ -1,0 +1,57 @@
+CÔNG TY CỔ PHẦN BKAV
+
+Mã số thuế (Tax Code): 0101360697
+
+Địa chỉ (Address): Tầng 2, tòa nhà HH1 - Khu đô thị Yên Hòa, P. Cầu Giấy, TP. Hà Nội, Việt Nam
+Điện thoại (Phone): 02437632552 Email : eHoadon@bkav.com
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số - Ký hiệu (Serial No.): 1C26TAB
+Số (Invoice No): 00060480
+(VAT INVOICE)
+
+Ngày (day) 26 tháng (month) 08 năm (year) 2026
+Mã của Cơ quan thuế: 0078BCF4554AD540B293F3D00B29B482B6
+
+Người mua (Buyer):
+
+CCCD (Citizen ID): Số hộ chiếu (Passport):
+Đơn vị (Co. name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế (Tax Code): 0102775246 Mã số ĐVCQHNS (Budget unit code):
+
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Hình thức thanh toán (Pay. method): Tiền mặt/Chuyển khoản
+Số tài khoản (Account No.):
+
+Thuế
+STT Tên hàng hóa, dịch vụ ĐVT SL Đơn giá Thành tiền Tiền thuế
+suất
+(No.) (Description) (Unit) (Quantity) (Unit Price) (Amount) (Tax Amount)
+(Tax Rate)
+
+1 2 3 4 5 6 = 4 x 5 7 8 = 6 x 7
+
+1 Dịch vụ kê khai thuế điện tử Bkav TVAN FGH Gói 1 1.173.000 1.173.000 8% 93.840
+
+Cộng tiền hàng (Sub total) 1.173.000
+
+Cộng tiền thuế GTGT (Budget unit code) 93.840
+
+Tổng cộng tiền thanh toán (Total payment) 1.266.840
+
+Số tiền viết bằng chữ (Amount in words): Một triệu hai trăm sáu mươi sáu nghìn tám trăm bốn mươi đồng chẵn
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+(Signed digitally by)
+
+CÔNG TY CỔ PHẦN BKAV
+
+Ngày: 26/08/2026
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: PWMEA1DRKQA

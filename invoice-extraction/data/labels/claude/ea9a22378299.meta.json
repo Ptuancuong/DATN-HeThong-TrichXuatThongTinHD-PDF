@@ -1,0 +1,16 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [
+    "items.tax_rate"
+  ],
+  "issues": [],
+  "notes": "Có địa điểm kinh doanh cửa hàng Ittonken; lấy tên/địa chỉ chi nhánh. Thuế suất in một lần cho cả HĐ; điền cho từng dòng.",
+  "reviewed": false,
+  "doc_id": "ea9a22378299",
+  "created_at": "2026-11-25T16:40:32",
+  "updated_at": "2026-11-25T16:40:32",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

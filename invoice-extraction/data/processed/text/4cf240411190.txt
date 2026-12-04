@@ -1,0 +1,57 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE) Ký hiệu (Serial): 1K26TNN
+Ngày(Date) 18 tháng(month) 03 năm(year) 2026 Số(No.): 1382863
+(BẢN THỂ HIỆN CỦA HÓA ĐƠN ĐIỆN TỬ)
+(EINVOICE DISPLAY VERSION)
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH S-RETAIL VN
+Mã số thuế(Tax code): 0 3 1 6 6 0 6 8 2 3
+Địa chỉ(Address): Tầng 24, Tòa nhà Saigon Centre 2, 67 Lê Lợi, Phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh, Việt Nam
+Điện thoại (Tel): 02873081221 Fax:
+Số tài khoản (Bank A/C) :
+
+Người mua hàng (Buyer):
+Tên đơn vị(Company): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế(Tax code): 0102775246
+Địa chỉ(Address): Số 18 ngách 41/82 Phố Vọng, Phường Bạch Mai, Hà Nội
+Hình thức thanh toán (Payment method): TM/CK
+Số tài khoản (Bank A/C) : www.einvoice.vn)
+
+-Đơn hàng số(S.O. N) : 26031585Y47GM4
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Thuế suất Số lượng Đơn giá Thành tiền Tiền thuế
+(No.) (Description) (Unit) (VAT rate) (Quantity) (Unit price) (Amount) (VAT amount) 1 2 3 4 5 6 = 4 x 5 0101300842
+Nước Giặt OMO Matic Cho MST:
+1 Quần Áo Bé Yêu 4,1kg/túi:Chính Sản phẩm 8% 2 211.111 422.222 33.778 -
+hãng Sơn
+Bọt Tuyết Siêu Mạnh Tẩy Bồn
+Cầu và Nhà Vệ Sinh Vim | Diệt Thái
+2 Sản phẩm 8% 3 41.358 124.074 9.926
+99,9% Vi Khuẩn (500ml):Chính nghệ hãng
+Nước Xả Vải Comfort Dịu Nhẹ 3 Sản phẩm 8% 1 225.926 225.926 18.074 công
+Túi 3,6L:Thơm Dịu Êm
+Bọt tuyết lau bếp Sunlight triển
+POWERFOAM - Đánh bay dầu Phát
+4 mỡ 100%, siêu tiện trong 5 giây Sản phẩm 8% 1 33.333 33.333 2.667
+| 500ml:Bọt tuyết TNHH POWERFOAM
+ty
+Thuế suất thuế GTGT Tiền hàng trước thuế Tiền thuế Tổng thanh toán
+(VAT rate) (Amount before VAT) (VAT amount) (Total payment) Công
+Không chịu thuế(None VAT):
+Thuế suất 0% (VAT 0%): EInvoice,Thuế suất 5% (VAT 5%):
+Thuế suất 8% (VAT 8%): 805.555 64.445 870.000 mềm
+Thuế suất 10% (VAT 10%): phần
+Tổng cộng (Total): 805.555 64.445 870.000
+bởi
+Số tiền viết bằng chữ(Total amount in words): Tám trăm bảy mươi nghìn đồng
+(Xuất Người mua hàng (Buyer) Người bán hàng (Seller)
+(Chữ ký số (nếu có)) (Chữ ký điện tử, Chữ ký số)
+(Digital signature (if any)) (E-Signature, Digital signature)
+
+Signature Valid
+Ký bởi: CÔNG TY TNHH S-RETAIL VN
+Ký ngày: 18/03/2026
+
+Mã nhận hóa đơn (Code for checking): KB4BX8ZVX tra cứu tại (Tracking): https://srt.tracuuhoadon.online/
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn / Need to check, compare when making, delivering, receiving invoices)
+Trang 1/1

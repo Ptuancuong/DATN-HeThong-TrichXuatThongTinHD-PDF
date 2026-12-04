@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MTM",
+  "number": "5805",
+  "issue_date": "2026-05-18",
+  "tax_authority_code": "M1-26-RCYGE-04018090677",
+  "seller_name": "CÔNG TY TNHH NEWCO 2",
+  "seller_tax_code": "0319149043",
+  "seller_address": "15B/8, đường Lê Thánh Tôn, Phường Sài Gòn, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, phường bạch mai, hà nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 455555.0,
+  "total_tax": 36445.0,
+  "total_discount": null,
+  "total_payment": 492000.0,
+  "tax_breakdown": [],
+  "items": []
+}

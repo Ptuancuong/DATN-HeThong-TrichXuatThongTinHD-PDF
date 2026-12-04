@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C23TKP",
+  "number": "00015659",
+  "issue_date": "2023-03-26",
+  "tax_authority_code": "00B39D9D4B480C403F9353B1AB5AEA12D7",
+  "seller_name": "CÔNG TY TNHH KỸ NGHỆ PHÚC ANH",
+  "seller_tax_code": "0101417128",
+  "seller_address": "Số 152-154 Đường Trần Duy Hưng, Tổ 12, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Ví điện tử",
+  "currency": "VND",
+  "total_before_tax": 217273.0,
+  "total_tax": 21727.0,
+  "total_discount": null,
+  "total_payment": 239000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 217273.0,
+      "tax_amount": 21727.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Bàn phím DELL KB216B USB",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 217273.0,
+      "amount": 217273.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

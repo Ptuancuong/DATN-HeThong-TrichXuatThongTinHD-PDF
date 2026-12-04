@@ -1,0 +1,58 @@
+CÔNG TY TNHH TƯ VẤN SET UP & NHƯỢNG QUYỀN KBT
+
+Mã số thuế (Tax code): 0 1 0 9 9 9 2 8 7 4
+
+Địa chỉ (Address): Số 12 ngõ 167 phố Trương Định, Phường Tương Mai, Thành phố Hà Nội, Việt
+Nam
+
+HOÁ ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C26MVV
+(VAT INVOICE) Số (No.): 00007967
+Ngày (Date) 05 tháng (month) 07 năm (year) 2026
+MCQT :M1-26-OZTIB-00700007967
+
+Họ và tên người mua hàng (Buyer): .
+
+Tên đơn vị (Company's Name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế (Tax Code): 0102775246
+
+Hình thức thanh toán (Payment method): Tiền Mặt/Chuyển Khoản
+
+Ghi Chú (Note): .
+
+Thành Thành
+Tiền Thuế
+Tên hàng hóa, Số tiền Tiền thuế tiền sauSTT ĐVT Đơn giá chiết suất
+dịch vụ trước thuế GTGT thuế (No.) lượng (Unit Price) (Unit) khấu (Description) (Quantity) GTGT (Tax Amount) (Discount) GTGT (Tax Rate) GTGT
+(Amount) (Total Amount)
+1 Gỏi Cá Lăng Cửu Vị Suất 1 195.000 33.621 161.379 8% 12.910,32 174.289,32
+Gỏi tôm thái đầu chiên giòn (6
+2 Suất 1 195.000 33.621 161.379 8% 12.910,32 174.289,32
+tôm)
+3 Cơm ngao xào trứng lava Suất 1 135.000 23.276 111.724 8% 8.937,92 120.661,92
+4 Trà quất mật ong Cốc 1 55.000 9.482 45.518 8% 3.641,44 49.159,44
+
+Thành tiền trước thuế Cộng tiền thanh
+Tổng hợp Tiền thuế GTGT
+GTGT toán
+(Summary) (Tax Amount)
+(Amount before tax) (Total Amount)
+
+Tổng tiền chịu thuế suất 8%: 480.000 38.400 518.400
+
+Tổng cộng: 480.000 38.400 518.400
+
+Số tiền viết bằng chữ (Amount in words): Năm trăm mười tám nghìn bốn trăm đồng
+
+(Tra cứu hóa đơn điện tử tại: tracuuhoadon.ipos.vn, mã tra cứu: 4Ndon1cpfe)
+Người mua hàng Đơn vị bán hàng
+(Buyer)
+Signature Valid
+
+Ký bởi: CÔNG TY TNHH TƯ VẤN SET UP &
+NHƯỢNG QUYỀN KBT
+Ký ngày: 06 - 07 - 2026
+
+Khởi tạo từ phần mềm IPOS INVOICE - Công ty cổ phần IPOS.vn - MST: 0104789847 - SĐT : 19004766 - Website: ipos.vn

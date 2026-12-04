@@ -1,0 +1,14 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [],
+  "notes": "HÓA ĐƠN BÁN HÀNG (mẫu 2, hộ kinh doanh, MST 12 số): không có thuế GTGT nên total_before_tax/total_tax để trống. Dòng giảm 13.962 đ theo NQ 204/2025/QH15 → kind 3; Σ dòng − 13.962 = 2.678.038. Theo quy ước chốt 25/11: cách biểu diễn khoản giảm.",
+  "reviewed": false,
+  "doc_id": "15b58b068a63",
+  "created_at": "2026-11-25T16:32:15",
+  "updated_at": "2026-11-25T16:32:15",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

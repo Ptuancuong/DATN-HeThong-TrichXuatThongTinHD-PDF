@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C26TYY",
+  "number": "00002916",
+  "issue_date": "2026-04-05",
+  "tax_authority_code": "00D6561C35699249C7AAC3DA7556839476",
+  "seller_name": "CÔNG TY CỔ PHẦN HG FOOD VIỆT NAM",
+  "seller_tax_code": "0107852543",
+  "seller_address": "Số 8 ngõ 39 phố Tú Mỡ, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 110185.0,
+  "total_tax": 8815.0,
+  "total_discount": null,
+  "total_payment": 119000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 110185.0,
+      "tax_amount": 8815.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Mini mango deluxe",
+      "unit": "Sét",
+      "quantity": 1.0,
+      "unit_price": 110185.0,
+      "amount": 110185.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

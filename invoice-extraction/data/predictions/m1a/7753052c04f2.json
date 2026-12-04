@@ -1,0 +1,372 @@
+{
+  "template_code": "1",
+  "series": "C26MLT",
+  "number": "136901",
+  "issue_date": "2026-03-24",
+  "tax_authority_code": "M1-26-EYKQA-00001911798",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "222 đường Trần Duy Hưng, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1217000.0,
+  "total_tax": 97360.0,
+  "total_discount": null,
+  "total_payment": 1314360.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "NGO NEP SAY M.DUONG 160G-SME",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 43518.52,
+      "amount": null,
+      "tax_rate": "43.5198%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "DAU S.HOUSE I-MIX HU 200G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 35185.19,
+      "amount": null,
+      "tax_rate": "35.1858%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "KHO BO MIENG 100G HC",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 148148.15,
+      "amount": null,
+      "tax_rate": "148.149%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "KEO MINTZ PEPPERMINT 115G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 20462.96,
+      "amount": null,
+      "tax_rate": "20.4638%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "MI NHAT VI TOM CHUA CAY 80G VIFON",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 6296.3,
+      "amount": null,
+      "tax_rate": "6.2968%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "MI KIM CHI HAN QUOC KRF 100GR",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 11296.3,
+      "amount": null,
+      "tax_rate": "11.2968%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "MI BO CAY HAN QUOC KRF 100GR",
+      "unit": "Gói",
+      "quantity": 2.0,
+      "unit_price": 11296.3,
+      "amount": null,
+      "tax_rate": "22.5938%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "BDX RVHG HOP LE VI DUA 100G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 16203.7,
+      "amount": null,
+      "tax_rate": "16.2048%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "MI GAU DO GA SOI PHO HANH PHI 63G",
+      "unit": "Gói",
+      "quantity": 2.0,
+      "unit_price": 2407.41,
+      "amount": null,
+      "tax_rate": "4.8158%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "SOT STOKPOKKI OFOOD TRUYEN THONG 120G",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 22129.63,
+      "amount": null,
+      "tax_rate": "22.1308%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "SOT TOKPOKKI OFOOD VI PHO MAI 120G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 22222.22,
+      "amount": null,
+      "tax_rate": "22.2228%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "DAU HAO CHAY MAGGI NAM HUONG 820G",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 54166.67,
+      "amount": null,
+      "tax_rate": "54.1678%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "KEO NHAN DAU 80GR",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 6388.89,
+      "amount": null,
+      "tax_rate": "6.3898%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "TAO JABAN CAY 40G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 50462.96,
+      "amount": null,
+      "tax_rate": "50.4638%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "KEO NHAN CAM 80GR",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 6388.89,
+      "amount": null,
+      "tax_rate": "6.3898%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "NUOC XOT PHO MAI CAY KEWPIE 210ML",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 49537.04,
+      "amount": null,
+      "tax_rate": "49.5378%"
+    },
+    {
+      "line_no": 18,
+      "kind": 1,
+      "name": "LAP XUONG MQL VISSAN 200G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 43611.11,
+      "amount": null,
+      "tax_rate": "43.6118%"
+    },
+    {
+      "line_no": 19,
+      "kind": 1,
+      "name": "TUI BIO CO CUC DAI",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 20,
+      "kind": 1,
+      "name": "SCU MEN SONG PROBI 65ML*5",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 20462.96,
+      "amount": null,
+      "tax_rate": "20.4638%"
+    },
+    {
+      "line_no": 21,
+      "kind": 1,
+      "name": "SCU PROBI VIET QUAT 65ML*5",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 20462.96,
+      "amount": null,
+      "tax_rate": "20.4638%"
+    },
+    {
+      "line_no": 22,
+      "kind": 1,
+      "name": "SC LOFF BAVI CD 100G*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 16574.07,
+      "amount": null,
+      "tax_rate": "16.5748%"
+    },
+    {
+      "line_no": 23,
+      "kind": 1,
+      "name": "PHO MAI VQR 8P VI TRUYEN THONG 112G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 34444.44,
+      "amount": null,
+      "tax_rate": "34.4448%"
+    },
+    {
+      "line_no": 24,
+      "kind": 1,
+      "name": "XX VIEN PHO MAI CHV 300G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 64814.81,
+      "amount": null,
+      "tax_rate": "64.8158%"
+    },
+    {
+      "line_no": 25,
+      "kind": 1,
+      "name": "BANH GAO TOKBOKKI GREEN FOODS NHAN P.MAI 500G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 72222.22,
+      "amount": null,
+      "tax_rate": "72.2228%"
+    },
+    {
+      "line_no": 26,
+      "kind": 1,
+      "name": "HA CAO BAMBOO TOM 270G Theo phiếu thanh toán (ticket) số 014180273 ngày 24/03/2026",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 45277.78,
+      "amount": null,
+      "tax_rate": "45.2788%"
+    },
+    {
+      "line_no": 28,
+      "kind": 1,
+      "name": "SCU SUSU CAM 110ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 15277.78,
+      "amount": null,
+      "tax_rate": "15.2788%"
+    },
+    {
+      "line_no": 29,
+      "kind": 1,
+      "name": "SUA MILO 110ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 17500.0,
+      "amount": null,
+      "tax_rate": "17.5008%"
+    },
+    {
+      "line_no": 30,
+      "kind": 1,
+      "name": "O MAI MO XAO CAY HONG LAM 200G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 64351.85,
+      "amount": null,
+      "tax_rate": "64.3528%"
+    },
+    {
+      "line_no": 31,
+      "kind": 1,
+      "name": "STC LOF KUN CAM CO THACH 170ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 31296.3,
+      "amount": null,
+      "tax_rate": "31.2968%"
+    },
+    {
+      "line_no": 32,
+      "kind": 1,
+      "name": "STC KUN NHIET DOI 110ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 17685.19,
+      "amount": null,
+      "tax_rate": "17.6858%"
+    },
+    {
+      "line_no": 33,
+      "kind": 1,
+      "name": "SUA DALATMILK KD 180ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 33333.33,
+      "amount": null,
+      "tax_rate": "33.3338%"
+    },
+    {
+      "line_no": 34,
+      "kind": 1,
+      "name": "SUA TUOI LOF BA VI CD 180ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 30185.19,
+      "amount": null,
+      "tax_rate": "30.1858%"
+    },
+    {
+      "line_no": 35,
+      "kind": 1,
+      "name": "SUA TH MILK NGUYEN CHAT 110ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 22962.96,
+      "amount": null,
+      "tax_rate": "22.9638%"
+    },
+    {
+      "line_no": 36,
+      "kind": 1,
+      "name": "SKM ENCH ROMANTIC 40G",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 73148.15,
+      "amount": null,
+      "tax_rate": "73.1488%"
+    },
+    {
+      "line_no": 37,
+      "kind": 1,
+      "name": "CA COM RANG TOI OT Theo phiếu thanh toán (ticket) số 014180273 ngày 24/03/2026",
+      "unit": "Kg",
+      "quantity": 0.168,
+      "unit_price": 273148.15,
+      "amount": null,
+      "tax_rate": "45.8898%"
+    }
+  ]
+}

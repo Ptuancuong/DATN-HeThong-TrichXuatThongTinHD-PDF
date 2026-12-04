@@ -1,0 +1,53 @@
+{
+  "template_code": "1",
+  "series": "C25MYY",
+  "number": "00002687",
+  "issue_date": "2025-06-18",
+  "tax_authority_code": "M1-25-4PF69-00000002687",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ FBC",
+  "seller_tax_code": "0107098534",
+  "seller_address": "LK6C-04 Làng Việt Kiều Châu Âu, KĐT Mỗ Lao, Phường Mộ Lao, Quận Hà Đông, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 371341.0,
+  "total_tax": 19761.0,
+  "total_discount": null,
+  "total_payment": 391102.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 331526.0,
+      "tax_amount": 16576.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 39815.0,
+      "tax_amount": 3185.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Mù tạt Wasabi S&B cay nồng (43g)",
+      "unit": "Tuýp",
+      "quantity": 10000.0,
+      "unit_price": 39.815,
+      "amount": 39815.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Cá hồi Na Uy Fillet tươi- Fresh Salmon Fillet",
+      "unit": "kg",
+      "quantity": 0.498,
+      "unit_price": 665714.0,
+      "amount": 331526.0,
+      "tax_rate": "5%"
+    }
+  ]
+}

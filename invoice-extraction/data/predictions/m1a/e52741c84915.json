@@ -1,0 +1,21 @@
+{
+  "template_code": null,
+  "series": null,
+  "number": null,
+  "issue_date": null,
+  "tax_authority_code": null,
+  "seller_name": null,
+  "seller_tax_code": null,
+  "seller_address": null,
+  "buyer_name": null,
+  "buyer_tax_code": null,
+  "buyer_address": null,
+  "payment_method": null,
+  "currency": null,
+  "total_before_tax": null,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": []
+}

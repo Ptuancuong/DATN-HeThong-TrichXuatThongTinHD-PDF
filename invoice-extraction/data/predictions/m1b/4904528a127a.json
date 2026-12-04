@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "K24TBM",
+  "number": "3059",
+  "issue_date": "2024-08-02",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY CỔ PHẦN DU LỊCH VIỆT NAM VNTRAVEL",
+  "seller_tax_code": "0108886908",
+  "seller_address": "Tầng 11, tòa Peakview, số 36 Hoàng Cầu, Phường Ô Chợ Dừa, Quận Đống đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 5803703.0,
+  "total_tax": 464297.0,
+  "total_discount": null,
+  "total_payment": 6268000.0,
+  "tax_breakdown": [],
+  "items": []
+}

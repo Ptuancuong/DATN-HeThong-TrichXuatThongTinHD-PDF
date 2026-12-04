@@ -1,0 +1,102 @@
+{
+  "template_code": "1",
+  "series": "C24TTT",
+  "number": "00000761",
+  "issue_date": "2024-02-12",
+  "tax_authority_code": "00BE1E48CCE0B94C7490459B7E208B444A",
+  "seller_name": "CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS - NHÀ HÀNG PIZZA 4PS",
+  "seller_tax_code": "0313168515-006",
+  "seller_address": "Số 43 Tràng Tiền, Phường Tràng Tiền, Quận Hoàn Kiếm,Thành Phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 978912.0,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dịch vụ ăn uống theo bill số 337506 - 12/02/2024 Coca Cola",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 36000.0,
+      "amount": null,
+      "tax_rate": "36.0008%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Thơm",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 55000.0,
+      "amount": null,
+      "tax_rate": "55.0008%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Sushi cá hồi và phô mai Mozzarella",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 88000.0,
+      "amount": null,
+      "tax_rate": "88.0008%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Phô mai Camembert kẹp Mascarpone dầu nấm Truffle",
+      "unit": null,
+      "quantity": 2.0,
+      "unit_price": 45000.0,
+      "amount": null,
+      "tax_rate": "90.0008%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Mì Ý xốt kem với cua và xốt cà chua",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 129000.0,
+      "amount": null,
+      "tax_rate": "129.001%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Mì Ý xốt kem với cua và xốt cà chua",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 248000.0,
+      "amount": null,
+      "tax_rate": "248.001%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Salad phô mai Burrata kèm lá Rocket và Cà chua",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 178000.0,
+      "amount": null,
+      "tax_rate": "178.001%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Phí phụ thu 8% Giải pháp Hóa đơn Điện tử Hóa đơn Điện tử (HĐĐT)",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 82400.0,
+      "amount": null,
+      "tax_rate": "82.4008%"
+    }
+  ]
+}

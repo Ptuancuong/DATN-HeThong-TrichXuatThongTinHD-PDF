@@ -1,0 +1,108 @@
+{
+  "template_code": "1",
+  "series": "C24TTT",
+  "number": "00000761",
+  "issue_date": "2024-02-12",
+  "tax_authority_code": "00BE1E48CCE0B94C7490459B7E208B444A",
+  "seller_name": "CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS - NHÀ HÀNG PIZZA 4PS TRÀNG TIỀN",
+  "seller_tax_code": "0313168515-006",
+  "seller_address": "Số 43 Tràng Tiền, Phường Tràng Tiền, Quận Hoàn Kiếm,Thành Phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 906400.0,
+  "total_tax": 72512.0,
+  "total_discount": null,
+  "total_payment": 978912.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 906400.0,
+      "tax_amount": 72512.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Coca Cola",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 36000.0,
+      "amount": 36000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Thơm",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 55000.0,
+      "amount": 55000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Sushi cá hồi và phô mai",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 88000.0,
+      "amount": 88000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Phô mai Camembert kẹp",
+      "unit": "Phần",
+      "quantity": 2.0,
+      "unit_price": 45000.0,
+      "amount": 90000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Mì Ý xốt kem với cua và xốt cà chua",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 129000.0,
+      "amount": 129000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Mì Ý xốt kem với cua và xốt cà chua",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 248000.0,
+      "amount": 248000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Salad phô mai Burrata kèm lá Rocket và Cà chua",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 178000.0,
+      "amount": 178000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 2,
+      "name": "Phí phụ thu",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 82400.0,
+      "amount": 82400.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

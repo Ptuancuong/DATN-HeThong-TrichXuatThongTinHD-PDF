@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C22TLT",
+  "number": "00017259",
+  "issue_date": "2022-11-06",
+  "tax_authority_code": "008917CE7F4D0B43D2BA1DCC6FA5F80E31",
+  "seller_name": "CÔNG TY CỔ PHẦN ĐẦU TƯ CÔNG NGHỆ HACOM",
+  "seller_tax_code": "0101161194",
+  "seller_address": "Số 129 + 131, phố Lê Thanh Nghị, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 6044545.0,
+  "total_tax": 604455.0,
+  "total_discount": null,
+  "total_payment": 6649000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 6044545.0,
+      "tax_amount": 604455.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Màn hình máy tính Dell 27 Monitor - SE2723DS, powercord -42MSE2723DS",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 6044545.45,
+      "amount": 6044545.45,
+      "tax_rate": "10%"
+    }
+  ]
+}

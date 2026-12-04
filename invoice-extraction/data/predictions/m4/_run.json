@@ -1,0 +1,44 @@
+[
+  {
+    "method": "m4",
+    "rule": "m1b",
+    "llm": "m2_4b_fs",
+    "llm_cached": true,
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "quantization": "Q4_K_M",
+    "shots": [
+      "11c16b6772d7",
+      "df78552134b5"
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "hardware": {
+      "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "os": "Windows-11-10.0.26200-SP0",
+      "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 621.40"
+    },
+    "started": "2026-12-03T01:18:18",
+    "n_docs": 240
+  },
+  {
+    "method": "m4",
+    "rule": "m1b",
+    "llm": "m2_4b_fs",
+    "llm_cached": true,
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "quantization": "Q4_K_M",
+    "shots": [
+      "11c16b6772d7",
+      "df78552134b5"
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "hardware": {
+      "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "os": "Windows-11-10.0.26200-SP0",
+      "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 621.40"
+    },
+    "started": "2026-12-03T01:19:16",
+    "n_docs": 121
+  }
+]

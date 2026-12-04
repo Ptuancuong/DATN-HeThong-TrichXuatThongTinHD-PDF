@@ -1,0 +1,213 @@
+{
+  "template_code": "1",
+  "series": "C26MTV",
+  "number": "2059",
+  "issue_date": "2026-03-04",
+  "tax_authority_code": "M1-26-H4C2I-00000002059",
+  "seller_name": "CÔNG TY TNHH ẨM THỰC THIÊN VƯƠNG",
+  "seller_tax_code": "0108992494",
+  "seller_address": "GH 105, Tầng 1, Toà N01A, Dự án Goldenland, Số 275 Nguyễn Trãi, Phường Khương Đình, TP Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội,Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1299000.0,
+  "total_tax": 108480.0,
+  "total_discount": null,
+  "total_payment": 1407480.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1071000.0,
+      "tax_amount": 85680.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 228000.0,
+      "tax_amount": 22800.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Ba chỉ bò nướng",
+      "unit": "Xiên",
+      "quantity": 4.0,
+      "unit_price": 18000.0,
+      "amount": 72000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Bò dè sườn nướng",
+      "unit": "Xiên",
+      "quantity": 4.0,
+      "unit_price": 18000.0,
+      "amount": 72000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "mề gà nướng",
+      "unit": "Xiên",
+      "quantity": 4.0,
+      "unit_price": 15000.0,
+      "amount": 60000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Sụn gà nướng",
+      "unit": "Xiên",
+      "quantity": 4.0,
+      "unit_price": 18000.0,
+      "amount": 72000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Ốc xào",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 98000.0,
+      "amount": 98000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "chim lợn nướng",
+      "unit": "Xiên",
+      "quantity": 4.0,
+      "unit_price": 22000.0,
+      "amount": 88000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Thịt bò nướng",
+      "unit": "Xiên",
+      "quantity": 4.0,
+      "unit_price": 18000.0,
+      "amount": 72000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "măng xào",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 60000.0,
+      "amount": 60000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "rong biển muối",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 38000.0,
+      "amount": 38000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Cà tím nướng",
+      "unit": "Quà",
+      "quantity": 2.0,
+      "unit_price": 18000.0,
+      "amount": 36000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "Bia thanh đảo chai",
+      "unit": "Chai",
+      "quantity": 6.0,
+      "unit_price": 38000.0,
+      "amount": 228000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "Đầu bắp nướng",
+      "unit": "Xiên",
+      "quantity": 4.0,
+      "unit_price": 12000.0,
+      "amount": 48000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "Đậu phụ nướng",
+      "unit": "Xiên",
+      "quantity": 4.0,
+      "unit_price": 6000.0,
+      "amount": 24000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "Cá chỉ vàng nướng",
+      "unit": "Xiên",
+      "quantity": 2.0,
+      "unit_price": 15000.0,
+      "amount": 30000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "chân gà nướng",
+      "unit": "Xiên",
+      "quantity": 6.0,
+      "unit_price": 12000.0,
+      "amount": 72000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "sườn nướng",
+      "unit": "Xiên",
+      "quantity": 3.0,
+      "unit_price": 25000.0,
+      "amount": 75000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "phở xào",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 50000.0,
+      "amount": 50000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 18,
+      "kind": 1,
+      "name": "Trà Trung Quốc",
+      "unit": "Lon",
+      "quantity": 4.0,
+      "unit_price": 26000.0,
+      "amount": 104000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

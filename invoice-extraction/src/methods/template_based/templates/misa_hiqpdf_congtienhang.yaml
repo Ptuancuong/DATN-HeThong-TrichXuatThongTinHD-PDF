@@ -1,0 +1,33 @@
+# MISA meInvoice (HiQPdf), phần tổng dạng "Cộng tiền hàng / Thuế suất GTGT / Tổng tiền thanh toán" (một thuế suất);
+# bảng không có cột thuế; có bản song ngữ (dòng tiêu đề tiếng Anh dưới dòng STT). Viết từ HĐ dev 919f83e9eb9c, 24365f70974c.
+name: misa_hiqpdf_congtienhang
+match:
+  platform: misa
+  producer: HiQPdf
+  require: ["Cộng tiền hàng"]
+buyer_anchor: 'người mua|^Tên đơn vị'
+fields:
+  series: {label: 'Ký hiệu[^:]*:'}
+  number: {label: '(?<!Mẫu )\bSố(\s*\([^)]*\))?\s*:', value: '^\d{1,8}$'}
+  issue_date: {line: 'Ngày.*tháng.*năm'}
+  tax_authority_code: {label: 'Mã CQT[^:]*:', value: '[A-Z0-9-]{10,}'}
+  seller_name:
+    - {label: 'Đơn vị bán hàng[^:]*:', zone: seller}
+    - {line_above: 'Mã số thuế', zone: seller}
+  seller_tax_code: {label: 'Mã số thuế[^:]*:', zone: seller, value: '[\d -]{10,}'}
+  seller_address: {label: 'Địa chỉ[^:]*:', zone: seller, wrap: true}
+  buyer_name: {label: 'Tên đơn vị[^:]*:', zone: buyer}
+  buyer_tax_code: {label: '(Mã số thuế|MST)[^:]*:', zone: buyer, value: '[\d -]{10,}'}
+  buyer_address: {label: 'Địa chỉ[^:]*:', zone: buyer, wrap: true}
+  payment_method: {label: 'Hình thức thanh toán[^:]*:'}
+table:
+  header: '^STT'
+  head_down: 15
+  columns: {line_no: '^STT', name: 'Tên hàng', unit: 'Đơn vị|ĐVT', quantity: 'Số lượng', unit_price: 'Đơn giá',
+            amount: 'Thành tiền'}
+  end: 'Cộng tiền hàng'
+totals:
+  - {label: 'Cộng tiền hàng[^:]*:', fields: [total_before_tax]}
+  - {label: 'Tiền thuế GTGT[^:]*:', fields: [total_tax]}
+  - {label: 'Tổng tiền thanh toán[^:]*:', fields: [total_payment]}
+single_rate: 'Thuế suất GTGT[^:]*:\s*(\d+\s*%|KCT)'

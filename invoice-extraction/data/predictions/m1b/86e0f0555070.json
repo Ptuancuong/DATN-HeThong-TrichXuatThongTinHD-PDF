@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MYY",
+  "number": "00001260",
+  "issue_date": "2026-09-05",
+  "tax_authority_code": "M1-26-UVAVN-10002001222",
+  "seller_name": "CÔNG TY TNHH TOÀN THẮNG CAM LÂM",
+  "seller_tax_code": "4202003258",
+  "seller_address": "Đường Cao Minh Phi, Tổ Dân Phố Hòa Do 6A, Phường Bắc Cam Ranh, Tỉnh Khánh Hòa, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 734000.0,
+  "total_tax": 58720.0,
+  "total_discount": null,
+  "total_payment": 792720.0,
+  "tax_breakdown": [],
+  "items": []
+}

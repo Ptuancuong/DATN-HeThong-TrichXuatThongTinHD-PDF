@@ -1,0 +1,38 @@
+Ký hiệu (Serial No.): 1C26MNT HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE) Số (Invoice No.): 00001842
+Ngày (date) 07 tháng (month) 03 năm (year) 2026
+Mã CQT: M1-26-14LQG-00000031116
+Đơn vị bán (Seller): CÔNG TY TNHH DỊCH VỤ AI VINA
+Mã số thuế (Tax code): 0315790993
+Địa chỉ (Address): 215 A1-2 Nguyễn Văn Hưởng, Phường An Khánh, Thành phố Hồ Chí Minh, Việt Nam
+Điện thoại (Tel): 0938600511 Email: account@divina.vn Website:
+Số tài khoản (Account No.): Ngân hàng (Bank):
+Họ tên người mua (Buyer):
+Tên đơn vị (Company name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (Tax code): 0102775246
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): TM/CK
+POS NO: 1 BILL NO: 121559
+Table No: 1-29 CASHIER: MIKADO SUSHI PNT
+Thành tiền Tỷ lệ Tiền thuế Thành tiền có Đơn Số Đơn giá chưa thuếSTT Tên hàng hóa, dịch vụ CK Tiền CK Thuế suất GTGT thuế GTGT
+vị tính lượng (Unit GTGT(No.) (Description) (DC (Discount) (Tax rate) (Tax (Total (Unit) (Qty) price) (Amount rate) amount) with Tax) without Tax)
+1 2 3 4 5 6 7 8 = 4 x 5 - 7 9 10 = 8 x 9 11 = 8 + 10
+1 Món ăn tự chọn Đĩa 12 27.000 324.000 8% 25.920 349.920
+
+Cộng tiền chưa có thuế GTGT (Total amount without VAT): 324.000
+Cộng tiền chiết khấu (Total amount discount): 0
+Tổng tiền trước thuế (Total before tax): 324.000
+Cộng tiền thuế (VAT amount): 25.920
+Tổng tiền thanh toán đã có thuế GTGT (Total amount with VAT): 349.920
+Số tiền viết bằng chữ (Amount in words): Ba trăm bốn mươi chín nghìn chín trăm hai mươi đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+(Sign, full name) (Sign, full name)
+
+Ký bởi CÔNG TY TNHH DỊCH VỤ AI VINA
+Ký ngày 07/03/2026
+
+(Cần kiểm tra, đối chiếu lập, nhận hóa đơn)
+Đơn vị cung cấp dịch vụ Hóa đơn điện tử: Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel), MST: 0100109106
+Tra cứu hóa đơn điện tử tại Website: https://vinvoice.viettel.vn/utilities/invoice-search . Mã số bí mật: DZH70IQHXJS8RQJ

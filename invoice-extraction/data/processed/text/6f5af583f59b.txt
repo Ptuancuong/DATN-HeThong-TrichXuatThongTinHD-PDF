@@ -1,0 +1,59 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+Ký hiệu / Serial No: 1C23TNK
+VAT INVOICE Số / Invoice No: 00000009
+(Bản thể hiện của hóa đơn điện tử)
+Ngày(date) 15 tháng(month) 2 năm(year) 2023
+
+CÔNG TY TNHH THƯƠNG MẠI VÀ XUẤT NHẬP KHẨU GNA
+
+Mã số thuế / Tax code: 0108310215
+
+Email: Tongkho.gna@gmail.com
+
+Địa chỉ / Address: Số 15, ngõ 259, phố Yên Hoà, tổ 23, Phường Yên Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam
+
+Số TK/ Acctt. No: 2018 3333 8888 - Tại: Ngân Hàng Á Châu - ACB Chi nhánh Hà Nội
+Mã tra cứu: 12094ec1
+Mã của CQT: 00450E06E47F5548F4BF125821B84DA772
+Số bảo mật: 12094ec1
+
+Mã của CQT: 00450E06E47F5548F4BF125821B84DA772
+
+Họ và tên khách hàng / Fullname of the Buyer:
+
+Đơn vị / Enterprise: CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ / Address: Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+
+Hình thức thanh toán / Payment method: TM/CK Tài khoản / Acct. No:
+
+Mã số thuế / Tax code: 0102775246
+
+Số TT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá Thành tiền
+Item Description Unit Quantity Unit Price Amount (VND)
+
+1 2 3 4 5 6=4x5
+
+1 Máy rửa bát độc lập hiệu:BOSCH, model:SMS6ECI07E Chiếc 1 16.545.455 16.545.455
+
+Cộng tiền hàng(Total): 16.545.455
+
+Thuế suất GTGT: 10 % Tiền thuế giá trị gia tăng(VAT amount): 1.654.545
+
+Tổng tiền thanh toán (Grand total): 18.200.000
+
+Số tiền viết bằng chữ (In words) : Mười tám triệu hai trăm nghìn đồng
+
+Khách hàng / Customer's Signature Người bán hàng / Salesman
+(Ký,ghi rõ họ tên) (Ký,đóng dấu, ghi rõ họ tên)
+
+Signature Valid
+
+Được ký bởi: : CÔNG TY TNHH THƯƠNG MẠI VÀ XUẤT
+
+NHẬP KHẨU GNA
+
+Ngày ký : 15/02/2023
+
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn)
+(Khởi tạo từ Phần mềm hóa đơn VN-INVOICE - Công ty Cổ phần Giải pháp Hóa đơn điện tử Việt Nam - MST: 0101352495)

@@ -1,0 +1,39 @@
+# Thái Sơn E-invoice (HiQPdf), bản mới: cột thuế suất đứng trước số lượng; bảng tổng hợp theo thuế suất và dòng
+# "Tổng cộng (Total): <trước thuế> <thuế> <thanh toán>"; chữ dọc ở lề phải. Viết từ HĐ dev 4cf240411190.
+name: thaison_tongcong
+match:
+  platform: thaison
+  producer: HiQPdf
+  require: ["Tổng cộng"]
+ignore_right: 555
+buyer_anchor: 'người mua'
+fields:
+  series: {label: 'Ký hiệu[^:]*:'}
+  number: {label: '(?<!Mẫu )\bSố(\s*\([^)]*\))?\s*:', value: '^\d{1,8}$', above: true}
+  issue_date:
+    - {line: 'Ngày.*tháng.*năm'}
+    - {label: '^Ngày\s*\(Date\)\s*:'}
+  tax_authority_code: {label: 'Mã (của )?CQT[^:]*:', value: '[A-Z0-9-]{10,}'}
+  seller_name:
+    - {label: 'Đơn vị bán[^:]*:', zone: seller}
+    - {line_above: 'Mã số thuế', zone: seller}
+  seller_tax_code: {label: 'Mã số thuế[^:]*:', zone: seller, value: '[\d -]{10,}'}
+  seller_address: {label: 'Địa chỉ[^:]*:', zone: seller, wrap: true}
+  buyer_name: {label: 'Tên đơn vị[^:]*:', zone: buyer}
+  buyer_tax_code: {label: 'Mã số thuế[^:]*:', zone: buyer, value: '[\d -]{10,}'}
+  buyer_address: {label: 'Địa chỉ[^:]*:', zone: buyer, wrap: true}
+  payment_method: {label: 'Hình thức thanh toán[^:]*:'}
+table:
+  header: '^STT'
+  head_up: 10
+  head_down: 6
+  skip_rows: '=\s*\d|^\(No'
+  columns: {line_no: '^STT', name: 'Tên hàng', unit: 'Đơn vị', tax_rate: 'Thuế suất', quantity: 'Số lượng',
+            unit_price: 'Đơn giá', amount: 'Thành tiền', _tax: 'Tiền thuế'}
+  end: 'Thuế suất thuế GTGT|Tổng cộng|Cộng tiền hàng'
+totals:
+  - {label: 'Tổng cộng tiền thanh toán( \([^)]*\))?', fields: [total_before_tax, total_tax, total_payment], align: right}
+  - {label: 'Tiền thuế GTGT[^:]*:', fields: [total_tax]}
+  - {label: 'Tổng (cộng )?tiền thanh toán[^:]*:', fields: [total_payment], align: right}
+  - {label: 'Tổng cộng[^:]*:', fields: [total_before_tax, total_tax, total_payment]}
+breakdown: {label: 'Thuế suất (\d+%)[^:]*:', fields: [taxable_amount, tax_amount]}

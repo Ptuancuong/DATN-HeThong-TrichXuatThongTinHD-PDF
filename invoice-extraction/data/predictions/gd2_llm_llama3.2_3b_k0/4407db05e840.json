@@ -1,0 +1,63 @@
+{
+  "template_code": "1",
+  "series": "C24TVV",
+  "number": "00550104",
+  "issue_date": "2024-10-24",
+  "tax_authority_code": null,
+  "seller_name": "Công Ty Cổ Phần Bán Lẻ Kỹ Thuật Số FPT Tại Đà Nẵng",
+  "seller_tax_code": "0311609355-004",
+  "seller_address": "318 Lê Duẩn, Phường Tân Chính, Quận Thanh Hóa",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "Tiền mặt",
+  "currency": "VND",
+  "total_before_tax": 107918182.0,
+  "total_tax": 107181818.0,
+  "total_discount": null,
+  "total_payment": 11790000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "0%",
+      "taxable_amount": 107918182.0,
+      "tax_amount": 107181818.0
+    },
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 159000.0,
+      "tax_amount": 7950.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 107918182.0,
+      "tax_amount": 8654456.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 107918182.0,
+      "tax_amount": 107181818.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Đồng hồ Apple Watch Series 10 GPS 46mm Viền",
+      "unit": "Nhôm",
+      "quantity": 1.0,
+      "unit_price": 107181818.82,
+      "amount": 107181818.82,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 2,
+      "name": "Thiết bị gia dụng - Mua Chảo SM5745",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 159000.0,
+      "amount": 0.0,
+      "tax_rate": "KCT"
+    }
+  ]
+}

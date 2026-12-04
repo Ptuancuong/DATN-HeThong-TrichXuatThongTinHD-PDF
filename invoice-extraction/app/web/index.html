@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trích xuất hóa đơn GTGT</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Cpath d='M10 8h12v16l-3-2-3 2-3-2-3 2z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>
+      </span>
+      <div>
+        <div class="brand-name">Trích xuất hóa đơn GTGT</div>
+        <div class="brand-sub">Hóa đơn điện tử PDF · TT78 → dữ liệu có cấu trúc</div>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-view="extract" role="tab">Trích xuất</button>
+      <button class="tab" data-view="bench" role="tab">So sánh phương pháp</button>
+    </nav>
+    <div id="llm-status" class="pill pill-muted" title="">
+      <span class="dot"></span><span class="pill-text">Đang kiểm tra Ollama…</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================= TRÍCH XUẤT ======================= -->
+    <section id="view-extract" class="view">
+      <div class="layout">
+        <aside class="col-doc">
+          <div class="card">
+            <div class="card-head"><h2>Tài liệu</h2></div>
+            <label id="dropzone" class="dropzone" tabindex="0">
+              <input id="file-input" type="file" accept="application/pdf,.pdf" hidden>
+              <svg viewBox="0 0 24 24" class="dz-icon" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+              <div class="dz-title">Kéo thả hóa đơn PDF vào đây</div>
+              <div class="dz-sub">hoặc <u>chọn file</u> · PDF số có lớp chữ</div>
+            </label>
+            <div class="or"><span>hoặc dùng hóa đơn mẫu</span></div>
+            <select id="sample-select" class="select">
+              <option value="">Chọn hóa đơn mẫu (tập dev, có nhãn)…</option>
+            </select>
+          </div>
+
+          <div id="doc-card" class="card hidden">
+            <div class="card-head">
+              <h2>Xem trước</h2>
+              <div class="pager">
+                <button id="page-prev" class="icon-btn" aria-label="Trang trước">‹</button>
+                <span id="page-label">1 / 1</span>
+                <button id="page-next" class="icon-btn" aria-label="Trang sau">›</button>
+              </div>
+            </div>
+            <div id="doc-meta" class="chips"></div>
+            <div class="preview"><img id="page-img" alt="Trang hóa đơn"></div>
+          </div>
+        </aside>
+
+        <div class="col-main">
+          <div class="card">
+            <div class="card-head"><h2>Phương pháp</h2></div>
+            <div id="methods" class="methods" role="radiogroup"></div>
+            <div class="actions">
+              <button id="btn-run" class="btn btn-primary" disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l12 8-12 8z"/></svg>Trích xuất
+              </button>
+              <button id="btn-compare" class="btn btn-ghost" disabled>So sánh 4 phương pháp trên hóa đơn này</button>
+            </div>
+          </div>
+
+          <div id="empty" class="card empty">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="8" width="36" height="48" rx="4"/><path d="M22 20h20M22 28h20M22 36h12"/><circle cx="46" cy="46" r="9"/><path d="M52.5 52.5 58 58"/></svg>
+            <h3>Chưa có hóa đơn</h3>
+            <p>Tải một hóa đơn PDF hoặc chọn hóa đơn mẫu, rồi bấm <b>Trích xuất</b>. Kết quả gồm thông tin chung, dòng hàng,
+              tổng hợp thuế và các trường cần người kiểm (vi phạm ràng buộc kế toán).</p>
+          </div>
+
+          <div id="loading" class="card loading hidden">
+            <div class="spinner" aria-hidden="true"></div>
+            <div>
+              <div id="loading-title" class="loading-title">Đang trích xuất…</div>
+              <div id="loading-sub" class="muted"></div>
+            </div>
+          </div>
+
+          <div id="error" class="banner banner-error hidden"></div>
+          <div id="result" class="hidden"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= SO SÁNH ======================= -->
+    <section id="view-bench" class="view hidden">
+      <div class="bench-intro">
+        <h1>Bốn phương pháp trên cùng bộ dữ liệu</h1>
+        <p class="muted">Tỉ lệ hóa đơn đúng <b>cả 7 trường quan trọng</b> (ký hiệu, số, ngày lập, MST người bán, tiền trước thuế,
+          tiền thuế, tổng thanh toán). Mỗi phương pháp được chốt trên tập dev rồi chạy trên hai tập test đúng một lần.
+          Tập test chia theo người bán: <b>đã gặp</b> (người bán có trong dev) và <b>mới</b> (chưa từng gặp).</p>
+      </div>
+      <div id="bench-kpis" class="kpis kpis-bench"></div>
+      <div id="bench-charts" class="bench-grid"></div>
+      <div class="card">
+        <div class="card-head"><h2>Bảng số liệu</h2><span class="muted small">nguồn: reports/compare_methods.csv, compare_runtime.csv</span></div>
+        <div class="table-wrap"><table id="bench-table" class="table"></table></div>
+        <p class="muted small note">row-F1: độ khớp dòng hàng (M1b không trích dòng hàng). Tốc độ: trung vị giây / hóa đơn theo phần cứng. M4 chạy M1b (≈ 4 ms) rồi M2, nên thời gian
+          thực ≈ M2 Qwen3-4B few-shot; khi chấm M4 dùng lại dự đoán M2 đã lưu nên không đo lại.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="tooltip" class="tooltip hidden" role="tooltip"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [],
+  "notes": "Có địa điểm kinh doanh Tianlong 1 Nha Trang; lấy tên/địa chỉ chi nhánh. Text layer lẫn chữ dọc lề (EInvoice) và dồn dòng — đã tách.",
+  "reviewed": false,
+  "doc_id": "e91ea5ac84be",
+  "created_at": "2026-11-25T16:34:29",
+  "updated_at": "2026-11-25T16:34:29",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

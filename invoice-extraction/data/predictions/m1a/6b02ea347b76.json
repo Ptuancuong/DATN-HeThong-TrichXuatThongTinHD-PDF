@@ -1,0 +1,142 @@
+{
+  "template_code": "1",
+  "series": "C25MHB",
+  "number": "1250934",
+  "issue_date": "2025-08-29",
+  "tax_authority_code": "M1-25-PY6LZ-00016157848",
+  "seller_name": "CÔNG TY TRÁCH NHIỆM HỮU HẠN THƯƠNG MẠI VÀ DỊCH VỤ SIÊU THỊ AN LẠC",
+  "seller_tax_code": "0301472278",
+  "seller_address": "Số 1231, khu phố 5, Đường Quốc lộ 1A, Phường An Lạc, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 688359.0,
+  "total_tax": 42729.0,
+  "total_discount": null,
+  "total_payment": 731088.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "DAU TAY GIONG NEWZEALAND 250G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 80952.38,
+      "amount": null,
+      "tax_rate": "80.9525%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "GO! MI TRUNG SOI NHO 500G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 26851.85,
+      "amount": null,
+      "tax_rate": "26.8528%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "QUYT VANG UC",
+      "unit": "Kg",
+      "quantity": 1.122,
+      "unit_price": 84761.9,
+      "amount": null,
+      "tax_rate": "95.1035%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "CAI THIA VG 250G TR.GA CP VI SIZE M 540G SOUTH + CENTER",
+      "unit": "Bịch Vỉ",
+      "quantity": 11.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "10.3815%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "SUA TRAI CAY LIF KUN NHO 180ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 21203.7,
+      "amount": null,
+      "tax_rate": "21.2048%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "SUA TRAI CAY LIF KUN NHIET DOI 180ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 21203.7,
+      "amount": null,
+      "tax_rate": "21.2048%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "SUA VNM 100% SOCOLA110ML*4",
+      "unit": "Lốc",
+      "quantity": 2.0,
+      "unit_price": 19722.22,
+      "amount": null,
+      "tax_rate": "39.4448%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "NAM LINH CHI NAU HOKTO 125G",
+      "unit": "Bịch",
+      "quantity": 1.0,
+      "unit_price": 28476.19,
+      "amount": null,
+      "tax_rate": "28.4765%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "XX VUON BIA DUC VIET 200G",
+      "unit": "Gói",
+      "quantity": 2.0,
+      "unit_price": 41111.11,
+      "amount": null,
+      "tax_rate": "82.2228%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "CA ROT BABY VG 300 G",
+      "unit": "Vỉ",
+      "quantity": 1.0,
+      "unit_price": 28476.19,
+      "amount": null,
+      "tax_rate": "28.4765%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "NAM MO NAU GG 150G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 71428.57,
+      "amount": null,
+      "tax_rate": "71.4295%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "TOM THE 40-60 CON/KG Theo phiếu thanh toán (ticket) số 023196341 29/08/2025",
+      "unit": "Kg ngày",
+      "quantity": 0.238,
+      "unit_price": 271428.57,
+      "amount": null,
+      "tax_rate": "64.6005%"
+    }
+  ]
+}

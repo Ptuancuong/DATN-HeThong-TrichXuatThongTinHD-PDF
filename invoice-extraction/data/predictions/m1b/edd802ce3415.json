@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C23MYY",
+  "number": "309",
+  "issue_date": "2023-03-25",
+  "tax_authority_code": "M1-23-03OHQ-00000000309",
+  "seller_name": "CÔNG TY TNHH BẢO TUẤN ANH",
+  "seller_tax_code": "0110060403",
+  "seller_address": "Số 109-110 K1 Phố Hào Nam, Phường Cát Linh, Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": null,
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": null,
+  "currency": "VND",
+  "total_before_tax": 985000.0,
+  "total_tax": 98500.0,
+  "total_discount": null,
+  "total_payment": 1083500.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 985000.0,
+      "tax_amount": 98500.0
+    }
+  ],
+  "items": []
+}

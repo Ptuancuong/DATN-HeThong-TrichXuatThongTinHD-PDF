@@ -1,0 +1,98 @@
+{
+  "template_code": "1",
+  "series": "C26MCE",
+  "number": "9582",
+  "issue_date": "2026-06-12",
+  "tax_authority_code": "M1-26-HCLAD-00000317391",
+  "seller_name": "Địa chỉ(Address): Số 48 Phố Đào Tấn, Phường Giảng Võ, Thành phố Hà Nội, Việt Nam",
+  "seller_tax_code": "0110271789",
+  "seller_address": "Số 48 Phố Đào Tấn, Phường Giảng Võ, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng,Phường Bạch Mai,Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 712800.0,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 712800.0,
+      "tax_amount": null
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "2",
+      "unit": "3",
+      "quantity": 4.0,
+      "unit_price": 5.0,
+      "amount": 6457.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Combo Steak Diane 180gr",
+      "unit": "combo",
+      "quantity": 1.0,
+      "unit_price": 299000.0,
+      "amount": 29900039342.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Combo Steak thăn ngoại Bistro 180gr",
+      "unit": "combo",
+      "quantity": 1.0,
+      "unit_price": 249000.0,
+      "amount": 24900032763.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Mỳ Ý Sốt Kem Nấm",
+      "unit": "Đĩa",
+      "quantity": 1.0,
+      "unit_price": 129000.0,
+      "amount": 12900016974.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Nước Ép Dứa",
+      "unit": "Ly",
+      "quantity": 1.0,
+      "unit_price": 39000.0,
+      "amount": 390005132.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Trà Ủ Lạnh Chanh Leo",
+      "unit": "Ly",
+      "quantity": 1.0,
+      "unit_price": 39000.0,
+      "amount": 390005132.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Khăn Lạnh",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 5000.0,
+      "amount": 5.000657,
+      "tax_rate": "8%"
+    }
+  ]
+}

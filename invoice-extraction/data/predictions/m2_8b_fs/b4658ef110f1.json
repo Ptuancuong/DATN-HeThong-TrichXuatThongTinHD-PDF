@@ -1,0 +1,113 @@
+{
+  "template_code": "1",
+  "series": "AD/21E",
+  "number": "0340375",
+  "issue_date": "2022-02-01",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY TNHH AEON VIỆT NAM- CHI NHÁNH LONG BIÊN",
+  "seller_tax_code": "0311241512-004",
+  "seller_address": "SỐ 27, ĐƯỜNG CỔ LINH, P. LONG BIÊN, Q. LONG BIÊN, TP. HÀ NỘI,VIỆT NAM",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 710544.0,
+  "total_tax": 71056.0,
+  "total_discount": null,
+  "total_payment": 781600.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 4625.0,
+      "tax_amount": 231.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 710544.0,
+      "tax_amount": 71056.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "DUA LEO 100G",
+      "unit": "CÁI",
+      "quantity": 2.44,
+      "unit_price": 1895.39,
+      "amount": 4625.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "GILLETTE BLUE II 5+1",
+      "unit": "CÁI",
+      "quantity": 1.0,
+      "unit_price": 43545.45,
+      "amount": 43545.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "SOT ME RANG KEW",
+      "unit": "CÁI",
+      "quantity": 1.0,
+      "unit_price": 49000.0,
+      "amount": 49000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "MAYONNAISE 235G",
+      "unit": "CÁI",
+      "quantity": 1.0,
+      "unit_price": 43545.45,
+      "amount": 43545.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "COCA-COLA 320ML",
+      "unit": "CÁI",
+      "quantity": 6.0,
+      "unit_price": 7727.27,
+      "amount": 46363.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "BINH ROC 1.8L",
+      "unit": "CÁI",
+      "quantity": 1.0,
+      "unit_price": 99090.91,
+      "amount": 99091.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "VOTLUOIINOXCANNGAN16",
+      "unit": "CÁI",
+      "quantity": 1.0,
+      "unit_price": 66272.73,
+      "amount": 66273.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "CHAO G1348595 26CM",
+      "unit": "CÁI",
+      "quantity": 1.0,
+      "unit_price": 362727.27,
+      "amount": 362727.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

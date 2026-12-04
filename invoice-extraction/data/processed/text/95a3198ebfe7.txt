@@ -1,0 +1,76 @@
+CÔNG TY TNHH AEON VIỆT NAM
+Số 30, Đường Tân Thắng, Phường Sơn Kỳ, Quận
+Tân Phú, TP.Hồ Chí Minh, VN
+MST: 0311241512
+HÓA ĐƠN Mẫu số : 01GTKT0/002
+Ký hiệu : AD/21E
+GIÁ TRỊ GIA TĂNG Số tham chiếu : 0110164
+Ngày 10 tháng 01 năm 2022 Số hóa đơn : 0221001
+Mã NCC :
+Mã NV khởi tạo : cs_hadong
+
+Đơn vị bán hàng : CÔNG TY TNHH AEON VIỆT NAM- CHI NHÁNH LONG BIÊN
+Mã số thuế : 0 3 1 1 2 4 1 5 1 2 - 0 0 4
+Địa chỉ : SỐ 27, ĐƯỜNG CỔ LINH, P. LONG BIÊN, Q. LONG BIÊN, TP. HÀ NỘI,VIỆT NAM
+Điện thoại : 024 6250 7711 Fax: 024 6262 0722
+
+Đơn vị Mua hàng : CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế : 0102775246
+Địa chỉ : Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội
+Hình thức thanh toán : TM/CK
+
+Số Thành thuếSTT Mã số Tên sản phẩm ĐVT Đơn giá TS thuếTiền Cộng
+lượng tiền GTGT
+
+1 000000702720 SASHIMI SET 79K CÁI 1 66.571,43 66.571 5% 3.329 69.900
+
+2 000000800822 BAP NON 100G 2,78 9.514,22 26.450 5% 1.322 27.772
+
+3 000000807616 NAM HUONG 100G 0,42 47.523,81 19.960 5% 998 20.958
+
+4 000000807722 CA CHUA BAC 100G 5,48 3.428,57 18.789 5% 939 19.728
+
+5 000001062595 MODERN LAU THAI CÁI 2 5.818,18 11.636 10% 1.164 12.800
+
+6 000001230567 SUAUONGYAKULT65MLX5 CÁI 1 21.727,27 21.727 10% 2.173 23.900
+
+7 000001232417 DUONG MIA TH BH 1KG CÁI 1 26.190,48 26.190 5% 1.310 27.500
+
+8 000001381856 CHUOI SAY VNM 100G CÁI 2 15.363,64 30.728 10% 3.072 33.800
+
+9 000002201405 COCA-COLA 320ML CÁI 6 7.727,27 46.363 10% 4.637 51.000
+
+10 000004443759 BANH XEP MANDU C.TRE CÁI 1 31.818,18 31.818 10% 3.182 35.000
+
+11 000004831013 M SIUKAY BO CAY 127G CÁI 1 9.909,09 9.909 10% 991 10.900
+
+12 000005732920 OT CHUONG DO- TRAI CÁI 1 14.285,71 14.286 5% 714 15.000
+
+13 000007067853 NAM KC TRANG 150G LH CÁI 1 9.428,57 9.429 5% 471 9.900
+
+Hàng hóa không chịu thuế Tiền thuế Thành tiền không chịu thuế
+
+Hàng hóa chịu thuế suất 0% Tiền thuế 0% Thành tiền chịu thuế 0%
+
+Hàng hóa chịu thuế suất 5% 181.675 Tiền thuế 5% 9.083 Thành tiền chịu thuế 5% 190.758
+
+Hàng hóa chịu thuế suất 10% 152.181 Tiền thuế 10% 15.219 Thành tiền chịu thuế 10% 167.400
+
+Hàng hóa chịu thuế suất 5%x70% Tiền thuế 5%x70% Thành tiền chịu thuế 5%x70%
+
+Hàng hóa chịu thuế suất 10%x70% Tiền thuế 10%x70% Thành tiền chịu thuế 10%x70%
+
+Tổng cộng phải thanh toán (VND): 358.158
+
+Số tiền viết bằng chữ: Ba trăm năm mươi tám nghìn một trăm năm mươi tám đồng
+
+Người mua hàng Người bán hàng
+(Ký, ghi rõ họ tên) (Ký, đóng dấu, ghi rõ họ tên)
+
+Signature Valid
+Ký bởi: CÔNG TY TNHH AEON VIỆT NAM-
+CHI NHÁNH LONG BIÊN
+Ký ngày: 10/01/2022
+
+Mã tra cứu hóa đơn: 0UZH75MT
+Tra cứu tại website: http://hddt.aeon.com.vn

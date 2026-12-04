@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C23TTT",
+  "number": "00001235",
+  "issue_date": "2023-03-23",
+  "tax_authority_code": "001840C1F47F604ED588E018E33764A2C4",
+  "seller_name": "CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS - NHÀ HÀNG PIZZA 4PS TRÀNG TIỀN",
+  "seller_tax_code": "0313168515-006",
+  "seller_address": "Số 43 Tràng Tiền, Phường Tràng Tiền, Quận Hoàn Kiếm,Thành Phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 1226000.0,
+  "total_tax": 122600.0,
+  "total_discount": null,
+  "total_payment": 1348600.0,
+  "tax_breakdown": [],
+  "items": []
+}

@@ -1,0 +1,203 @@
+{
+  "template_code": "1",
+  "series": "C26MBE",
+  "number": "00497672",
+  "issue_date": "2026-01-02",
+  "tax_authority_code": "M1-26-CPN7O-01058300119",
+  "seller_name": "Chi nhánh Hà Nội - Công ty Cổ phần Dịch vụ Thương mại Tổng hợp Wincommerce",
+  "seller_tax_code": "0104918404-002",
+  "seller_address": "Tầng 6, Tòa nhà Trung tâm Quốc tế, số 17 Ngô Quyền, phường Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM, CK, Khác",
+  "currency": "VND",
+  "total_before_tax": 715234.0,
+  "total_tax": 41819.0,
+  "total_discount": null,
+  "total_payment": 715234.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 401842.0,
+      "tax_amount": 20092.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 271573.0,
+      "tax_amount": 21727.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "ANGST TRƯỜNG VINH Jambong",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 58333.0,
+      "amount": 58333.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "vai x.khói200g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 7963.0,
+      "amount": 7963.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "CHIN-SU Xốt Gà chiên nước mắm",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 7685.0,
+      "amount": 7685.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "ĐỨC VIỆT Xúc xích viên hong khói",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 39167.0,
+      "amount": 39167.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "HDC Tôm sú nõn tự nhiên 200g",
+      "unit": "HOP",
+      "quantity": 1.0,
+      "unit_price": 151429.0,
+      "amount": 151429.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "LAVIE Nước khoáng 350ml",
+      "unit": "CHA",
+      "quantity": 1.0,
+      "unit_price": 3611.0,
+      "amount": 3611.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "LEMEJOR Khoai tây nhập khẩu",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 36111.0,
+      "amount": 36111.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "LENGER Ngao (nghêu) sạch hộp",
+      "unit": "HOP",
+      "quantity": 1.0,
+      "unit_price": 36190.0,
+      "amount": 36190.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "MEAT Đùi tỏi gà",
+      "unit": "KG",
+      "quantity": 0.614,
+      "unit_price": 96687.0,
+      "amount": 59366.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Nấm mỡ trắng Trung Quốc 200g",
+      "unit": "KH",
+      "quantity": 1.0,
+      "unit_price": 47524.0,
+      "amount": 47524.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "SGFOOD Rau hỗn hợp gói 500g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 40476.0,
+      "amount": 40476.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "SIMPLY Dầu đậu nành chai 1L",
+      "unit": "CHA",
+      "quantity": 1.0,
+      "unit_price": 61296.0,
+      "amount": 61296.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "WINECO Mồng tơi",
+      "unit": "L1",
+      "quantity": 1.0,
+      "unit_price": 12571.0,
+      "amount": 12571.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "WMGOOD Bánh mỳ gối trắng 300g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 21204.0,
+      "amount": 21204.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "WMHOME Khăn giấy rút 180 tờ 2 lớp",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 14444.0,
+      "amount": 14444.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "Xà lách HH Gourmet Italian Mix 100g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 54286.0,
+      "amount": 54286.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "XUÂN HOA Cốc giấy 7188 270ml",
+      "unit": "cái/ gói",
+      "quantity": 20.0,
+      "unit_price": 21759.0,
+      "amount": 21759.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

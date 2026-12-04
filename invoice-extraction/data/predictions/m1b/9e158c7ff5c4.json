@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C22TUB",
+  "number": "5805",
+  "issue_date": "2022-06-24",
+  "tax_authority_code": "009D25BAA752CA49CE960F9A883BCAD2A4",
+  "seller_name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ CỔNG VÀNG GOLDEN GATE TRADE SERVICE JSC",
+  "seller_tax_code": "0102721191",
+  "seller_address": null,
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1249560.0,
+  "total_tax": 92560.0,
+  "total_discount": null,
+  "total_payment": 1249560.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1249560.0,
+      "tax_amount": 92560.0
+    }
+  ],
+  "items": []
+}

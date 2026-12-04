@@ -1,0 +1,183 @@
+{
+  "template_code": "1",
+  "series": "C26MBE",
+  "number": "31736110",
+  "issue_date": "2026-04-23",
+  "tax_authority_code": "M1-26-CPN7O-04046005338",
+  "seller_name": "Chi nhánh Hà Nội - Công ty Cổ phần Dịch vụ Thương mại Tổng hợp Wincommerce",
+  "seller_tax_code": "0104918404-002",
+  "seller_address": "Tầng 6, Tòa nhà Trung tâm Quốc tế, số 17 Ngô Quyền, phường Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM, CK, Khác",
+  "currency": "VND",
+  "total_before_tax": 199629.0,
+  "total_tax": 15971.0,
+  "total_discount": null,
+  "total_payment": 215600.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "KKKNT",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "KCT",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "0%",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 199629.0,
+      "tax_amount": 15971.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "ANYTIME Kẹo ngậm h.chanh bạc hà 74g",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 29630.0,
+      "amount": 29630.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "CHUPA CHUPS Kẹo Dẻo Sour Tubes 24g",
+      "unit": "G1",
+      "quantity": 2.0,
+      "unit_price": 4259.0,
+      "amount": 8518.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "CUSTAS Bánh cao cấp Orion hộp 46g",
+      "unit": "HOP",
+      "quantity": 1.0,
+      "unit_price": 10648.0,
+      "amount": 10648.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "DALATMILK STTT có đường 220ml",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 8796.0,
+      "amount": 8796.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "DUTCH LADY Sữa TT socola gói 180ml",
+      "unit": "G1",
+      "quantity": 2.0,
+      "unit_price": 6019.0,
+      "amount": 12037.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "GẤU ĐỎ Mì ngon tôm&gà hành phi",
+      "unit": "G1",
+      "quantity": 2.0,
+      "unit_price": 3519.0,
+      "amount": 7038.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "HƯƠNG NGUYÊN Bánh đậu xanh 190g",
+      "unit": "HOP",
+      "quantity": 1.0,
+      "unit_price": 26944.0,
+      "amount": 26944.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "KUN STC hương nho hộp 110ml*4",
+      "unit": "G4",
+      "quantity": 1.0,
+      "unit_price": 14444.0,
+      "amount": 14444.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "MENTOS kẹo ngậm k.đg bạc hà 35g",
+      "unit": "HOP",
+      "quantity": 1.0,
+      "unit_price": 27315.0,
+      "amount": 27315.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Newchoice Thạch T.Cây 300Gr",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 20833.0,
+      "amount": 20833.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "VIFON Mì Gói giấy chính hiệu hai tôm 75g",
+      "unit": "G1",
+      "quantity": 2.0,
+      "unit_price": 4630.0,
+      "amount": 9259.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "VINAMILK SDD A2 ít đường 220ml",
+      "unit": "G1",
+      "quantity": 1.0,
+      "unit_price": 8611.0,
+      "amount": 8611.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "VINAMILK SDD có đường F220ml",
+      "unit": "G1",
+      "quantity": 2.0,
+      "unit_price": 7778.0,
+      "amount": 15556.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

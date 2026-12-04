@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C26MAC",
+  "number": "131043",
+  "issue_date": "2026-02-12",
+  "tax_authority_code": "M1-26-Z8LOL-00000131076",
+  "seller_name": "CÔNG TY TNHH SẢN XUẤT HÀNG TIÊU DÙNG BÌNH TIÊN - CHI NHÁNH BITI'S TẠI MIỀN NAM",
+  "seller_tax_code": "0301340497-035",
+  "seller_address": "24 Lý Chiêu Hoàng, Phường Bình Phú, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "Công ty TNHH Tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, phường bạch mai, hà nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 356481.0,
+  "total_tax": 28519.0,
+  "total_discount": null,
+  "total_payment": 385000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 356481.0,
+      "tax_amount": 28519.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Giày búp bê Bé gái Disney, Hồng, 24 Đôi",
+      "unit": "Đôi",
+      "quantity": 1.0,
+      "unit_price": 356481.0,
+      "amount": 356481.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

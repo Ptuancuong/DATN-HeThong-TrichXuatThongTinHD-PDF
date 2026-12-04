@@ -1,0 +1,81 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE)
+(Bản thể hiện của hóa đơn điện tử) Ký hiệu (Serial No): 1C26MBC
+(Electronic invoice display) Số(No.): 5050
+
+Ngày (date) 01 tháng (month) 07 năm (year) 2026
+
+Mã của cơ quan thuế: M1-26-1IWCA-00000414913
+
+Đơn vị bán hàng (Seller): CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN
+
+Mã số thuế(Tax code): 0107742477
+
+Địa chỉ(Address): Số 16, ngách 145/49, phố Quan Nhân, Phường Thanh Xuân, Thành phố Hà Nội, Việt Nam
+
+Tên đơn vị bán hàng: Bò tơ quán mộc 3
+
+Địa chỉ bán hàng (Address): B52 Nguyễn Thị Định, Phường Nhân Chính, Quận Thanh Xuân, Thành phố Hà Nội,
+
+Việt Nam
+
+Điện thoại (Tel): Email: kt1.aladdin@gmail.com
+
+Số tài khoản (A/C No):
+
+Họ tên người mua hàng (Buyer's fullname):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế(Tax code): 0102775246 Căn cước công dân (Identity Card):
+
+Mã đơn vị quan hệ ngân sách (Budget Unitcode):
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Thành tiền Thuế
+Thành tiền
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá chưa thuế suất Tiền thuế
+sau thuế
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount before (VAT (VAT amount)
+(VAT amount)
+VAT) rate)
+
+1 Xôi chiên phồng Đĩa 1 75.000 75.000 8% 6.000 81.000
+
+2 Măng trúc Yên Tử xào nấm Đĩa 1 78.000 78.000 8% 6.240 84.240
+
+3 Bò Hỏa Diệm Sơn Suất 1 299.000 299.000 8% 23.920 322.920
+
+4 Nước lọc Dasani Chai 1 22.000 22.000 8% 1.760 23.760
+
+5 Bò Tươi Sấy Mắc Khén Đĩa 1 119.000 119.000 8% 9.520 128.520
+
+Thuế suất
+Tổng hợp Tổng tiền chưa thuế Tổng tiền thuế Giá trị thanh toán
+(VAT
+(Summary) (Amount before VAT) (VAT amount) (Total amount)
+rate)
+
+Tổng tiền chịu thuế suất (Total amount) : 8% 593.000 47.440 640.440
+
+Tổng cộng tiền thanh toán (Total payment): 593.000 47.440 640.440
+
+Tổng số tiền viết bằng chữ: Sáu trăm bốn mươi nghìn bốn trăm bốn mươi đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+
+(Sign, Fullname) (Sign, Fullname)
+
+Signature valid
+
+Được ký bởi: CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN
+
+Ngày ký: 01/07/2026 11:01 PM
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.com.vn/ - Mã tra cứu: 2FEDC3E952609156
+
+(Khởi tạo từ Phần mềm M-INVOICE - CÔNG TY TNHH HÓA ĐƠN ĐIỆN TỬ M-INVOICE - MST: 0106026495 - Hotline: 0901 80 16 18)

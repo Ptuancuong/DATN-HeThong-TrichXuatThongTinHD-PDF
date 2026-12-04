@@ -1,0 +1,93 @@
+{
+  "template_code": "0",
+  "series": "MT/22E",
+  "number": "0000629",
+  "issue_date": "2022-04-04",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY CỔ PHẦN DU LỊCH VIỆT NAM VNTRAVEL",
+  "seller_tax_code": "0108886908",
+  "seller_address": "Tầng 6, số 22, phố Láng Hạ, Phường Láng Hạ, Quận Đống Đa, Thành Phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm - Quận Hai Bà Trưng - Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 2316000.0,
+  "total_tax": 186000.0,
+  "total_discount": null,
+  "total_payment": 6132000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 2316000.0,
+      "tax_amount": 186000.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 194444.4,
+      "tax_amount": 15555.6
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "F3691538 - Mã đặt chỗ EVPTZD - HAN-VCA Vé 1",
+      "unit": "Vé 1",
+      "quantity": 1.0,
+      "unit_price": 386000.0,
+      "amount": 386000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "F3691538 - Mã đặt chỗ EVPTZD - HAN-VCA Vé 1",
+      "unit": "Vé 1",
+      "quantity": 1.0,
+      "unit_price": 386000.0,
+      "amount": 386000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "F3691538 - Mã đặt chỗ EVPTZD - HAN-VCA Vé 1",
+      "unit": "Vé 1",
+      "quantity": 1.0,
+      "unit_price": 386000.0,
+      "amount": 386000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "F3691538 - Mã đặt chỗ EVPTZD - HAN-VCA Vé 1",
+      "unit": "Vé 1",
+      "quantity": 1.0,
+      "unit_price": 386000.0,
+      "amount": 386000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "F3691538 - Mã đặt chỗ EVPTZD - HAN-VCA Vé 1",
+      "unit": "Vé 1",
+      "quantity": 1.0,
+      "unit_price": 386000.0,
+      "amount": 386000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "F3691538 - Mã đặt chỗ EVPTZD - HAN-VCA Vé 1",
+      "unit": "Vé 1",
+      "quantity": 1.0,
+      "unit_price": 386000.0,
+      "amount": 386000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+Ký hiệu (Serial): C25MVP
+(VAT INVOICE)
+Số (No.): 00013242
+Ngày (day) 08 tháng (month) 09 năm (year) 2025
+
+Mã của Cơ quan thuế: M1-25-DYLVT-02209216541
+
+Đơn vị bán hàng (Issued): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS
+Mã số thuế (Tax code): 0 3 1 3 1 6 8 5 1 5 - 0 0 3
+Địa chỉ (Address): Số 11B ngõ Bảo Khánh, Phường Hoàn Kiếm, TP Hà Nội, Việt Nam
+Điện thoại (Phone number): Fax:
+Số tài khoản (Account No.): 1301-000-152-1501 tại Ngân hàng BIDV - CN Sở Giao Dịch 2
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (VAT code): 0 1 0 2 7 7 5 2 4 6 Mã ĐVQHNS (Budget unit code):
+CCCD (Citizen ID No.): Số hộ chiếu (Passport):
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, phường Bạch Mai Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Thành tiền trước Thuế suất Tiền thuế Thành tiền sau
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá
+thuế GTGT GTGT GTGT thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price)
+(Amount excluding VAT) (VAT rate) (VAT amount) (Amount including VAT)
+
+Dịch vụ ăn uống theo bill số
+DV
+216541 - 08/09/2025
+
+Món Pizza 4 loại phô mai nhà
+1 Phần 1 124.000 124.000 8% 9.920 133.920
+làm
+
+Món Pizza Sashimi cá hồi kèm
+2 Phần 1 144.000 144.000 8% 11.520 155.520
+phô mai Ricotta và xốt hành
+
+Món Salad cá hồi, bơ và phô
+3 Phần 1 158.000 158.000 8% 12.640 170.640
+mai Ricotta kèm xốt đậu nành
+
+Mì Ý xốt kem với cua và xốt cà
+4 Phần 1 254.000 254.000 8% 20.320 274.320
+chua
+
+5 Món Nước Ép Thơm Phần 1 57.000 57.000 8% 4.560 61.560
+
+6 Nước uống Coca Cola Phần 1 39.000 39.000 8% 3.120 42.120
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: UKY5X97AFK5HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+Ký hiệu (Serial): C25MVP
+(VAT INVOICE)
+Số (No.): 00013242
+Ngày (day) 08 tháng (month) 09 năm (year) 2025
+
+Mã của Cơ quan thuế: M1-25-DYLVT-02209216541
+
+Đơn vị bán hàng (Issued): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS
+
+Mã số thuế (Tax code): 0 3 1 3 1 6 8 5 1 5 - 0 0 3
+Địa chỉ (Address): Số 11B ngõ Bảo Khánh, Phường Hoàn Kiếm, TP Hà Nội, Việt Nam
+Điện thoại (Phone number): Fax:
+Số tài khoản (Account No.): 1301-000-152-1501 tại Ngân hàng BIDV - CN Sở Giao Dịch 2
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (VAT code): 0 1 0 2 7 7 5 2 4 6 Mã ĐVQHNS (Budget unit code):
+CCCD (Citizen ID No.): Số hộ chiếu (Passport):
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, phường Bạch Mai Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Thành tiền trước Thuế suất Tiền thuế Thành tiền sau
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá
+thuế GTGT GTGT GTGT thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price)
+(Amount excluding VAT) (VAT rate) (VAT amount) (Amount including VAT)
+
+Tổng hợp Thuế suất Trị giá trước thuế GTGT Tiền thuế GTGT Trị giá thanh toán
+(Summary) (VAT rate) (Amount excluding VAT) (VAT amount) (Amount including VAT)
+
+Hàng hóa không chịu thuế: 0 \ 0
+
+Hàng hóa chịu thuế: 0% 0 0 0
+
+Hàng hóa chịu thuế: 8% 776.000 62.080 838.080
+
+Hàng hóa chịu thuế: 10% 0 0 0
+
+Tổng cộng tiền thanh toán (Total of payment): 838.080
+
+Tổng số tiền viết bằng chữ (Amount in words): Tám trăm ba mươi tám nghìn không trăm tám mươi đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+(Signed digitally by)
+
+CHI NHÁNH CÔNG TY CỔ PHẦN
+PIZZA 4PS
+Ngày: 08/09/2025
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn) [Tiep theo trang truoc - Trang 2/2]
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: UKY5X97AFK5

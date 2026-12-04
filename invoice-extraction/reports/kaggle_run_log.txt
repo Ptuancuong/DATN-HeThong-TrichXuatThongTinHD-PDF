@@ -1,0 +1,262 @@
+>> /usr/bin/python3 -m src.methods.run --method m2_4b_fs --split test_seen test_unseen --resume
+  10/121
+  20/121
+  30/121
+  40/121
+  50/121
+  60/121
+  70/121
+  80/121
+  90/121
+  100/121
+  110/121
+  120/121
+  121/121
+m2_4b_fs: 121 HĐ, lỗi 0, p50 16.80 s, p95 44.58 s
+                            độ đo test_seen test_unseen
+                            Số HĐ        50          71
+HĐ đúng toàn bộ trường quan trọng     0.800       0.887
+   Độ chính xác trường quan trọng     0.971       0.976
+   Độ chính xác mọi trường header     0.966       0.978
+                Dòng hàng: row-F1     0.381       0.426
+               Dòng hàng: cell-F1     0.872       0.829
+            Tổng hợp thuế: row-F1     0.916       0.850
+      Tỉ lệ qua ràng buộc kế toán     0.700       0.831
+Tỉ lệ giá trị không có trong text     0.005       0.005
+             field   n n_gt   acc precision recall    f1  anls
+     template_code 121  121 0.917     0.917  0.917 0.917     —
+            series 121  121 0.983     0.983  0.983 0.983     —
+            number 121  121 0.983     0.983  0.983 0.983     —
+tax_authority_code 121   97 1.000     1.000  1.000 1.000     —
+          currency 121  121 0.992     0.992  0.992 0.992     —
+        issue_date 121  121 1.000     1.000  1.000 1.000     —
+   seller_tax_code 121  121 0.992     1.000  0.992 0.996     —
+    buyer_tax_code 121  121 1.000     1.000  1.000 1.000     —
+       seller_name 121  121 0.934     0.934  0.934 0.934 0.977
+    seller_address 121  121 0.909     0.909  0.909 0.909 0.945
+        buyer_name 121  121 1.000     1.000  1.000 1.000 1.000
+     buyer_address 121  121 0.975     0.975  0.975 0.975 0.997
+    payment_method 121  120 1.000     1.000  1.000 1.000 1.000
+  total_before_tax 121  120 0.893     0.893  0.900 0.896     —
+         total_tax 121  120 0.975     0.975  0.983 0.979     —
+    total_discount 121    7 0.992     0.875  1.000 0.933     —
+     total_payment 121  121 0.992     0.992  0.992 0.992     —
+
+[m2_4b_fs] exit 0, 41.8 phút
+>> /usr/bin/python3 -m src.methods.run --method m2_4b_zs --split test_seen test_unseen --resume
+  10/121
+  20/121
+  30/121
+  40/121
+  50/121
+  60/121
+  70/121
+  80/121
+  90/121
+  100/121
+  110/121
+  120/121
+  121/121
+m2_4b_zs: 121 HĐ, lỗi 0, p50 14.52 s, p95 38.44 s
+                            độ đo test_seen test_unseen
+                            Số HĐ        50          71
+HĐ đúng toàn bộ trường quan trọng     0.740       0.873
+   Độ chính xác trường quan trọng     0.954       0.972
+   Độ chính xác mọi trường header     0.949       0.964
+                Dòng hàng: row-F1     0.364       0.256
+               Dòng hàng: cell-F1     0.855       0.787
+            Tổng hợp thuế: row-F1     0.948       0.821
+      Tỉ lệ qua ràng buộc kế toán     0.500       0.817
+Tỉ lệ giá trị không có trong text     0.005       0.000
+             field   n n_gt   acc precision recall    f1  anls
+     template_code 121  121 0.917     0.917  0.917 0.917     —
+            series 121  121 0.992     0.992  0.992 0.992     —
+            number 121  121 0.983     0.983  0.983 0.983     —
+tax_authority_code 121   97 0.975     0.970  1.000 0.985     —
+          currency 121  121 0.992     0.992  0.992 0.992     —
+        issue_date 121  121 1.000     1.000  1.000 1.000     —
+   seller_tax_code 121  121 0.967     0.967  0.967 0.967     —
+    buyer_tax_code 121  121 0.959     0.975  0.959 0.967     —
+       seller_name 121  121 0.950     0.950  0.950 0.950 0.975
+    seller_address 121  121 0.901     0.901  0.901 0.901 0.926
+        buyer_name 121  121 0.959     1.000  0.959 0.979 0.959
+     buyer_address 121  121 0.934     0.934  0.934 0.934 0.963
+    payment_method 121  120 0.967     0.967  0.967 0.967 0.990
+  total_before_tax 121  120 0.868     0.868  0.875 0.871     —
+         total_tax 121  120 0.959     0.959  0.967 0.963     —
+    total_discount 121    7 0.983     0.857  0.857 0.857     —
+     total_payment 121  121 0.983     0.983  0.983 0.983     —
+
+[m2_4b_zs] exit 0, 36.6 phút
+>> /usr/bin/python3 -m src.methods.run --method m2_8b_zs --split dev --limit 89 --resume
+  10/89
+  20/89
+  30/89
+  40/89
+  50/89
+  60/89
+  70/89
+  80/89
+  89/89
+m2_8b_zs: 89 HĐ, lỗi 0, p50 23.57 s, p95 56.42 s
+                            độ đo   dev
+                            Số HĐ    89
+HĐ đúng toàn bộ trường quan trọng 0.843
+   Độ chính xác trường quan trọng 0.973
+   Độ chính xác mọi trường header 0.962
+                Dòng hàng: row-F1 0.510
+               Dòng hàng: cell-F1 0.891
+            Tổng hợp thuế: row-F1 0.941
+      Tỉ lệ qua ràng buộc kế toán 0.708
+Tỉ lệ giá trị không có trong text 0.004
+             field  n n_gt   acc precision recall    f1  anls
+     template_code 89   89 0.888     0.888  0.888 0.888     —
+            series 89   89 1.000     1.000  1.000 1.000     —
+            number 89   89 1.000     1.000  1.000 1.000     —
+tax_authority_code 89   76 0.978     0.974  0.987 0.980     —
+          currency 89   89 0.989     0.989  0.989 0.989     —
+        issue_date 89   89 1.000     1.000  1.000 1.000     —
+   seller_tax_code 89   89 0.910     0.910  0.910 0.910     —
+    buyer_tax_code 89   89 0.910     0.910  0.910 0.910     —
+       seller_name 89   89 0.944     0.944  0.944 0.944 0.953
+    seller_address 89   89 0.933     0.933  0.933 0.933 0.966
+        buyer_name 89   89 1.000     1.000  1.000 1.000 1.000
+     buyer_address 89   89 0.944     0.944  0.944 0.944 0.971
+    payment_method 89   87 0.955     0.976  0.954 0.965 0.969
+  total_before_tax 89   89 0.921     0.921  0.921 0.921     —
+         total_tax 89   89 0.989     0.989  0.989 0.989     —
+    total_discount 89    0 1.000         —      —     —     —
+     total_payment 89   89 0.989     0.989  0.989 0.989     —
+
+[m2_8b_zs] exit 0, 42.5 phút
+>> /usr/bin/python3 -m src.methods.run --method m2_8b_fs --split dev --limit 87 --resume
+  10/87
+  20/87
+  30/87
+  40/87
+  50/87
+  60/87
+  70/87
+  80/87
+  87/87
+m2_8b_fs: 87 HĐ, lỗi 0, p50 27.44 s, p95 65.89 s
+                            độ đo   dev
+                            Số HĐ    87
+HĐ đúng toàn bộ trường quan trọng 0.908
+   Độ chính xác trường quan trọng 0.979
+   Độ chính xác mọi trường header 0.978
+                Dòng hàng: row-F1 0.642
+               Dòng hàng: cell-F1 0.926
+            Tổng hợp thuế: row-F1 0.928
+      Tỉ lệ qua ràng buộc kế toán 0.862
+Tỉ lệ giá trị không có trong text 0.001
+             field  n n_gt   acc precision recall    f1  anls
+     template_code 87   87 0.966     0.966  0.966 0.966     —
+            series 87   87 1.000     1.000  1.000 1.000     —
+            number 87   87 1.000     1.000  1.000 1.000     —
+tax_authority_code 87   74 0.977     0.974  1.000 0.987     —
+          currency 87   87 0.989     0.989  0.989 0.989     —
+        issue_date 87   87 1.000     1.000  1.000 1.000     —
+   seller_tax_code 87   87 0.989     0.989  0.989 0.989     —
+    buyer_tax_code 87   87 1.000     1.000  1.000 1.000     —
+       seller_name 87   87 0.954     0.954  0.954 0.954 0.962
+    seller_address 87   87 0.943     0.943  0.943 0.943 0.959
+        buyer_name 87   87 1.000     1.000  1.000 1.000 1.000
+     buyer_address 87   87 0.966     0.966  0.966 0.966 0.996
+    payment_method 87   85 0.977     0.977  1.000 0.988 0.977
+  total_before_tax 87   87 0.920     0.920  0.920 0.920     —
+         total_tax 87   87 0.954     0.954  0.954 0.954     —
+    total_discount 87    0 1.000         —      —     —     —
+     total_payment 87   87 0.989     0.989  0.989 0.989     —
+
+[m2_8b_fs] exit 0, 47.0 phút
+>> /usr/bin/python3 -m src.methods.run --method m2_8b_zs --split test_seen test_unseen --resume
+  10/121
+  20/121
+  30/121
+  40/121
+  50/121
+  60/121
+  70/121
+  80/121
+  90/121
+  100/121
+  110/121
+  120/121
+  121/121
+m2_8b_zs: 121 HĐ, lỗi 0, p50 26.16 s, p95 68.27 s
+                            độ đo test_seen test_unseen
+                            Số HĐ        50          71
+HĐ đúng toàn bộ trường quan trọng     0.800       0.817
+   Độ chính xác trường quan trọng     0.966       0.960
+   Độ chính xác mọi trường header     0.958       0.938
+                Dòng hàng: row-F1     0.405       0.337
+               Dòng hàng: cell-F1     0.873       0.839
+            Tổng hợp thuế: row-F1     0.954       0.878
+      Tỉ lệ qua ràng buộc kế toán     0.560       0.746
+Tỉ lệ giá trị không có trong text     0.003       0.007
+             field   n n_gt   acc precision recall    f1  anls
+     template_code 121  121 0.843     0.843  0.843 0.843     —
+            series 121  121 1.000     1.000  1.000 1.000     —
+            number 121  121 0.983     0.983  0.983 0.983     —
+tax_authority_code 121   97 0.967     0.960  0.990 0.975     —
+          currency 121  121 0.992     0.992  0.992 0.992     —
+        issue_date 121  121 0.992     0.992  0.992 0.992     —
+   seller_tax_code 121  121 0.926     0.933  0.926 0.929     —
+    buyer_tax_code 121  121 0.868     0.913  0.868 0.890     —
+       seller_name 121  121 0.926     0.926  0.926 0.926 0.966
+    seller_address 121  121 0.975     0.975  0.975 0.975 0.987
+        buyer_name 121  121 0.942     0.974  0.942 0.958 0.942
+     buyer_address 121  121 0.884     0.922  0.884 0.903 0.911
+    payment_method 121  120 0.983     0.983  0.983 0.983 0.995
+  total_before_tax 121  120 0.893     0.893  0.900 0.896     —
+         total_tax 121  120 0.950     0.950  0.958 0.954     —
+    total_discount 121    7 0.967     0.667  0.857 0.750     —
+     total_payment 121  121 0.992     0.992  0.992 0.992     —
+
+[m2_8b_zs] exit 0, 65.3 phút
+>> /usr/bin/python3 -m src.methods.run --method m2_8b_fs --split test_seen test_unseen --resume
+  10/121
+  20/121
+  30/121
+  40/121
+  50/121
+  60/121
+  70/121
+  80/121
+  90/121
+  100/121
+  110/121
+  120/121
+  121/121
+m2_8b_fs: 121 HĐ, lỗi 0, p50 30.49 s, p95 81.76 s
+                            độ đo test_seen test_unseen
+                            Số HĐ        50          71
+HĐ đúng toàn bộ trường quan trọng     0.820       0.873
+   Độ chính xác trường quan trọng     0.966       0.968
+   Độ chính xác mọi trường header     0.969       0.971
+                Dòng hàng: row-F1     0.504       0.484
+               Dòng hàng: cell-F1     0.899       0.857
+            Tổng hợp thuế: row-F1     0.862       0.872
+      Tỉ lệ qua ràng buộc kế toán     0.640       0.887
+Tỉ lệ giá trị không có trong text     0.003       0.004
+             field   n n_gt   acc precision recall    f1  anls
+     template_code 121  121 0.909     0.909  0.909 0.909     —
+            series 121  121 1.000     1.000  1.000 1.000     —
+            number 121  121 0.992     0.992  0.992 0.992     —
+tax_authority_code 121   97 1.000     1.000  1.000 1.000     —
+          currency 121  121 0.992     0.992  0.992 0.992     —
+        issue_date 121  121 1.000     1.000  1.000 1.000     —
+   seller_tax_code 121  121 0.975     0.975  0.975 0.975     —
+    buyer_tax_code 121  121 1.000     1.000  1.000 1.000     —
+       seller_name 121  121 0.942     0.942  0.942 0.942 0.977
+    seller_address 121  121 0.975     0.975  0.975 0.975 0.975
+        buyer_name 121  121 0.992     0.992  0.992 0.992 0.992
+     buyer_address 121  121 0.959     0.959  0.959 0.959 0.986
+    payment_method 121  120 0.992     0.992  1.000 0.996 0.992
+  total_before_tax 121  120 0.893     0.893  0.900 0.896     —
+         total_tax 121  120 0.959     0.959  0.967 0.963     —
+    total_discount 121    7 0.967     0.625  0.714 0.667     —
+     total_payment 121  121 0.950     0.950  0.950 0.950     —
+
+[m2_8b_fs] exit 0, 77.4 phút

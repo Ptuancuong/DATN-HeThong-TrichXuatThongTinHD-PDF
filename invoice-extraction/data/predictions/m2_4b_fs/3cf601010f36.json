@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "K24THN",
+  "number": "778606",
+  "issue_date": "2024-05-10",
+  "tax_authority_code": null,
+  "seller_name": "CHI NHÁNH CÔNG TY CỔ PHẦN THẾ GIỚI DI ĐỘNG",
+  "seller_tax_code": "0303217354-001",
+  "seller_address": "Số 146, phố Kim Mã, Phường Kim Mã, Quận Ba Đình, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "CK / TM / Cấn trừ công nợ",
+  "currency": "VND",
+  "total_before_tax": 7727273.0,
+  "total_tax": 772727.0,
+  "total_discount": null,
+  "total_payment": 8500000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 7727273.0,
+      "tax_amount": 772727.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Mã nạp tiền Viettel 500.000đ - Mới",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 454545.0,
+      "amount": 454545.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Mã nạp tiền Viettel 1.000.000đ - Mới",
+      "unit": "Cái",
+      "quantity": 8.0,
+      "unit_price": 909091.0,
+      "amount": 7272728.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

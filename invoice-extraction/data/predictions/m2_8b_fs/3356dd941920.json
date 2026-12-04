@@ -1,0 +1,78 @@
+{
+  "template_code": "1",
+  "series": "C22TER",
+  "number": "00007725",
+  "issue_date": "2022-07-14",
+  "tax_authority_code": "00FCA8DEA06D6E4E6DBFF15935E172BF2D",
+  "seller_name": "Công Ty Cổ Phần Pizza Ngon",
+  "seller_tax_code": "0104115527",
+  "seller_address": "77 Trần Nhân Tôn, Phường 09, Quận 5, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 537962.0,
+  "total_tax": 43038.0,
+  "total_discount": null,
+  "total_payment": 581000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 537962.0,
+      "tax_amount": 43038.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Mì Ý G.Bông & Nấm S Kem Phần",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 91666.0,
+      "amount": 91666.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Mì Ý Thịt Bò Bằm Phần",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 119445.0,
+      "amount": 119445.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Phí dịch vụ giao hàng Phần",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 23148.0,
+      "amount": 23148.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Pizza 5L Thịt & RC-Dày-M Phần",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 193518.0,
+      "amount": 193518.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Pizza Phô Mai-Dày-S Phần",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 110185.0,
+      "amount": 110185.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "template_code": "1",
+  "series": "K23TUE",
+  "number": "55668",
+  "issue_date": "2023-03-26",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY TNHH UNIQLO VIỆT NAM / UNIQLO VIET NAM CO., LTD",
+  "seller_tax_code": "0315304731",
+  "seller_address": "Tầng 26, Tòa nhà Trụ Sở Điều Hành Và Trung Tâm Thương Mại Viettel, 285 Cách Mạng Tháng Tám, Phường 12, Quận 10, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngõ 42/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội, VN",
+  "payment_method": "COD",
+  "currency": "VND",
+  "total_before_tax": 1132727.0,
+  "total_tax": 113273.0,
+  "total_discount": 136364.0,
+  "total_payment": 1246000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 1132727.0,
+      "tax_amount": 113273.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Splatoon 3 UT Áo Thun Ngắn Tay Cái",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 226364.0,
+      "amount": 226364.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Splatoon 3 UT Áo Thun Ngắn Tay Cái",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 226364.0,
+      "amount": 226364.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Sanrio Characters UT Áo Thun Dáng Lửng Ngắn Tay",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 226364.0,
+      "amount": 226364.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Quần Jogger Cotton Dáng Relax",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 544545.0,
+      "amount": 544545.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Phí vận chuyển",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 45455.0,
+      "amount": 45455.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

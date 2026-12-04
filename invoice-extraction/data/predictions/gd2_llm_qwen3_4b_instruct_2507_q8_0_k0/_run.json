@@ -1,0 +1,22 @@
+[
+  {
+    "method": "gd2_llm_qwen3_4b_instruct_2507_q8_0_k0",
+    "model": "qwen3:4b-instruct-2507-q8_0",
+    "parameter_size": "4.0B",
+    "quantization": "Q8_0",
+    "family": "qwen3",
+    "ollama_version": "0.40.18",
+    "shots": [],
+    "no_think_switch": false,
+    "temperature": 0,
+    "seed": 42,
+    "input": "text layer PyMuPDF",
+    "hardware": {
+      "cpu": "x86_64",
+      "os": "Linux-6.18.55+-x86_64-with-glibc2.39",
+      "gpu": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04"
+    },
+    "started": "2026-11-26T10:34:01",
+    "n_docs": 89
+  }
+]

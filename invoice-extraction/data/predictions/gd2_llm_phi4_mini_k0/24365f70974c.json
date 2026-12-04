@@ -1,0 +1,78 @@
+{
+  "template_code": "1",
+  "series": "C24TYY",
+  "number": "00003862",
+  "issue_date": "2024-03-30",
+  "tax_authority_code": "0102775246",
+  "seller_name": "CÔNG TY TNHH MÁY TÍNH NGUYỄN CÔNG",
+  "seller_tax_code": "0107568451",
+  "seller_address": "Số 17 phố Hà Kế Tấn, Phường Phương Liệt, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1778181.818,
+  "total_tax": 175818.182,
+  "total_discount": null,
+  "total_payment": 195340000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 1778181.818,
+      "tax_amount": 175818.182
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Ổ cứng MSI 500GB SPATIUM M450 PCIe 4.0",
+      "unit": "1 Chiếc",
+      "quantity": 1.0,
+      "unit_price": 827272.72,
+      "amount": 827273.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "NVMe M.2",
+      "unit": "1 Chiếc",
+      "quantity": 1.0,
+      "unit_price": 827272.72,
+      "amount": 827273.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Bộ nhớ trong Corsair DDR5,5600MHz 32GB 2x16GB",
+      "unit": "2 DIMM,Vengeance LPX Black Heatspreader,C36",
+      "quantity": 1.0,
+      "unit_price": 6354545.45,
+      "amount": 6354545.45,
+      "tax_rate": null
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "DIMM,VENGEANCE RGB DDR5 Black",
+      "unit": "3 Chiếc",
+      "quantity": 1.0,
+      "unit_price": 2600000.0,
+      "amount": 2600000.0,
+      "tax_rate": null
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Heatspreader,RGB",
+      "unit": "LED,1.25V/CMH32GX5M2B5600C40K",
+      "quantity": 1.0,
+      "unit_price": 260000.0,
+      "amount": 260000.0,
+      "tax_rate": null
+    }
+  ]
+}

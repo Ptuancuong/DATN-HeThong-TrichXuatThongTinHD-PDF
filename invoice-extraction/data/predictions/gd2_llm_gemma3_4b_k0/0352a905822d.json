@@ -1,0 +1,38 @@
+{
+  "template_code": "1C22TAS",
+  "series": "C22TAS",
+  "number": "527",
+  "issue_date": "2022-04-11",
+  "tax_authority_code": "00A3EB33A13A5A47FFABA79829E1DF8EB5",
+  "seller_name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI VÀ DỊCH VỤ SBO VIET NAM",
+  "seller_tax_code": "0106840873",
+  "seller_address": "Số 11, nhà H9, TT trường ĐHSP Hà Nội, Phường Dịch Vọng Hậu, Quận Cầu Giấy, Thành Phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 119000.0,
+  "total_tax": 11900.0,
+  "total_discount": null,
+  "total_payment": 130900.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 11900.0,
+      "tax_amount": 11900.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dịch vụ ăn uống",
+      "unit": null,
+      "quantity": 2.0,
+      "unit_price": 5.0,
+      "amount": 119000.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

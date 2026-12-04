@@ -1,0 +1,58 @@
+{
+  "template_code": "1",
+  "series": "C24MTH",
+  "number": "17188",
+  "issue_date": "2024-08-30",
+  "tax_authority_code": "M1-24-RUWIA-02930491092",
+  "seller_name": "Chi nhánh Công ty TNHH Dịch Vụ Thực Phẩm Và Giải Khát Việt Nam",
+  "seller_tax_code": "0310362754-004",
+  "seller_address": "Tầng 2, Tòa nhà Corner Stone, 16 Phan Chu Trinh, Phường Phan Chu Trinh, Quận Hoàn Kiếm, TP. Hà Nội",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm - Quận Hai Bà Trưng - Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 418519.0,
+  "total_tax": 33481.0,
+  "total_discount": null,
+  "total_payment": 452000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 418519.0,
+      "tax_amount": 33481.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Gà Viên Xốt Chua Ngọt Đút Lò Phần 1",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 63888.89,
+      "amount": 63889.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Pizza Hải Sản Xốt Mayonnaise 9\" Đế Vừa Phần 1",
+      "unit": "Phần",
+      "quantity": 1.0,
+      "unit_price": 189814.81,
+      "amount": 189815.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Mì Ý Dăm Bông & Nấm Xốt Kem Phần 2",
+      "unit": "Phần",
+      "quantity": 2.0,
+      "unit_price": 82407.41,
+      "amount": 164815.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

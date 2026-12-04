@@ -1,0 +1,21 @@
+{
+  "template_code": "2",
+  "series": "C26TTC",
+  "number": "193",
+  "issue_date": "2026-05-04",
+  "tax_authority_code": "002DA44828BF41454C90BB7DFEBC28671E",
+  "seller_name": "NGUYỄN THỊ CHUYÊN",
+  "seller_tax_code": "008180005550",
+  "seller_address": "SN 24, ngõ 3, đường Tôn Đức Thắng, phố 11, Phường Hoa Lư, Tỉnh Ninh Bình, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, phường Bạch Mai, Hà Nội",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": null,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": null,
+  "tax_breakdown": [],
+  "items": []
+}

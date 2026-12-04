@@ -1,0 +1,58 @@
+{
+  "template_code": "1",
+  "series": "C22TAP",
+  "number": "14694",
+  "issue_date": "2022-09-29",
+  "tax_authority_code": "008FD955FD4EC04E4FA84AC37DF08B2B66",
+  "seller_name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI MÁY TÍNH AN PHÁT",
+  "seller_tax_code": "0108940873",
+  "seller_address": "Tầng 5, Số 49 phố Thái Hà, Phường Trung Liệt, Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 - Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành Phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 18172727.0,
+  "total_tax": 1817273.0,
+  "total_discount": null,
+  "total_payment": 19990000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 18172727.0,
+      "tax_amount": 1817273.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Máy tính xách tay Acer Nitro 5 AN515-57-54MV, Core i5-11400H, 8GBRAM, 512GBSSD, GFRTX 3050 4GB, 15.6FHDIPS 144Hz, Webcam, 57.5Wh, Wlan ax+BT, Win 11 Home, Đen(Shale Black), 1Y WTY, RMN:N20C1_NH.QENSV.003",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 18172727.0,
+      "amount": 18172727.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 2,
+      "name": "Hàng KM-Bàn phím AcerPredator Aethon 301 TKL USBStandard, 80% Form Factor, 6Zone BlacklitLED_GP.KBD11.01G",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 2,
+      "name": "Hàng KM Ba lô Acer Gaming SUV2_LZNM169.V02",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 0.0,
+      "amount": 0.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

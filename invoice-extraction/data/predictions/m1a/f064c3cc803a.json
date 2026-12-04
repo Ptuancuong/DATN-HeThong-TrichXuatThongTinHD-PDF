@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "C24MTY",
+  "number": "2028",
+  "issue_date": "2024-09-22",
+  "tax_authority_code": "M1-24-KAPKM-00000002028",
+  "seller_name": "CÔNG TY TNHH TASTY9",
+  "seller_tax_code": "0110489231",
+  "seller_address": "Số 40 Triệu Việt Vương, Phường Nguyễn Du, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 828000.0,
+  "total_tax": 66240.0,
+  "total_discount": null,
+  "total_payment": 894240.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 828000.0,
+      "tax_amount": 66240.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Buffet 399k",
+      "unit": "Suất",
+      "quantity": 2.0,
+      "unit_price": 399000.0,
+      "amount": 798000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "COCA",
+      "unit": "Lon",
+      "quantity": 1.0,
+      "unit_price": 30000.0,
+      "amount": 30000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

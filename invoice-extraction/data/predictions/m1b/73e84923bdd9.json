@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C22TRA",
+  "number": "12528",
+  "issue_date": "2022-09-11",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY TNHH ĐỨC NHÂN",
+  "seller_tax_code": "0100233368",
+  "seller_address": "Số 23L Hai Bà Trưng, P.Tràng Tiền,Q. Hoàn Kiếm, TP.Hà Nội,Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1144000.0,
+  "total_tax": 91520.0,
+  "total_discount": null,
+  "total_payment": 1235520.0,
+  "tax_breakdown": [],
+  "items": []
+}

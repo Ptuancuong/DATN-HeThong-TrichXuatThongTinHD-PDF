@@ -1,0 +1,14 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [],
+  "issues": [],
+  "notes": "Vé máy bay: ghép hành trình vào tên dòng. Phí dịch vụ bán vé cộng thành 1 dòng; tổng thu hộ nhà chức trách thành 1 dòng thuế suất KKKNT; dòng chiết khấu → kind 3. Theo quy ước chốt 25/11: cách biểu diễn thu hộ / phí dịch vụ.",
+  "reviewed": false,
+  "doc_id": "4904528a127a",
+  "created_at": "2026-11-25T16:29:23",
+  "updated_at": "2026-11-25T16:29:23",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

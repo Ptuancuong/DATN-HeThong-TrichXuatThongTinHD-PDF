@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C22TDL",
+  "number": "2654",
+  "issue_date": "2022-04-21",
+  "tax_authority_code": "00E8F32569FFB142D9931E2709953BD253",
+  "seller_name": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI VÀ DỊCH VỤDUY LINK",
+  "seller_tax_code": "0105857962",
+  "seller_address": "Số 12 đường Lê Thanh Nghị, phường Cầu Dền, Quận Hai Bà Trưng, Thành Phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1172727.0,
+  "total_tax": 117273.0,
+  "total_discount": null,
+  "total_payment": 1290000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 1172727.0,
+      "tax_amount": 117273.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Bộ chuyển đổi USB-C sang 3*USB",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 1172727.0,
+      "amount": 1172727.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

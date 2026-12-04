@@ -1,0 +1,61 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C26MRT
+(KHỞI TẠO TỪ MÁY TÍNH TIỀN) Số (No.): 837
+(VAT INVOICE)
+
+Ngày (Date) 29 tháng (month) 04 năm (year) 2026
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH KÍNH MẮT NAM HẢI
+Mã số thuế (Tax code): 0107801274
+Địa chỉ (Address): Số 07, ngách 67/03, phố Lê Thanh Nghị, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+Điện thoại (Tel): 0987 292 688
+
+Tài khoản (A/C number): 120 1000 670 5459 Ngân Hàng BIDV - CN Sở Giao Dịch 1
+
+Họ tên người mua hàng (Buyer):
+
+Tên đơn vị (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế (Tax code): 0102775246
+
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, TP Hà Nội, Việt Nam
+
+Điện thoại (Tel):
+
+Căn cước công dân (Citizen identity card):
+
+Số tài khoản (A/C number):
+
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Thuế GTGT (VAT)
+Đơn vị Thành tiền Thuế Tổng tiềnSTT Tên hàng hóa, dịch vụ Số lượng Đơn giá
+tính trước thuế suất Tiền thuế thanh toán(No.) (Description) (Quantity) (Unit price)
+(Unit) (Amount) (VAT (VAT Amount) (Total amount)
+Rate)
+
+1 2 3 4 5 6=4x5 7 8 9=6+8
+
+Gọng kính đeo mắt, Hiệu: NAHAmi. Mã
+1 Cái 2 500.000 1.000.000 8% 80.000 1.080.000
+số:110283B
+Tròng kính A-Plus Free-Form 1.60 Short
+2 Miếng 4 542.857,14 2.171.429 5% 108.571 2.280.000
+UV400 Crystal U2
+
+Tổng cộng (Total amount): 3.171.429 188.571 3.360.000
+
+Số tiền viết bằng chữ (Amount in words): Ba triệu ba trăm sáu mươi nghìn đồng.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Signature Valid
+
+Ký bởi: CÔNG TY TNHH KÍNH MẮT NAM
+HẢI
+Ký ngày: 29-04-2026
+
+Mã của cơ quan thuế (Tax authority code):M1-26-BAAET-82840000837
+Trang tra cứu: http://0107801274hd.easyinvoice.vn Mã tra cứu: HLXYMFNAN
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn)
+
+Đơn vị cung cấp giải pháp: Công ty cổ phần đầu tư công nghệ và thương mại SOFTDREAMS, MST: 0105987432, https://easyinvoice.vn/

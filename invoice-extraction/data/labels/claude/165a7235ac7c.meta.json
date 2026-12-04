@@ -1,0 +1,16 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [
+    "items.tax_rate"
+  ],
+  "issues": [],
+  "notes": "Mẫu số và ký hiệu in tách: Mẫu số 1, ký hiệu C22TMC. Tên/địa chỉ người mua in không dấu. Không in hình thức thanh toán. Bỏ cột số tham khảo. Thuế suất in một lần cho cả HĐ; điền cho từng dòng.",
+  "reviewed": false,
+  "doc_id": "165a7235ac7c",
+  "created_at": "2026-11-25T16:44:21",
+  "updated_at": "2026-11-25T16:44:21",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

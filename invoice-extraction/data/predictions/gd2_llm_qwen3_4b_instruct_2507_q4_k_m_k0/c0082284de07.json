@@ -1,0 +1,53 @@
+{
+  "template_code": "1",
+  "series": "K24TAC",
+  "number": "1527142",
+  "issue_date": "2024-08-15",
+  "tax_authority_code": null,
+  "seller_name": "CHI NHÁNH CÔNG TY TNHH NN MỘT THÀNH VIÊN TM & XNK VIETTEL - TRUNG TÂM BÁN LẺ",
+  "seller_tax_code": "0104831030-091",
+  "seller_address": "Tòa nhà Hương Giang, số 1, ngõ 11 Duy Tân, Phường Dịch Vọng Hậu, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1080909.0,
+  "total_tax": 108091.0,
+  "total_discount": null,
+  "total_payment": 1189000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "KCT",
+      "taxable_amount": 0.0,
+      "tax_amount": 0.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 1080909.0,
+      "tax_amount": 108091.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "KG-Đồng hồ định vị Wonlex",
+      "unit": "Bộ",
+      "quantity": 1.0,
+      "unit_price": 900000.0,
+      "amount": 900000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 2,
+      "name": "Tai Nghe Samsung có dây IA500",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 180909.0909,
+      "amount": 180909.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

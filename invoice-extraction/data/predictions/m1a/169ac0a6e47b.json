@@ -1,0 +1,42 @@
+{
+  "template_code": "1",
+  "series": "C25MGG",
+  "number": "111176",
+  "issue_date": "2025-01-12",
+  "tax_authority_code": null,
+  "seller_name": "Số(No.): 111176",
+  "seller_tax_code": "0102721191-068",
+  "seller_address": "Tầng 1, Tòa nhà C7, đường Trần Huy Liệu, phường Giảng Võ,",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1752000.0,
+  "total_tax": 140160.0,
+  "total_discount": null,
+  "total_payment": 1892160.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Suất buffet Classic (NL) (S)",
+      "unit": "Suất",
+      "quantity": 4.0,
+      "unit_price": 3.9900015960001597e+33,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Suất Buffet Coca",
+      "unit": "Suất",
+      "quantity": 4.0,
+      "unit_price": 3.9000156000156e+28,
+      "amount": null,
+      "tax_rate": null
+    }
+  ]
+}

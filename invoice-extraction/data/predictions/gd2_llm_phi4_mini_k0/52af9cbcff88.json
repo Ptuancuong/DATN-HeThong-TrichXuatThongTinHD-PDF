@@ -1,0 +1,53 @@
+{
+  "template_code": "K23THN",
+  "series": "C23TAC",
+  "number": "0303217354-001",
+  "issue_date": "2023-07-31",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY THẾ GIỚI DI ĐỘNG",
+  "seller_tax_code": null,
+  "seller_address": "Số 146, phố Kim Mã, Phường Kim Mã, Quận Ba Đình, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": null,
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "CK / TM / Cấn trừ công nợ",
+  "currency": "VND",
+  "total_before_tax": 995455.0,
+  "total_tax": 995455.0,
+  "total_discount": null,
+  "total_payment": 1095456.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "0%",
+      "taxable_amount": 995455.0,
+      "tax_amount": 995455.0
+    },
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 995455.0,
+      "tax_amount": 49773.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 995455.0,
+      "tax_amount": 79636.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 995455.0,
+      "tax_amount": 99555.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Quạt sạc Sunhouse SHD7115 (imei) (37221B11AAA332) - Cái 10%",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 995.455,
+      "amount": 995.455,
+      "tax_rate": "10%"
+    }
+  ]
+}

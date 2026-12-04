@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C24TVV",
+  "number": "00008641",
+  "issue_date": "2024-06-25",
+  "tax_authority_code": "005C0E21FBFE6343878C7760D408237654",
+  "seller_name": "CÔNG TY CỔ PHẦN IVIVU.COM",
+  "seller_tax_code": "0312788481",
+  "seller_address": "Lầu 7, Tòa nhà Anh Đăng, 215 Nam Kỳ Khởi Nghĩa, Phường 07, Quận 3, Thành phố Hồ Chí Minh",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 4691481.0,
+  "total_tax": 375319.0,
+  "total_discount": null,
+  "total_payment": 5066800.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 4691481.0,
+      "tax_amount": 375319.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dịch vụ vé máy bay đơn hàng",
+      "unit": "VMB2770392",
+      "quantity": 1.0,
+      "unit_price": 4691481.0,
+      "amount": 4691481.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

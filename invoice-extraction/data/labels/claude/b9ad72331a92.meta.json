@@ -1,0 +1,16 @@
+{
+  "annotator": "claude-opus-5-5",
+  "mode": "claude_prelabel",
+  "source": "text layer PyMuPDF (+ ảnh trang khi bảng khó đọc)",
+  "derived_fields": [
+    "items.tax_rate"
+  ],
+  "issues": [],
+  "notes": "Thuế suất in một lần cho cả HĐ; điền cho từng dòng.",
+  "reviewed": false,
+  "doc_id": "b9ad72331a92",
+  "created_at": "2026-11-25T16:30:52",
+  "updated_at": "2026-11-25T16:30:52",
+  "seconds_spent": 0.0,
+  "n_saves": 1
+}

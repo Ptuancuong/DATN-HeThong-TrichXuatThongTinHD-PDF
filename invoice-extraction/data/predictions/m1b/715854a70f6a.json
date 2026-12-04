@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MLT",
+  "number": "205216",
+  "issue_date": "2026-05-08",
+  "tax_authority_code": "M1-26-EYKQA-00002892764",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "222 đường Trần Duy Hưng, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 562685.0,
+  "total_tax": 45015.0,
+  "total_discount": null,
+  "total_payment": 607700.0,
+  "tax_breakdown": [],
+  "items": []
+}

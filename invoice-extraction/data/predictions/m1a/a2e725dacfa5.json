@@ -1,0 +1,52 @@
+{
+  "template_code": "1",
+  "series": "C26MLT",
+  "number": "434614",
+  "issue_date": "2026-09-26",
+  "tax_authority_code": "M1-26-EYKQA-00006199982",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "222 đường Trần Duy Hưng, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 62608.0,
+  "total_tax": 4272.0,
+  "total_discount": null,
+  "total_payment": 66880.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "THACH RAU CAU ZAIZAI",
+      "unit": "Kg",
+      "quantity": 0.316,
+      "unit_price": 74074.07,
+      "amount": null,
+      "tax_rate": "23.4078%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "TR.GA HAPPY HN SO 3 H10 47 53G",
+      "unit": "Vỉ",
+      "quantity": 1.0,
+      "unit_price": 24571.43,
+      "amount": null,
+      "tax_rate": "24.5715%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "TUI BIO CO TRUNG Theo phiếu thanh toán (ticket) số 004177508 ngày 26/09/2026",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 740.74,
+      "amount": null,
+      "tax_rate": "7418%"
+    }
+  ]
+}

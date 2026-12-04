@@ -1,0 +1,94 @@
+HOÁ ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+(VAT INVOICE) Ký hiệu (Serial No): C24TTO
+Số (No): 00000030
+Ngày (Date) 07 tháng (month) 10 năm (year) 2024
+MÃ CQT CẤP: 009391F387B46644BDB9FC696425F140F9
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH THANH ỐC
+Mã số thuế (Tax code): 0 1 1 0 7 6 5 1 7 8
+Địa chỉ (Address): Số 5 Đào Duy Anh, Phường Phương Mai, Quận Đống đa, Thành phố Hà Nội, Việt Nam
+Số tài khoản (Account No): Tại:
+Điện thoại (Tel): 0975555660
+
+Họ tên người mua (Customer Name):
+Tên người mua (Buyer's name ): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (Tax code): 0102775246
+Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố
+Địa chỉ (Address):
+Hà Nội
+Số tài khoản (Account No): Tại:
+Hình thức thanh toán (Payment Method): Tiền mặt/Chuyển khoản
+Đồng tiền thanh toán (Payment currency ): VND
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá Thành tiền
+(No.) (Name of goods and services) (Unit) (Quantity) (Unit price ) (Total amount)
+1 2 3 4 5 6=4x5
+1 ốc hương sốt bơ tỏi đĩa 1 150.000 150.000
+2 ốc mít hấp sả đĩa 1 75.000 75.000
+3 Hàu nướng mỡ hành con 3 15.000 45.000
+4 Hàu nướng pho mai con 3 20.000 60.000
+5 Trứng cút lộn xào me đĩa 1 60.000 60.000
+6 Nộm sụn sứa đại dương đĩa 1 80.000 80.000
+7 Trà đá ca ca 1 30.000 30.000
+8 Bánh mỳ cái 3 5.000 15.000
+9 Cơm chiên đĩa 1 70.000 70.000
+10 Khoai tây chiên đĩa 1 50.000 50.000
+Người mua hàng (Buyer) Người bán hàng (Seller)
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+(Signature and full name) (Signature and full name)
+Signature valid
+Được ký bởi: CÔNG TY TNHH
+THANH ỐC
+Ngày ký: 07- 10- 2024
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hoá đơn)
+
+Chuỗi xác thực (Digest Value): wVDRvyrj1Q2IfDmo+5XFL/J83AdHptea2qP3gG2l55I=
+Giải pháp hóa đơn điện tử được cung cấp bởi: Công ty cổ phần công nghệ thẻ Nacencomm. Mã số thuế: 0103930279.
+Tra cứu hóa đơn tại địa chỉ trang web: https://hoadon78.nacencomm.vn
+Trang 1/2HOÁ ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+(VAT INVOICE) Ký hiệu (Serial No): C24TTO
+Số (No): 00000030
+Ngày (Date) 07 tháng (month) 10 năm (year) 2024
+MÃ CQT CẤP: 009391F387B46644BDB9FC696425F140F9
+
+Đơn vị bán hàng (Seller): CÔNG TY TNHH THANH ỐC
+Mã số thuế (Tax code): 0 1 1 0 7 6 5 1 7 8
+Địa chỉ (Address): Số 5 Đào Duy Anh, Phường Phương Mai, Quận Đống đa, Thành phố Hà Nội, Việt Nam
+Số tài khoản (Account No): Tại:
+Điện thoại (Tel): 0975555660
+
+Họ tên người mua (Customer Name):
+Tên người mua (Buyer's name ): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (Tax code): 0102775246
+Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố
+Địa chỉ (Address):
+Hà Nội
+Số tài khoản (Account No): Tại:
+Hình thức thanh toán (Payment Method): Tiền mặt/Chuyển khoản
+Đồng tiền thanh toán (Payment currency ): VND
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá Thành tiền
+(No.) (Name of goods and services) (Unit) (Quantity) (Unit price ) (Total amount)
+1 2 3 4 5 6=4x5
+11 Nem chua rán đĩa 1 50.000 50.000
+12 ốc bulot cháy tỏi đĩa 1 139.000 139.000
+13 Ngao trắng hấp sả đĩa 1 59.000 59.000
+
+Cộng tiền hàng / Total: 883.000
+
+Thuế suất GTGT / VAT rate: 8% Tiền thuế GTGT / VAT value: 70.640
+
+Tổng cộng tiền thanh toán / Total payment: 953.640
+
+Số tiền viết bằng chữ (In words): Chín trăm năm mươi ba nghìn sáu trăm bốn mươi đồng ./.
+Người mua hàng (Buyer) Người bán hàng (Seller)
+(Ký, ghi rõ họ tên) (Ký, ghi rõ họ tên)
+(Signature and full name) (Signature and full name)
+Signature valid
+Được ký bởi: CÔNG TY TNHH
+THANH ỐC
+Ngày ký: 07- 10- 2024
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hoá đơn)
+
+Chuỗi xác thực (Digest Value): wVDRvyrj1Q2IfDmo+5XFL/J83AdHptea2qP3gG2l55I=
+Giải pháp hóa đơn điện tử được cung cấp bởi: Công ty cổ phần công nghệ thẻ Nacencomm. Mã số thuế: 0103930279.
+Tra cứu hóa đơn tại địa chỉ trang web: https://hoadon78.nacencomm.vn
+Tiep theo trang truoc - Trang 2/2

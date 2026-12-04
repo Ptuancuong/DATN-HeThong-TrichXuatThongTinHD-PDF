@@ -1,0 +1,58 @@
+{
+  "template_code": "1",
+  "series": "C22TLT",
+  "number": "00005856",
+  "issue_date": "2022-04-17",
+  "tax_authority_code": "00D94EE047A40746D9B03AB802B47DE715",
+  "seller_name": "CÔNG TY CỔ PHẦN ĐẦU TƯ CÔNG NGHỆ HACOM",
+  "seller_tax_code": "0101161194",
+  "seller_address": "Số 129 + 131, phố Lê Thanh Nghị, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 4942727.0,
+  "total_tax": 494273.0,
+  "total_discount": null,
+  "total_payment": 5437000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 4942727.0,
+      "tax_amount": 494273.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Bàn phím cơ EK3104 Pink V2 - E-Dra",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 780909.0,
+      "amount": 780909.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Chuột máy tính EM624 màu hồng E-Dra",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 299091.0,
+      "amount": 299091.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Màn hình máy tính IPS LG 24MP400-B",
+      "unit": "Chiếc",
+      "quantity": 1.0,
+      "unit_price": 3862727.0,
+      "amount": 3862727.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "template_code": "1",
+  "series": "C25MTM",
+  "number": "19631",
+  "issue_date": "2025-10-09",
+  "tax_authority_code": "M1-25-RUWIA-04009072651",
+  "seller_name": "Công ty TNHH tin học Nhất Nam",
+  "seller_tax_code": "0102775246",
+  "seller_address": "Số 18 ngách 41/82 Vọng, Phường Bạch Mai, Hà Nội www.einvoice.vn)",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0310362754-004",
+  "buyer_address": "Tầng 2, tòa nhà Corner Stone, 16 Phan Chu Trinh, Phường Cửa Nam, TP Hà Nội, Việt Nam",
+  "payment_method": "TM/CK -",
+  "currency": "VND",
+  "total_before_tax": 391667.0,
+  "total_tax": 31333.0,
+  "total_discount": null,
+  "total_payment": 423000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 391667.0,
+      "tax_amount": 31333.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dịch vụ ăn uống MST:",
+      "unit": "Phần 1",
+      "quantity": 1.0,
+      "unit_price": 189814.81,
+      "amount": 189815.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Mỳ Ý Thịt Heo Xông Khói Xốt Kem Mới Phần 1",
+      "unit": "Phần 1",
+      "quantity": 1.0,
+      "unit_price": 100925.93,
+      "amount": 100926.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Mỳ Ý Hải Sản Xốt Pesto Mới Phần 1",
+      "unit": "Phần 1",
+      "quantity": 1.0,
+      "unit_price": 100925.93,
+      "amount": 100926.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

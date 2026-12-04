@@ -1,0 +1,92 @@
+CHI NHÁNH CÔNG TY CỔ PHẦN DỊCH VỤ CÀ PHÊ CAO NGUYÊN
+
+Địa chỉ (Address): Tầng 1, tòa nhà Ocean Park, số 1 Đào Duy Anh, Phường Kim Liên, Thành phố Hà Nội, Việt Nam
+
+Mã số thuế (Tax Code): 0 3 0 9 9 6 5 8 1 4 - 0 0 1
+
+Số điện thoại (Tel.): 02456780298 Fax:
+
+Ký hiệu (Serial): 1C26MMH HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(VAT INVOICE) Số (No.): 06642039
+
+Ngày (day) 05 tháng (month) 06 năm (year) 2026
+
+Mã của Cơ quan thuế (Code of Tax Authority): M1-26-SJ4LW-01962165958
+
+Mã cửa hàng (Store Code): 00196 Số đơn hàng (Order Number): 165958
+
+Tên cửa hàng (Store Name): Highlands Coffee - Vincom Ba Trieu 5F - Ha Noi
+
+Tên người mua hàng (Buyer):
+Tên đơn vị (Company Name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế (Tax Code): 0 1 0 2 7 7 5 2 4 6
+
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Số CCCD (Citizen Identification Number): Mã số đơn vị có quan hệ với ngân sách (Budget unit code):
+
+Số tài khoản (Bank Account): Hình thức thanh toán (Payment Method): Tiền mặt/Chuyển khoản
+
+Đơn giá trước
+Tiền Chiết khấu/ Thành tiền trước Thành tiền sau
+Chiết khấu/ Thuế suất Tiền thuế
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Khuyến mại thuế GTGT thuế GTGT
+Khuyến mại GTGT GTGT
+(No) (Name of goods, services) (Unit) (Quantity) (Discount/Promotion (Total Amount (Total Amount Incl.
+(Unit Price Excl. (VAT Rate) (VAT Amount)
+Amount) Excl. VAT) VAT)
+Discount/Promotion)
+
+1 2 3 4 5 6 7 = 4 x 5 - 6 8 9 = 7 x 8 10 = 7 + 9
+
+Sản
+1 Bánh Kem Hương Dâu 1 41.667 41.667 8% 3.333 45.000
+phẩm
+
+Sản
+2 Thêm Trân Châu Trắng 1 8.333 8.333 8% 667 9.000
+phẩm
+
+Sản
+3 Trà Thanh Đào L 1 60.185 60.185 8% 4.815 65.000
+phẩm
+
+Số tiền chiết khấu/Khuyến mại (Discount/Promotion Amount):
+
+Tổng hợp Thành tiền trước thuế GTGT Tiền thuế GTGT Cộng tiền thanh toán
+(In Summary) (Total Amount Excl. VAT) (VAT Amount) (Total Amount Incl. VAT)
+
+Không kê khai thuế GTGT (Not Required To Declare or Pay VAT)
+
+Không chịu thuế GTGT (VAT Exemption):
+
+Thuế suất 0% (VAT Rate 0%):
+
+Thuế suất 5% (VAT Rate 5%):
+
+Thuế suất 8% (VAT Rate 8%): 110.185 8.815 119.000
+
+Thuế suất 10% (VAT Rate 10%):
+
+Thuế suất khác (Other VAT Rates):
+
+Tổng cộng (Total): 110.185 8.815 119.000
+
+Số tiền viết bằng chữ (Total Amount In Words): Một trăm mười chín nghìn đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+
+(Signed digitally by)
+
+CHI NHÁNH CÔNG TY CỔ PHẦN DỊCH VỤ CÀ PHÊ CAO NGUYÊN
+
+Ngày ký: 05/06/2026
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: PTRDSFQSY4A

@@ -1,0 +1,27 @@
+{
+  "template_code": "01GTKT0/003",
+  "series": "TD/20E",
+  "number": "0012695",
+  "issue_date": "2022-02-06",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ CỔNG VÀNG GOLDEN GATE TRADE & SERVICE JSC",
+  "seller_tax_code": "0102721191",
+  "seller_address": null,
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1459080.0,
+  "total_tax": 108080.0,
+  "total_discount": null,
+  "total_payment": 1459080.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1459080.0,
+      "tax_amount": 108080.0
+    }
+  ],
+  "items": []
+}

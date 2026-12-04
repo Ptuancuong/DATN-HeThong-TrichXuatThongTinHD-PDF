@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C24TMT",
+  "number": "00019158",
+  "issue_date": "2024-10-29",
+  "tax_authority_code": "00D09A43DD1517420C8DE05BB2EC8D9F6B",
+  "seller_name": "CÔNG TY CỔ PHẦN MĨ THUẬT VÀ TRUYỀN THÔNG",
+  "seller_tax_code": "0102365521",
+  "seller_address": "Tầng 12A tòa nhà Diamond Flower, Lô đất C1 Khu đô thị Trung Hòa Nhân Chính, Phường Nhân Chính, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": null,
+  "currency": "VND",
+  "total_before_tax": 341666.67,
+  "total_tax": 27333.33,
+  "total_discount": null,
+  "total_payment": 369000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 341666.67,
+      "tax_amount": 27333.33
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Giấy Foto A4 DOUBLE A ĐL80",
+      "unit": "Ream",
+      "quantity": 3.0,
+      "unit_price": 113888.89,
+      "amount": 341666.67,
+      "tax_rate": "8%"
+    }
+  ]
+}

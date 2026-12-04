@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "C25MAA",
+  "number": "1833",
+  "issue_date": "2025-12-15",
+  "tax_authority_code": "M1-25-YD6BZ-00000001834",
+  "seller_name": "CÔNG TY TNHH TTM VIETNAM",
+  "seller_tax_code": "0110222742",
+  "seller_address": "C002, Tháp The Manor, Đường Mễ Trì, Phường Từ Liêm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 209000.0,
+  "total_tax": 16720.0,
+  "total_discount": null,
+  "total_payment": 225720.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 209000.0,
+      "tax_amount": 16720.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "set mỳ tan tan truyền thống 1 người size lớn",
+      "unit": "set",
+      "quantity": 1.0,
+      "unit_price": 159000.0,
+      "amount": 159000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "sủi gà mini đĩa",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 50000.0,
+      "amount": 50000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

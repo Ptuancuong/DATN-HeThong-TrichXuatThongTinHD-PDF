@@ -1,0 +1,79 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C22TYD
+(VAT INVOICE) Số(No.): 00002262
+
+Ngày (Date) 18 tháng (month) 04 năm (year) 2022
+
+Mã CQT (Code): 0010042CA461A44BCBBC25271BF60AC6C3
+
+CÔNG TY TNHH HAI DI LAO VIET NAM HOLDINGS
+
+Mã số thuế(Tax code): 0108392659
+
+Địa chỉ(Address): Phòng A10, tầng 29, Toà Đông, 29-01 Lotte Center Hà Nội, Số 54 Liễu Giai, Phường Cống Vị, Quận Ba Đình, Thành phố Hà Nội,
+
+Việt Nam
+
+Điện thoại (Tel): 0919 309 046 Email: hoadondientuhaidilao@gmail.com
+
+Số tài khoản (Bank account):
+
+Họ tên người mua hàng (Buyer):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế(Tax code): 0102775246
+
+Địa chỉ(Address): Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+
+Hình thức thanh toán (Payment method): TM/CK
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+(No) (Name of goods and services) (Unit) (Quantity) (Unit price) (Amount)
+
+1 Thịt Bắp Bò Phần 1,00 160.000 160.000
+
+2 Nấm bào ngư Phần 1,00 40.000 40.000
+
+3 Thịt Bò Vị Thì Là Phần 1,00 90.000 90.000
+
+4 Cơm trắng Phần 1,00 10.000 10.000
+
+5 Tempura Tôm Phần 1,00 50.000 50.000
+
+6 Nấm linh chi nâu Phần 1,00 40.000 40.000
+
+7 Lẩu thái Phần 1,00 50.000 50.000
+
+8 Lẩu dầu cay không vụn Phần 1,00 70.000 70.000
+
+9 Gia vị tự chọn Phần 2,00 30.000 60.000
+
+10 Đồ uống tự chọn Phần 2,00 10.000 20.000
+
+Cộng tiền hàng (Total amount excl. VAT): 590.000
+
+Thuế suất GTGT (VAT rate): 8 % Tiền thuế GTGT (VAT amount): 47.200
+
+Tổng tiền thanh toán (Total amount): 637.200
+
+Số tiền viết bằng chữ(Total amount in words): Sáu trăm ba mươi bảy nghìn hai trăm đồng chẵn.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Ký, ghi rõ họ, tên) (Ký, ghi rõ họ, tên)
+
+(Signature, full name) (Signature, full name)
+
+Signature Valid
+
+Ký bởi (Signed By): CÔNG TY TNHH HAI DI LAO
+
+VIET NAM HOLDINGS
+
+Ký ngày (Signing Date): 18/04/2022
+
+Tra cứu tại Website (Search in website): https://www.meinvoice.vn/tra-cuu - Mã tra cứu hóa đơn (Invoice code): _RI3H2G2X06
+
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn) (You need to check invoice when issuing, delivering and receiving)
+
+Phát hành bởi phần mềm MISA meInvoice - Công ty Cổ phần MISA (www.misa.vn) - MST 0101243150

@@ -1,0 +1,80 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số - Ký hiệu (Serial No.): 1C22TTT
+Số (Invoice No.): 00002993
+(VAT INVOICE)
+
+Ngày (day) 30 tháng (month) 06 năm (year) 2022
+
+Mã của Cơ quan thuế: 00CDF928D303104C4D9FE86E6B8DE2F725
+
+Đơn vị bán (Seller): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS - NHÀ HÀNG PIZZA 4PS TRÀNG TIỀN
+
+MST (Tax Code): 0313168515-006
+
+Địa chỉ (Address): Số 43 Tràng Tiền, Phường Tràng Tiền, Quận Hoàn Kiếm,Thành Phố Hà Nội, Việt Nam
+
+Điện thoại (Tel.): 02836220500
+
+STK (Account No.): 1301-000-152-1501 - Ngân hàng BIDV - CN Sở Giao Dịch 2
+
+Người mua (Buyer):
+
+Đơn vị (Co. name): Công ty TNHH tin học Nhất Nam
+
+MST (Tax Code): 0102775246
+
+Địa chỉ (Address): Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội,
+Việt Nam
+
+HTTT (Pay. method): Tiền mặt/Chuyển khoản
+
+STK (Account No.):
+
+STT Tên hàng hóa, dịch vụ ĐVT SL Đơn giá Thành tiền
+(No.) (Description) (Unit) (Quantity) (Unit Price) (Amount)
+
+1 2 3 4 5 6 = 4 x 5
+
+Dịch vụ ăn uống theo bill số 252121 -
+DV
+30/06/2022
+
+1 Pudding kem trứng (90g) Phần 1 26.000 26.000
+
+Salad cá hồi, bơ và phô mai Ricotta kèm xốt đậu
+2 Phần 1 148.000 148.000
+nành
+
+3 Mì Ý xốt kem với cua và xốt cà chua Phần 1 248.000 248.000
+
+4 (H) Pizza 4 loại phô mai nhà làm Phần 1 120.000 120.000
+
+(H) Pizza Sashimi cá hồi kèm phô mai Ricotta
+5 Phần 1 135.000 135.000
+và xốt hành
+
+6 Coca Cola Phần 1 32.000 32.000
+
+Cộng tiền hàng (Sub total): 709.000
+
+Thuế suất GTGT (Tax rate): 8% Cộng tiền thuế GTGT (VAT amount): 56.720
+
+Tổng cộng tiền thanh toán (Total payment): 765.720
+
+Số tiền viết bằng chữ (Amount in words): Bảy trăm sáu mươi lăm nghìn bảy trăm hai mươi đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+
+(Signed digitally by)
+
+CHI NHÁNH CÔNG TY CỔ PHẦN
+PIZZA 4PS - NHÀ HÀNG PIZZA 4PS
+TRÀNG TIỀN
+
+Ngày: 30/06/2022
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: P4JFG6C4DYA

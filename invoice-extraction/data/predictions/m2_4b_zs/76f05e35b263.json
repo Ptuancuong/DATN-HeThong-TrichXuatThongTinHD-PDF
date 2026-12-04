@@ -1,0 +1,78 @@
+{
+  "template_code": "1",
+  "series": "C25TYX",
+  "number": "00011067",
+  "issue_date": "2025-05-10",
+  "tax_authority_code": "00980F61DBAE054FD0BFCBA8AA8FF58BE4",
+  "seller_name": "Công Ty Cổ Phần Pizza Ngon",
+  "seller_tax_code": "0104115527",
+  "seller_address": "77 Trần Nhân Tôn, Phường 09, Quận 5, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 1115742.0,
+  "total_tax": 89258.0,
+  "total_discount": null,
+  "total_payment": 1205000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1115742.0,
+      "tax_amount": 89258.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "COMBO NGON BÙNG VỊ Phần 1",
+      "unit": "Phần 1",
+      "quantity": 1.0,
+      "unit_price": 739815.0,
+      "amount": 739815.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Khoai Tây Chiên Phần 1",
+      "unit": "Phần 1",
+      "quantity": 1.0,
+      "unit_price": 73148.0,
+      "amount": 73148.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "MÓN GỌI THÊM ĐỒNG GIÁ 39K Phần 1",
+      "unit": "Phần 1",
+      "quantity": 1.0,
+      "unit_price": 36112.0,
+      "amount": 36112.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "MỲ Ý THÁNG 5 Phần 1",
+      "unit": "Phần 1",
+      "quantity": 1.0,
+      "unit_price": 128704.0,
+      "amount": 128704.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "MỲ Ý THÁNG 5 Phần 1",
+      "unit": "Phần 1",
+      "quantity": 1.0,
+      "unit_price": 137963.0,
+      "amount": 137963.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

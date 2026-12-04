@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C25TAB",
+  "number": "00060629",
+  "issue_date": "2025-10-13",
+  "tax_authority_code": "009D377EE50C8E4626BFAB0492000BACE7",
+  "seller_name": "CÔNG TY CỔ PHẦN BKAV",
+  "seller_tax_code": "0101360697",
+  "seller_address": "Tầng 2, tòa nhà HH1 - Khu đô thị Yên Hòa, P. Cầu Giấy, TP. Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai,Thành phố Hà Nội",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 2830000.0,
+  "total_tax": 226400.0,
+  "total_discount": null,
+  "total_payment": 3056400.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 2830000.0,
+      "tax_amount": 226400.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Gói 1 USB Token",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 2830000.0,
+      "amount": 2830000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

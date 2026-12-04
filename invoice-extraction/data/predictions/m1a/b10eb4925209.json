@@ -1,0 +1,202 @@
+{
+  "template_code": "1",
+  "series": "C25MLT",
+  "number": "416701",
+  "issue_date": "2025-08-28",
+  "tax_authority_code": "M1-25-EYKQA-00005706012",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "222 đường Trần Duy Hưng, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1226482.0,
+  "total_tax": 98118.0,
+  "total_discount": null,
+  "total_payment": 1324600.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "MUFFIN HON HOP 40G*6",
+      "unit": "Lô",
+      "quantity": 1.0,
+      "unit_price": 30555.56,
+      "amount": null,
+      "tax_rate": "30.5568%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "SNACK TOM HANAMI VAN THINH 52G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 21203.7,
+      "amount": null,
+      "tax_rate": "21.2048%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "SNACK OISHI PHONG MUC 32G/34G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 4722.22,
+      "amount": null,
+      "tax_rate": "4.7228%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "SUA BICH VNM 100% KD 220ML TM-VI DOI DUA TRE HOA VAN 4193",
+      "unit": "Hộp Cái",
+      "quantity": 21.0,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": "13.8898%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "BO DOI DUA INOX 304 MA CHROM",
+      "unit": "SC",
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": null
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "TB6105",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 184259.26,
+      "amount": null,
+      "tax_rate": "184.26%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "KDR CLOSE UP WN NATUTRAL 100G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 58333.33,
+      "amount": null,
+      "tax_rate": "58.3338%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "DG THAI DUONG 7NGAY HOA BUOI TAY 200ML",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 117129.63,
+      "amount": null,
+      "tax_rate": "117.131%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "DX THAI DUONG HOA BUOI TAY 7 GOLD 300ML",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 147222.22,
+      "amount": null,
+      "tax_rate": "147.223%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "SNACK OISHI BI DO BO NUONG 73G/68G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 9537.04,
+      "amount": null,
+      "tax_rate": "9.5378%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "NXV COMFORT HUONG PHAN TUI 3L",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 165740.74,
+      "amount": null,
+      "tax_rate": "165.742%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "DG THAI DUONG HOA BUOI 7 GOLD 500ML",
+      "unit": "Chai",
+      "quantity": 1.0,
+      "unit_price": 280555.56,
+      "amount": null,
+      "tax_rate": "280.557%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "STAFF SANDWICH 110G",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 8333.33,
+      "amount": null,
+      "tax_rate": "8.3338%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "BANH CHOCOPIE ORION CACAO 6P",
+      "unit": "180G Hộp",
+      "quantity": 1.0,
+      "unit_price": 27685.19,
+      "amount": null,
+      "tax_rate": "27.6858%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "BANH GAO NUONG AN TU NHIEN 151.2G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 17500.0,
+      "amount": null,
+      "tax_rate": "17.5008%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "BANH GAO NUONG AN TAO BIEN 111.3G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 17500.0,
+      "amount": null,
+      "tax_rate": "17.5008%"
+    },
+    {
+      "line_no": 18,
+      "kind": 1,
+      "name": "SUA TRAI CAY VNM HERO DAU 110ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 16574.07,
+      "amount": null,
+      "tax_rate": "16.5748%"
+    },
+    {
+      "line_no": 19,
+      "kind": 1,
+      "name": "STC LOF KUN CAM CO THACH 170ML*4 Theo phiếu thanh toán (ticket) số 004036303 ngày 28/08/2025",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 26111.11,
+      "amount": null,
+      "tax_rate": "26.1118%"
+    }
+  ]
+}

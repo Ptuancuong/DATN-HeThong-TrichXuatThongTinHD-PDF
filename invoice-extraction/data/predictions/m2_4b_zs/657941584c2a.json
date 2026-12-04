@@ -1,0 +1,88 @@
+{
+  "template_code": "1",
+  "series": "C24MAQ",
+  "number": "6903",
+  "issue_date": "2024-06-14",
+  "tax_authority_code": "M1-24-HCLAD-00000245621",
+  "seller_name": "CÔNG TY CỔ PHẦN CHUỖI NHÀ HÀNG SVN",
+  "seller_tax_code": "0110271789",
+  "seller_address": "Số 48 phố Đào Tấn, Phường Cống Vị, Quận Ba Đình, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "payment_method": null,
+  "currency": "VND",
+  "total_before_tax": 618000.0,
+  "total_tax": 49440.0,
+  "total_discount": null,
+  "total_payment": 667440.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 618000.0,
+      "tax_amount": 49440.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Steak Combo 3 món khách hội viên combo",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 168000.0,
+      "amount": 168000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Steak Combo 3 món khách hội viên combo",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 258000.0,
+      "amount": 258000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Home-Made Pasta With Carbonara Sauce And 3 Poached Egg (Mỳ Ý Tươi Sốt Kem Nấm & Trứng Đĩa)",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 119000.0,
+      "amount": 119000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Watermelon Juice(Nước ép dưa hấu)",
+      "unit": "Cốc",
+      "quantity": 1.0,
+      "unit_price": 45000.0,
+      "amount": 45000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Pepsi Lon",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 25000.0,
+      "amount": 25000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Khăn Lạnh Cái",
+      "unit": "1",
+      "quantity": 1.0,
+      "unit_price": 3000.0,
+      "amount": 3000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

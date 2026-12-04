@@ -1,0 +1,27 @@
+{
+  "template_code": "1",
+  "series": "C25MNT",
+  "number": "1755",
+  "issue_date": "2025-08-09",
+  "tax_authority_code": "M1-25-IR0EJ-00000004714",
+  "seller_name": "CÔNG TY TNHH BẾP QUÁN",
+  "seller_tax_code": "0109665436",
+  "seller_address": "Số 30, Phố Núi Trúc, Phường Giảng Võ, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 354000.0,
+  "total_tax": 28320.0,
+  "total_discount": null,
+  "total_payment": 382320.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 354000.0,
+      "tax_amount": 28320.0
+    }
+  ],
+  "items": []
+}

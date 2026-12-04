@@ -1,0 +1,258 @@
+{
+  "template_code": "1",
+  "series": "K22TLT",
+  "number": "26007",
+  "issue_date": "2022-04-24",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "Số 222 Trần Duy Hưng, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": null,
+  "buyer_tax_code": null,
+  "buyer_address": "Địa chỉ khách lẻ không lấy hóa đơn",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 504473.0,
+  "total_tax": 30690.0,
+  "total_discount": null,
+  "total_payment": 535163.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 365110.0,
+      "tax_amount": 18253.0
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 74999.0,
+      "tax_amount": 6001.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 64364.0,
+      "tax_amount": 6436.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "CHANH QUA 200G",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 7142.86,
+      "amount": 7143.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "CHAN GA OGARI LOAI",
+      "unit": "Kg",
+      "quantity": 0.406,
+      "unit_price": 54285.71,
+      "amount": 22040.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "THI LA 50G_(S)",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 5238.1,
+      "amount": 5238.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "S RAU MUONG NUOC VI",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 9428.57,
+      "amount": 9429.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "GVS C.CAP BLESSYOU",
+      "unit": "Bịch",
+      "quantity": 1.0,
+      "unit_price": 64363.64,
+      "amount": 64364.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "SUA DAC ONG THO DO",
+      "unit": "Lon",
+      "quantity": 1.0,
+      "unit_price": 22222.22,
+      "amount": 22222.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "GAO NEPTUNE THOM TH",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 123809.52,
+      "amount": 123810.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "SNACK OSTAR KIM CHI",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 5428.57,
+      "amount": 5429.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "XOAI DAI GIONG DL",
+      "unit": "Kg",
+      "quantity": 0.782,
+      "unit_price": 11057.12,
+      "amount": 8647.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "MI HAO HAO TOM CHUA",
+      "unit": "Gói",
+      "quantity": 4.0,
+      "unit_price": 3333.33,
+      "amount": 13333.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "COC CAY",
+      "unit": "Kg",
+      "quantity": 0.63,
+      "unit_price": 34199.55,
+      "amount": 21546.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "SNACK OISHI BI DO 3",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 5047.62,
+      "amount": 5048.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "MAN HAU",
+      "unit": "Kg",
+      "quantity": 0.212,
+      "unit_price": 66572.33,
+      "amount": 14113.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "MI TO OMNI VI TOM C",
+      "unit": "Gói",
+      "quantity": 2.0,
+      "unit_price": 8000.0,
+      "amount": 16000.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "SA CAY 100G_(S)",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 4761.9,
+      "amount": 4762.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "MI OMACHI XOT BO HA",
+      "unit": "Gói",
+      "quantity": 4.0,
+      "unit_price": 6111.11,
+      "amount": 24444.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "MI LY HANDY HAO HAO",
+      "unit": "Ly",
+      "quantity": 2.0,
+      "unit_price": 7500.0,
+      "amount": 15000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 18,
+      "kind": 1,
+      "name": "HANH KHO 300G GTECH",
+      "unit": "Bịch",
+      "quantity": 1.0,
+      "unit_price": 17047.62,
+      "amount": 17048.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 19,
+      "kind": 1,
+      "name": "S CA CHUA BAC VIETG",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 8571.43,
+      "amount": 8571.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 20,
+      "kind": 1,
+      "name": "SNACK SWING BIT TET",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 5523.81,
+      "amount": 5524.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": 21,
+      "kind": 1,
+      "name": "CAFE CHE PHIN 1 500",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 90761.9,
+      "amount": 90762.0,
+      "tax_rate": "5%"
+    },
+    {
+      "line_no": null,
+      "kind": 4,
+      "name": "Theo phiếu thanh toán (ticket) số 011090615 ngày 24/04/2022",
+      "unit": null,
+      "quantity": null,
+      "unit_price": null,
+      "amount": null,
+      "tax_rate": null
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "C23TTX",
+  "number": "43032",
+  "issue_date": "2023-04-29",
+  "tax_authority_code": "0077B631ADADA64AE3A5FD9442F2BB00CD",
+  "seller_name": "CHI NHÁNH CÔNG TY TNHH DECATHLON VIỆT NAM TẠI HÀ NỘI",
+  "seller_tax_code": "0305728805-002",
+  "seller_address": "Lô B1-R4-18-29 tầng B1 của TTTM Vincom Mega Mall Royal City, 72A Nguyễn Trãi, Phường",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 563636.0,
+  "total_tax": 56364.0,
+  "total_discount": null,
+  "total_payment": 620000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 563636.0,
+      "tax_amount": 56364.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Quả bóng đá First Kick cỡ 3 cho trẻ em (dưới 9 Xanh",
+      "unit": "tuổi) - Cái/Bộ",
+      "quantity": 1.0,
+      "unit_price": 113636.0,
+      "amount": 113636.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Kính bơi tròng kính sẫm màu BFIT - Đen/Trắng duy nhất",
+      "unit": "Một cỡ Cái/Bộ",
+      "quantity": 1.0,
+      "unit_price": 450000.0,
+      "amount": 450000.0,
+      "tax_rate": "10%"
+    }
+  ]
+}

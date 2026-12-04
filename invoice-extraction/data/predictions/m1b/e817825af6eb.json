@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MGG",
+  "number": "31677",
+  "issue_date": "2026-01-03",
+  "tax_authority_code": "M1-26-9RURF-00000031684",
+  "seller_name": "CÔNG TY CỔ PHẦN TẬP ĐOÀN GOLDEN GATE - CHI NHÁNH MIỀN BẮC",
+  "seller_tax_code": "0102721191-068",
+  "seller_address": "L4-30 TTTM Vincom Megamall Ocean Park, Xã Gia Lâm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1204000.0,
+  "total_tax": 96900.0,
+  "total_discount": null,
+  "total_payment": 1300900.0,
+  "tax_breakdown": [],
+  "items": []
+}

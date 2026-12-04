@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C22TLT",
+  "number": "00002253",
+  "issue_date": "2022-11-07",
+  "tax_authority_code": "0072AF8CA6A7C24344B0E929CED0B491A1",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ XUẤT NHẬP KHẨU ĐẠI PHÚC LỘC THỌ",
+  "seller_tax_code": "0315235453",
+  "seller_address": "X12G Hương Giang, Phường 15, Quận 10, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 629630.0,
+  "total_tax": 50370.0,
+  "total_discount": null,
+  "total_payment": 680000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 629630.0,
+      "tax_amount": 50370.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Bình giữ nhiệt lưỡng tính Tiger MCZ-A060",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 629630.0,
+      "amount": 629630.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

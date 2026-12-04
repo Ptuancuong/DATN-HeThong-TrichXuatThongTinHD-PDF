@@ -1,0 +1,117 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+Ký hiệu (Serial): C24TTT
+(VAT INVOICE)
+Số (No.): 00000761
+Ngày (day) 12 tháng (month) 02 năm (year) 2024
+
+Đơn vị bán hàng (Issued): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS - NHÀ HÀNG PIZZA 4PS
+TRÀNG TIỀN
+Mã số thuế (Tax code): 0 3 1 3 1 6 8 5 1 5 - 0 0 6
+Địa chỉ (Address): Số 43 Tràng Tiền, Phường Tràng Tiền, Quận Hoàn Kiếm,Thành Phố Hà Nội, Việt Nam
+Điện thoại (Phone number): 02836220500 Fax:
+Số tài khoản (Account No.): 1301-000-152-1501 tại Ngân hàng BIDV - CN Sở Giao Dịch 2
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (VAT code): 0 1 0 2 7 7 5 2 4 6
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Mã của Cơ quan thuế: 00BE1E48CCE0B94C7490459B7E208B444A
+
+Thành tiền trước Thuế suất Tiền thuế Thành tiền sau
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá
+thuế GTGT GTGT GTGT thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price)
+(Amount excluding VAT) (VAT rate) (VAT amount) (Amount including VAT)
+
+Dịch vụ ăn uống theo bill số
+DV
+337506 - 12/02/2024
+
+1 Coca Cola Phần 1 36.000 36.000 8% 2.880 38.880
+
+2 Thơm Phần 1 55.000 55.000 8% 4.400 59.400
+
+Sushi cá hồi và phô mai
+3 Phần 1 88.000 88.000 8% 7.040 95.040
+Mozzarella
+
+Phô mai Camembert kẹp
+4 Phần 2 45.000 90.000 8% 7.200 97.200
+Mascarpone dầu nấm Truffle
+
+Mì Ý xốt kem với cua và xốt cà
+5 Phần 1 129.000 129.000 8% 10.320 139.320
+chua
+
+Mì Ý xốt kem với cua và xốt cà
+6 Phần 1 248.000 248.000 8% 19.840 267.840
+chua
+
+Salad phô mai Burrata kèm lá
+7 Phần 1 178.000 178.000 8% 14.240 192.240
+Rocket và Cà chua
+
+Theo
+8 Phí phụ thu 8% hóa 1 82.400 82.400 8% 6.592 88.992
+đơn
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn)
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: U8SESJ2AOK5HÓA ĐƠN GIÁ TRỊ GIA TĂNG Mẫu số (Form): 1
+Ký hiệu (Serial): C24TTT
+(VAT INVOICE)
+Số (No.): 00000761
+Ngày (day) 12 tháng (month) 02 năm (year) 2024
+
+Đơn vị bán hàng (Issued): CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS - NHÀ HÀNG PIZZA 4PS TRÀNG TIỀN
+Mã số thuế (Tax code): 0 3 1 3 1 6 8 5 1 5 - 0 0 6
+Địa chỉ (Address): Số 43 Tràng Tiền, Phường Tràng Tiền, Quận Hoàn Kiếm,Thành Phố Hà Nội, Việt Nam
+Điện thoại (Phone number): 02836220500 Fax:
+Số tài khoản (Account No.): 1301-000-152-1501 tại Ngân hàng BIDV - CN Sở Giao Dịch 2
+
+Họ tên người mua hàng (Customer's name):
+Tên đơn vị (Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+Mã số thuế (VAT code): 0 1 0 2 7 7 5 2 4 6
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam
+Hình thức thanh toán (Payment method): Tiền mặt/Chuyển khoản
+
+Mã của Cơ quan thuế: 00BE1E48CCE0B94C7490459B7E208B444A
+
+Thành tiền trước Thuế suất Tiền thuế Thành tiền sau
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá
+thuế GTGT GTGT GTGT thuế GTGT
+(No.) (Description) (Unit) (Quantity) (Unit price)
+(Amount excluding VAT) (VAT rate) (VAT amount) (Amount including VAT)
+
+Tổng hợp Thuế suất Trị giá trước thuế GTGT Tiền thuế GTGT Trị giá thanh toán
+(Summary) (VAT rate) (Amount excluding VAT) (VAT amount) (Amount including VAT)
+
+Hàng hóa không chịu thuế: 0 \ 0
+
+Hàng hóa chịu thuế: 0% 0 0 0
+
+Hàng hóa chịu thuế: 8% 906.400 72.512 978.912
+
+Hàng hóa chịu thuế: 10% 0 0 0
+
+Tổng cộng tiền thanh toán (Total of payment): 978.912
+
+Tổng số tiền viết bằng chữ (Amount in words): Chín trăm bảy mươi tám nghìn chín trăm mười hai đồng chẵn./.
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+Đã được ký điện tử bởi
+(Signed digitally by)
+
+CHI NHÁNH CÔNG TY CỔ PHẦN
+PIZZA 4PS - NHÀ HÀNG PIZZA 4PS
+TRÀNG TIỀN
+Ngày: 12/02/2024
+
+(Cần kiểm tra đối chiếu khi lập, giao, nhận hóa đơn) [Tiep theo trang truoc - Trang 2/2]
+
+Giải pháp Hóa đơn Điện tử được cung cấp bởi Công ty Cổ phần Bkav - MST 0101360697 - ĐT 1900 545414 - http://ehoadon.vn
+Hóa đơn Điện tử (HĐĐT) được tra cứu trực tuyến tại http://tracuu.ehoadon.vn. Mã tra cứu HĐĐT này: U8SESJ2AOK5

@@ -1,0 +1,68 @@
+{
+  "template_code": "1",
+  "series": "C22TNT",
+  "number": "00001459",
+  "issue_date": "2022-05-02",
+  "tax_authority_code": "000DC0253B6A7E4AE094D9AA4BE3DD6C9A",
+  "seller_name": "CÔNG TY TNHH DỊCH VỤ NHÀ HÀNG NGỌC TÚ",
+  "seller_tax_code": "0107779452",
+  "seller_address": "Số 26C Trần Hưng Đạo, Phường Phan Chu Trinh, Quận Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt hoặc chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": 1493000.0,
+  "total_tax": 119440.0,
+  "total_discount": null,
+  "total_payment": 1612440.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1493000.0,
+      "tax_amount": 119440.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "COMBO 4 NEW",
+      "unit": "Combo",
+      "quantity": 1.0,
+      "unit_price": 1413000.0,
+      "amount": 1413000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Nước suối",
+      "unit": "Chai",
+      "quantity": 2.0,
+      "unit_price": 15000.0,
+      "amount": 30000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Coca",
+      "unit": "Lon",
+      "quantity": 1.0,
+      "unit_price": 25000.0,
+      "amount": 25000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "7up lon sleek 330ml",
+      "unit": "lon",
+      "quantity": 1.0,
+      "unit_price": 25000.0,
+      "amount": 25000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

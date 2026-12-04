@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C25MYY",
+  "number": "00017675",
+  "issue_date": "2025-08-12",
+  "tax_authority_code": "M1-25-4PF69-00000017675",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ FBC",
+  "seller_tax_code": "0107098534",
+  "seller_address": "LK6C-04 Làng Việt Kiều Châu Âu, K",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 Ngách 41/82 Phố Vọng, Phường Bạch Mai, Hà Nội.",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 764225.0,
+  "total_tax": 41683.0,
+  "total_discount": null,
+  "total_payment": 805908.0,
+  "tax_breakdown": [],
+  "items": []
+}

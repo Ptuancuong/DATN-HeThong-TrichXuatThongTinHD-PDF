@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26TVN",
+  "number": "00000395",
+  "issue_date": "2026-06-01",
+  "tax_authority_code": "001FEBA13A5D6D4CEB9FF81E36C5F23DF8",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI & DVKT PHÚC KHÁNH",
+  "seller_tax_code": "0109126258",
+  "seller_address": "Mặt đường 422, Thôn Yên Bệ, Xã Hoài Đức, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, Ngách 41/82, Phố Vọng, Phường Bạch Mai, Thành Phố Hà Nội, Việt Nam.",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 13009259.0,
+  "total_tax": 1040741.0,
+  "total_discount": null,
+  "total_payment": 14050000.0,
+  "tax_breakdown": [],
+  "items": []
+}

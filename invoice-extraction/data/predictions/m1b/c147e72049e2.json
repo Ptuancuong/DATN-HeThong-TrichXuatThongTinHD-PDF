@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MHT",
+  "number": "00003721",
+  "issue_date": "2026-01-22",
+  "tax_authority_code": "M1-26-DYLVT-01901279072",
+  "seller_name": "CHI NHÁNH CÔNG TY CỔ PHẦN PIZZA 4PS",
+  "seller_tax_code": "0313168515-003",
+  "seller_address": "Số 11B ngõ Bảo Khánh, Phường Hoàn Kiếm, TP Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "Tiền mặt/Chuyển khoản",
+  "currency": "VND",
+  "total_before_tax": null,
+  "total_tax": null,
+  "total_discount": null,
+  "total_payment": 981420.0,
+  "tax_breakdown": [],
+  "items": []
+}

@@ -1,0 +1,38 @@
+{
+  "template_code": "1",
+  "series": "C25MNT",
+  "number": "00002948",
+  "issue_date": "2025-06-30",
+  "tax_authority_code": "M1-25-14LQG-00000060142",
+  "seller_name": "CÔNG TY TNHH DỊCH VỤ AI VINA",
+  "seller_tax_code": "0315790993",
+  "seller_address": "215 A1-2 Nguyễn Văn Hưởng, Phường Thảo Điền, Thành phố Thủ Đức, Thành phố Hồ Chí Minh, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 351000.0,
+  "total_tax": 28080.0,
+  "total_discount": 0.0,
+  "total_payment": 379080.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 351000.0,
+      "tax_amount": 28080.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Món ăn tự chọn",
+      "unit": "Đĩa",
+      "quantity": 13.0,
+      "unit_price": 27000.0,
+      "amount": 351000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

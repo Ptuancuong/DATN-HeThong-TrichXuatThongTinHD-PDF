@@ -1,0 +1,109 @@
+Đơn vị bán hàng (Seller): CÔNG TY CỔ PHẦN DU LỊCH VIỆT NAM VNTRAVEL
+Mã số thuế (Tax code): 0 1 0 8 8 8 6 9 0 8
+Địa chỉ (Address): Tầng 11, tòa Peakview, số 36 Hoàng Cầu, Phường Ô Chợ Dừa, Quận Đống đa, Thành phố Hà Nội, Việt Nam
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1K24TBM
+PHIẾU THU TIỀN CƯỚC VẬN CHUYỂN VÀ DỊCH VỤ
+(SALES INVOICE/ RECEIPT) Số (No.): 3059
+Ngày (Date) 02 tháng (month) 08 năm (year) 2024
+
+Họ tên người mua hàng (Buyer):
+Tên đơn vị (Company's name): Công ty TNHH Nhất Nam
+Mã số thuế (Tax code): 0102775246
+Địa chỉ (Address): Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội
+Hình thức thanh toán (Payment method): TM/CK Số tài khoản (A/C No.):
+
+Tiền vé Phí dịch vụ bán vé
+Thuế Tiền thuế Thu hộ nhà Thuế Tổng tiền phí Tổng tiền
+Tiền phí dịch Tiền thuế Đơn giá Thành
+STT Tên hàng hóa, dịch vụ Hành trình ĐVT SL suất GTGT chức trách suất dịch vụ thanh toán
+(Unit tiền vụ bán vé GTGT
+(No.) (Description) (Route) (Unit) (Quantity) (VAT (VAT (Authorized (VAT (Total Service (Amount)
+price) (Amount) (Service fee) (VAT Amount)
+Rate) Amount) collection) Rate) fee)
+1 2 3 4 5 6 7=5x6 8 9=7x8 10 11 12 13=11x12 14=11+13 15=7+9+10+14
+F5844533 - Mã đặt chỗ
+1 HAN-SGN Vé 1 1.220.000 1.220.000 8% 97.600 119.000 97.222 8% 7.778 105.000 1.541.600
+V9PP6W - Số vé V9PP6W
+F5844533 - Mã đặt chỗ
+2 HAN-SGN Vé 1 1.220.000 1.220.000 8% 97.600 119.000 97.222 8% 7.778 105.000 1.541.600
+V9PP6W - Số vé V9PP6W
+F5844533 - Mã đặt chỗ
+3 V9PP6W - Số vé V9PP6W HAN-SGN DICHVU 1 180.000 180.000 8% 14.400 0 0 8% 0 0 194.400
+(Hành lý)
+F5844533 - Mã đặt chỗ
+4 V9PP6W - Số vé V9PP6W HAN-SGN DICHVU 1 40.000 40.000 8% 3.200 0 0 8% 0 0 43.200
+(Chọn chỗ ngồi)
+F5844533 - Mã đặt chỗ
+5 V9PP6W - Số vé V9PP6W HAN-SGN DICHVU 1 40.000 40.000 8% 3.200 0 0 8% 0 0 43.200
+(Chọn chỗ ngồi)
+F5844533 - Mã đặt chỗ
+6 SGN-HAN Vé 1 1.320.000 1.320.000 8% 105.600 119.000 97.222 8% 7.778 105.000 1.649.600
+V9PP6W - Số vé V9PP6W
+F5844533 - Mã đặt chỗ
+7 SGN-HAN Vé 1 1.320.000 1.320.000 8% 105.600 119.000 97.222 8% 7.778 105.000 1.649.600
+V9PP6W - Số vé V9PP6W
+F5844533 - Mã đặt chỗ
+8 V9PP6W - Số vé V9PP6W SGN-HAN DICHVU 1 180.000 180.000 8% 14.400 0 0 8% 0 0 194.400
+(Hành lý)
+F5844533 - Mã đặt chỗ
+9 V9PP6W - Số vé V9PP6W SGN-HAN DICHVU 1 40.000 40.000 8% 3.200 0 0 8% 0 0 43.200
+(Chọn chỗ ngồi)
+F5844533 - Mã đặt chỗ
+10 V9PP6W - Số vé V9PP6W SGN-HAN DICHVU 1 40.000 40.000 8% 3.200 0 0 8% 0 0 43.200
+(Chọn chỗ ngồi)
+
+trang 1/2
+
+Trang tra cứu: http://0108886908hd.easyinvoice.com.vn Mã tra cứu: p6T3z8d50827391298736240
+
+Đơn vị cung cấp giải pháp: Công ty cổ phần đầu tư công nghệ và thương mại SOFTDREAMS, MST: 0105987432, https://easyinvoice.vn/Đơn vị bán hàng (Seller): CÔNG TY CỔ PHẦN DU LỊCH VIỆT NAM VNTRAVEL
+Mã số thuế (Tax code): 0 1 0 8 8 8 6 9 0 8
+Địa chỉ (Address): Tầng 11, tòa Peakview, số 36 Hoàng Cầu, Phường Ô Chợ Dừa, Quận Đống đa, Thành phố Hà Nội, Việt Nam
+
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1K24TBM
+PHIẾU THU TIỀN CƯỚC VẬN CHUYỂN VÀ DỊCH VỤ
+(SALES INVOICE/ RECEIPT) Số (No.): 3059
+Ngày (Date) 02 tháng (month) 08 năm (year) 2024
+
+Họ tên người mua hàng (Buyer):
+Tên đơn vị (Company's name): Công ty TNHH Nhất Nam
+Mã số thuế (Tax code): 0102775246
+Địa chỉ (Address): Số 18 ngách 41/82 Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội
+Hình thức thanh toán (Payment method): TM/CK Số tài khoản (A/C No.):
+
+Tiền vé Phí dịch vụ bán vé
+Thuế Tiền thuế Thu hộ nhà Thuế Tổng tiền phí Tổng tiền
+Tiền phí dịch Tiền thuế Đơn giá Thành
+STT Tên hàng hóa, dịch vụ Hành trình ĐVT SL suất GTGT chức trách suất dịch vụ thanh toán
+(Unit tiền vụ bán vé GTGT
+(No.) (Description) (Route) (Unit) (Quantity) (VAT (VAT (Authorized (VAT (Total Service (Amount)
+price) (Amount) (Service fee) (VAT Amount)
+Rate) Amount) collection) Rate) fee)
+1 2 3 4 5 6 7=5x6 8 9=7x8 10 11 12 13=11x12 14=11+13 15=7+9+10+14
+11 Chiết khấu 185.185 8% 14.815 0 0 8% 0 0 200.000
+
+Tổng cộng(Total): 5.414.815 433.185 476.000 388.888 31.112 420.000 6.744.000
+
+Tổng hợp Thuế suất Trị giá chưa thuế GTGT Tiền thuế GTGT Trị giá thanh toán
+( In Summary) (VAT Rate) (Amount excluding VAT) (VAT amount) (Total amount)
+Các khoản thu hộ (thuế, phí khác): 476.000
+Tổng tiền không chịu thuế GTGT: \
+Hàng hóa, dịch vụ chịu thuế: 0%
+Hàng hóa, dịch vụ chịu thuế: 5%
+Hàng hóa, dịch vụ chịu thuế: 8% 5.803.703 464.297 6.268.000
+Hàng hóa, dịch vụ chịu thuế: 10%
+Số tiền viết bằng chữ(Amount in words): Sáu triệu bảy trăm bốn mươi tư nghìn đồng
+
+tiep theo trang truoc - trang 2/2
+
+Người mua hàng(Buyer) Người bán hàng(Seller)
+
+Signature Valid
+
+Ký bởi: CÔNG TY CỔ PHẦN DU LỊCH VIỆT NAM VNTRAVEL
+Ký ngày: 02-08-2024
+
+Trang tra cứu: http://0108886908hd.easyinvoice.com.vn Mã tra cứu: p6T3z8d50827391298736240
+
+Đơn vị cung cấp giải pháp: Công ty cổ phần đầu tư công nghệ và thương mại SOFTDREAMS, MST: 0105987432, https://easyinvoice.vn/

@@ -1,0 +1,21 @@
+{
+  "template_code": "1",
+  "series": "C26MHN",
+  "number": "00408459",
+  "issue_date": "2026-08-09",
+  "tax_authority_code": "M1-26-1FFUA-00000408488",
+  "seller_name": "CHI NHÁNH CÔNG TY TNHH PIZZA VIỆT NAM TẠI HÀ NỘI",
+  "seller_tax_code": "0303902751-001",
+  "seller_address": "Số 138 phố Tôn Đức Thắng, Phường Ô Chợ Dừa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1194780.0,
+  "total_tax": 96220.0,
+  "total_discount": null,
+  "total_payment": 1291000.0,
+  "tax_breakdown": [],
+  "items": []
+}

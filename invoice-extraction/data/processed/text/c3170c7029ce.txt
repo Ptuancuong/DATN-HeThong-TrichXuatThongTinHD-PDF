@@ -1,0 +1,47 @@
+HÓA ĐƠN
+Ký hiệu (Serial): 1C24TNT
+GIÁ TRỊ GIA TĂNG Số (No): 368
+(VAT INVOICE)
+(Bản thể hiện của hóa đơn điện tử)
+Ngày (date) 03 tháng (month) 07 năm (year) 2024
+Mã của cơ quan thuế: 00487FCE17275A48849D346AD8F7D9A28E
+
+Người bán hàng (Seller): CÔNG TY CỔ PHẦN NỘI THẤT VÀNG
+Mã số thuế (Tax code): 0104294594
+Địa chỉ (Address): B-TT01-46, Khu nhà ở Ngân Hà Vạn Phúc, Phường Vạn Phúc, Quận Hà Đông, Thành phố Hà Nội, Việt
+Nam
+Điện thoại (Tel): 024.33676688 Email: ketoan@noithatvang.net
+Số tài khoản (A/C number): 1033676688 Ngân hàng Vietcombank- Chi Nhánh Thành Công
+
+Họ và tên người mua hàng (Buyer):
+
+Tên đơn vị (Company's name): Công ty TNHH tin học Nhất Nam
+
+Địa chỉ (Address): Số 18 ngách 41/82 phố Vọng,P.Đồng Tâm,Q.Hai Bà Trưng,TP.Hà Nội
+
+Số tài khoản (A/C number):
+
+Hình thức thanh toán (Payment method): TM/CK Mã số thuế (Tax code): 0102775246
+
+STT Tên hàng hóa, dịch vụ ĐVT Số lượng Đơn giá Thành tiền
+
+(No.) (Description) (Unit) (Quantity) (Unit price) (Amount)
+1 2 3 4 5 6=4x5
+1 Bàn BGD1301PU Cái 1 4.907.407 4.907.407
+2 Ghế M1056-02 Cái 1 972.222 972.222
+Tổng tiền chiết khấu (Total discount) : 0
+Cộng tiền hàng hóa, dịch vụ (Total amount): 5.879.629
+Thuế suất GTGT (VAT rate): 8% Tiền thuế GTGT (VAT amount): 470.370
+Tổng tiền thanh toán (Total payment): 6.349.999
+Số tiền bằng chữ (Amount in words): Sáu triệu ba trăm bốn mươi chín nghìn chín trăm chín mươi chín đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Chữ ký điện tử, Chữ ký số) (Chữ ký điện tử, Chữ ký số)
+
+CÔNG TY CỔ PHẦN NỘI THẤT
+VÀNG
+Ngày ký: 03/07/2024 15:18:46
+
+Tra cứu hóa đơn tại website: https://tracuuhoadon.minvoice.vn Mã tra cứu: 3C1F1C3393C385CC
+(Giải pháp M-invoce: PP bới Công Ty CP Phát Triển Giải Pháp Phần Mềm Doanh Nghiệp - Sse - MST:0108501844)

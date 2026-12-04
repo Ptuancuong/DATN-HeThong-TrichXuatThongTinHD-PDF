@@ -1,0 +1,193 @@
+{
+  "template_code": "1",
+  "series": "C26MWI",
+  "number": "6827",
+  "issue_date": "2026-06-21",
+  "tax_authority_code": "M1-26-1IWCA-00000390041",
+  "seller_name": "CÔNG TY CP TẦM NHÌN QUỐC TẾ ALADDIN",
+  "seller_tax_code": "0107742477",
+  "seller_address": "Số 16, ngách 145/49, phố Quan Nhân, Phường Thanh Xuân, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 1573000.0,
+  "total_tax": 126340.0,
+  "total_discount": null,
+  "total_payment": 1699340.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 1548000.0,
+      "tax_amount": 123840.0
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 25000.0,
+      "tax_amount": 2500.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Dẻ sườn bò Mỹ",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 135000.0,
+      "amount": 135000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "Nước ngọt Coca - Cola",
+      "unit": "Lon",
+      "quantity": 1.0,
+      "unit_price": 25000.0,
+      "amount": 25000.0,
+      "tax_rate": "10%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "Cá tầm hấp hành",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 165000.0,
+      "amount": 165000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "Nấm mỡ hấp trứng",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 69000.0,
+      "amount": 69000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "Bánh bao nấm",
+      "unit": "Suất",
+      "quantity": 2.0,
+      "unit_price": 60000.0,
+      "amount": 120000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "Há cảo ngọc bích nhân tôm (6 chiếc)",
+      "unit": "Suất",
+      "quantity": 2.0,
+      "unit_price": 60000.0,
+      "amount": 120000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "Há cảo than tre nhân tôm (6 chiếc)",
+      "unit": "Suất",
+      "quantity": 2.0,
+      "unit_price": 60000.0,
+      "amount": 120000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "Há cảo kim tiền (6 chiếc)",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 60000.0,
+      "amount": 60000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "Mực ống hấp hành gừng",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 199000.0,
+      "amount": 199000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "Nước lọc Dasani",
+      "unit": "Chai",
+      "quantity": 2.0,
+      "unit_price": 18000.0,
+      "amount": 36000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "Nước ép dưa hấu",
+      "unit": "Cốc",
+      "quantity": 4.0,
+      "unit_price": 45000.0,
+      "amount": 180000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "Ba chỉ bò Mỹ hấp",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 109000.0,
+      "amount": 109000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "Set rau nấm tươi",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 55000.0,
+      "amount": 55000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "Bánh bao kim sa",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 60000.0,
+      "amount": 60000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "Há cảo sò điệp Tra cứu hóa đơn tại (Khởi tạo từ Phần mềm M-INVOICE",
+      "unit": "Suất website: - CÔNG",
+      "quantity": 1.0,
+      "unit_price": 60000.0,
+      "amount": 60000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "Há Cảo Tôm (6 chiếc)",
+      "unit": "Suất",
+      "quantity": 1.0,
+      "unit_price": 60000.0,
+      "amount": 60000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}

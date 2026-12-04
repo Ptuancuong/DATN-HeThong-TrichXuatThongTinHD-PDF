@@ -1,0 +1,57 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C26MXC
+(VAT INVOICE) Số(No.): 00001203
+
+Ngày (Date) 07 tháng (month) 02 năm (year) 2026
+
+Mã CQT (Code): M1-26-TODNK-00000001240
+
+CÔNG TY TNHH KHOA MINH NGUYÊN
+
+Mã số thuế(Tax code): 1702009703
+
+Địa chỉ(Address): Số 66 Trần Hưng Đạo, Khu phố 7, Đặc khu Phú Quốc, An Giang, Việt Nam.
+
+Điện thoại (Tel): 02973999918
+
+Số tài khoản (Bank account):
+
+Họ tên người mua hàng (Buyer):
+
+Tên đơn vị(Company's name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế(Tax code): 0102775246
+
+MSĐVCQHVNS (Budgetary unit code):
+
+Địa chỉ(Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội, Việt Nam
+
+Căn cước công dân (Citizen identification): Số hộ chiếu (Passport number):
+
+Hình thức thanh toán (Payment method): TM/CK Số tài khoản (Bank account):
+
+Đồng tiền thanh toán (Payment Currency): VND
+
+STT Tên hàng hóa, dịch vụ Đơn vị tính Số lượng Đơn giá Thành tiền
+(No) (Name of goods and services) (Unit) (Quantity) (Unit price) (Amount)
+
+1 Coca Lon 1,000 20.000 20.000,0
+
+Cộng tiền hàng (Total amount excl. VAT): 20.000,0
+
+Thuế suất GTGT (VAT rate): 10% Tiền thuế GTGT (VAT amount): 2.000,0
+
+Tổng tiền thanh toán (Total amount): 22.000,0
+
+Số tiền viết bằng chữ(Total amount in words): Hai mươi hai nghìn đồng
+
+Người mua hàng (Buyer) Người bán hàng (Seller)
+
+(Chữ ký số (nếu có)) (Chữ ký điện tử, Chữ ký số)
+
+(Digital signature (if any)) (E-signature, Digital signature)
+
+Tra cứu tại Website (Search in website): https://www.meinvoice.vn/tra-cuu - Mã tra cứu (Invoice code): 0XF8T_ZQ_LN8
+
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn) (You need to check invoice when issuing, delivering and receiving)
+
+Phát hành bởi phần mềm MISA meInvoice - Công ty Cổ phần MISA (www.misa.vn) - MST 0101243150

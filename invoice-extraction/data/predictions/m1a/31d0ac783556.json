@@ -1,0 +1,272 @@
+{
+  "template_code": "1",
+  "series": "C26MLT",
+  "number": "319073",
+  "issue_date": "2026-07-15",
+  "tax_authority_code": "M1-26-EYKQA-00004498337",
+  "seller_name": "CÔNG TY TNHH THƯƠNG MẠI QUỐC TẾ VÀ DỊCH VỤ SIÊU THỊ BIG C THĂNG LONG",
+  "seller_tax_code": "0100956381",
+  "seller_address": "222 đường Trần Duy Hưng, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": "Công ty TNHH tin học Nhất Nam",
+  "buyer_tax_code": "0102775246",
+  "buyer_address": "Số 18 ngách 41/82 phố Vọng, Phường Bạch Mai, Thành phố Hà Nội",
+  "payment_method": "TM/CK",
+  "currency": "VND",
+  "total_before_tax": 906917.0,
+  "total_tax": 68738.0,
+  "total_discount": null,
+  "total_payment": 975655.0,
+  "tax_breakdown": [],
+  "items": [
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "SUA BICH VNM SOCOLA 220ML",
+      "unit": "Bịch",
+      "quantity": 10.0,
+      "unit_price": 7407.41,
+      "amount": null,
+      "tax_rate": "74.0748%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "SUA BICH VNM ID 220ML",
+      "unit": "Bịch",
+      "quantity": 7.0,
+      "unit_price": 7407.41,
+      "amount": null,
+      "tax_rate": "51.8528%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "SUA BICH CGHL SOCOLA 180ML",
+      "unit": "Bịch",
+      "quantity": 8.0,
+      "unit_price": 5092.59,
+      "amount": null,
+      "tax_rate": "40.7418%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "MI GAU DO GA SOI PHO HANH PHI 63G",
+      "unit": "Gói",
+      "quantity": 3.0,
+      "unit_price": 3240.74,
+      "amount": null,
+      "tax_rate": "9.7228%"
+    },
+    {
+      "line_no": 6,
+      "kind": 1,
+      "name": "MI GAU DO TOM VA GA HANH PHI 63G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 3240.74,
+      "amount": null,
+      "tax_rate": "3.2418%"
+    },
+    {
+      "line_no": 7,
+      "kind": 1,
+      "name": "V.SUA ZOTT MONTE SOCOLA 55G*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 67592.59,
+      "amount": null,
+      "tax_rate": "67.5938%"
+    },
+    {
+      "line_no": 8,
+      "kind": 1,
+      "name": "SNACK RONG BIEN SEASON LAVER TRUYEN THONG 4G*3GOI",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 38518.52,
+      "amount": null,
+      "tax_rate": "38.5198%"
+    },
+    {
+      "line_no": 9,
+      "kind": 1,
+      "name": "RAU CAU NEWCHOICE TRCAY 300G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 20000.0,
+      "amount": null,
+      "tax_rate": "20.0008%"
+    },
+    {
+      "line_no": 10,
+      "kind": 1,
+      "name": "KDR ORALCLEAN TRE EM HUONG TAO 90G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 61111.11,
+      "amount": null,
+      "tax_rate": "61.1118%"
+    },
+    {
+      "line_no": 11,
+      "kind": 1,
+      "name": "KDR CLOSEUP PLTUYET B.HA 230G",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 40740.74,
+      "amount": null,
+      "tax_rate": "40.7418%"
+    },
+    {
+      "line_no": 12,
+      "kind": 1,
+      "name": "MI GAU DO TOM CHUA CAY 65G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 3240.74,
+      "amount": null,
+      "tax_rate": "3.2418%"
+    },
+    {
+      "line_no": 13,
+      "kind": 1,
+      "name": "MI CO VI HUONG GOI GIAY 60G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 2962.96,
+      "amount": null,
+      "tax_rate": "2.9638%"
+    },
+    {
+      "line_no": 14,
+      "kind": 1,
+      "name": "MI HAI SAN MILIKET GOI 75GR",
+      "unit": "Gói",
+      "quantity": 2.0,
+      "unit_price": 5925.93,
+      "amount": null,
+      "tax_rate": "11.8528%"
+    },
+    {
+      "line_no": 15,
+      "kind": 1,
+      "name": "MI SATE CAO CAP MILIKET GOI 75G",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 5925.93,
+      "amount": null,
+      "tax_rate": "5.9268%"
+    },
+    {
+      "line_no": 16,
+      "kind": 1,
+      "name": "SNACK TOM HANAMI VAN THINH 110GG",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 51388.89,
+      "amount": null,
+      "tax_rate": "51.3898%"
+    },
+    {
+      "line_no": 17,
+      "kind": 1,
+      "name": "XX TT VISSAN HEO 40G*4",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 16203.7,
+      "amount": null,
+      "tax_rate": "16.2048%"
+    },
+    {
+      "line_no": 18,
+      "kind": 1,
+      "name": "STC LOF KUN CAM CO THACH 170ML*4",
+      "unit": "Lốc",
+      "quantity": 1.0,
+      "unit_price": 31944.44,
+      "amount": null,
+      "tax_rate": "31.9448%"
+    },
+    {
+      "line_no": 19,
+      "kind": 1,
+      "name": "BANH QUE GO CHOCO VI SOCOLA 250G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 27314.81,
+      "amount": null,
+      "tax_rate": "27.3158%"
+    },
+    {
+      "line_no": 20,
+      "kind": 1,
+      "name": "BANH CHOCOPIE ORION CACAO 6P 180G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 27685.19,
+      "amount": null,
+      "tax_rate": "27.6858%"
+    },
+    {
+      "line_no": 21,
+      "kind": 1,
+      "name": "SRM PERFECT WHIP SENKA 120G",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 77777.78,
+      "amount": null,
+      "tax_rate": "77.7788%"
+    },
+    {
+      "line_no": 22,
+      "kind": 1,
+      "name": "KDR COLGATE TOTAL CLEAN MINT 150G",
+      "unit": "Hộp",
+      "quantity": 1.0,
+      "unit_price": 34722.22,
+      "amount": null,
+      "tax_rate": "34.7228%"
+    },
+    {
+      "line_no": 23,
+      "kind": 1,
+      "name": "NHO ĐEN",
+      "unit": "Kg",
+      "quantity": 0.18,
+      "unit_price": 304761.9,
+      "amount": null,
+      "tax_rate": "54.8575%"
+    },
+    {
+      "line_no": 24,
+      "kind": 1,
+      "name": "XX TT VISSAN BO 40G*4",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 16388.89,
+      "amount": null,
+      "tax_rate": "16.3898%"
+    },
+    {
+      "line_no": 25,
+      "kind": 1,
+      "name": "TUI BIO CO DAI",
+      "unit": "Cái",
+      "quantity": 1.0,
+      "unit_price": 925.93,
+      "amount": null,
+      "tax_rate": "9268%"
+    },
+    {
+      "line_no": 26,
+      "kind": 1,
+      "name": "XX VUON BIA DUC VIET 450G Theo phiếu thanh toán (ticket) số 004145241 ngày 15/07/2026",
+      "unit": "Gói",
+      "quantity": 1.0,
+      "unit_price": 63888.89,
+      "amount": null,
+      "tax_rate": "63.8898%"
+    }
+  ]
+}

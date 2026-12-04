@@ -1,0 +1,54 @@
+Khởi tạo từ phần mềm IPOS INVOICE - Công ty cổ phần IPOS.vn - MST: 0104789847 - SĐT : 19004766 - Website: ipos.vn
+
+CÔNG TY CỔ PHẦN HG FOOD VIỆT NAM
+
+Mã số thuế (Tax code): 0 1 0 7 8 5 2 5 4 3
+
+Địa chỉ (Address): Số 8 ngõ 39 phố Tú Mỡ, Phường Yên Hòa, Thành phố Hà Nội, Việt Nam
+
+Số tài khoản (Account no.): 191285888888 Ngân hàng TMCP Quân Đội
+
+Website: https://tracuuhoadon.ipos.vn
+
+HOÁ ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial): 1C26TYY
+(VAT INVOICE) Số (No.): 00002916
+Ngày (Date) 04 tháng (month) 05 năm (year) 2026
+MCQT :00D6561C35699249C7AAC3DA7556839476
+
+Họ và tên người mua hàng (Buyer):
+
+Tên đơn vị (Company's Name): CÔNG TY TNHH TIN HỌC NHẤT NAM
+
+Mã số thuế (Tax Code): 0102775246
+
+Địa chỉ (Address): Số 18, ngách 41/82, phố Vọng, Phường Bạch Mai, Thành phố Hà Nội
+
+Hình thức thanh toán (Payment method): TM/CK
+
+Thuế
+Đơn vị Đơn giá Thành Tiền thuế Thành tiền sau
+STT Tên hàng hóa, dịch vụ Số lượng suất
+tính (Unit tiền (Tax thuế
+(No.) (Description) (Quantity) (Tax
+(Unit) Price) (Amount) Amount) (Total Amount)
+Rate)
+1 2 3 4 5 6 7 8 9
+
+1 Mini mango deluxe Sét 1,00 110.185 110.185 8% 8.815 119.000
+
+Cộng tiền hàng hóa, dịch vụ: 110.185 8.815 119.000
+
+Tổng cộng tiền thanh toán: 119.000
+
+Số tiền viết bằng chữ: Một trăm mười chín nghìn đồng
+
+Tổng tiền chịu thuế 8%: 110.185 Tổng tiền thuế GTGT 8%: 8.815
+
+(Tra cứu hóa đơn điện tử tại: tracuuhoadon.ipos.vn, mã tra cứu: WJEBKMRWO0I0TY6)
+Người mua hàng Đơn vị bán hàng
+(Buyer) (Seller)
+
+Signature Valid
+
+Ký bởi: CÔNG TY CỔ PHẦN HG FOOD VIỆT NAM
+Ký ngày: 04 - 05 - 2026

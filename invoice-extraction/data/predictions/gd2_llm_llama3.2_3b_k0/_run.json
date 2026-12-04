@@ -1,0 +1,22 @@
+[
+  {
+    "method": "gd2_llm_llama3.2_3b_k0",
+    "model": "llama3.2:3b",
+    "parameter_size": "3.2B",
+    "quantization": "Q4_K_M",
+    "family": "llama",
+    "ollama_version": "0.40.18",
+    "shots": [],
+    "no_think_switch": false,
+    "temperature": 0,
+    "seed": 42,
+    "input": "text layer PyMuPDF",
+    "hardware": {
+      "cpu": "x86_64",
+      "os": "Linux-6.18.55+-x86_64-with-glibc2.39",
+      "gpu": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04"
+    },
+    "started": "2026-11-26T06:25:54",
+    "n_docs": 30
+  }
+]

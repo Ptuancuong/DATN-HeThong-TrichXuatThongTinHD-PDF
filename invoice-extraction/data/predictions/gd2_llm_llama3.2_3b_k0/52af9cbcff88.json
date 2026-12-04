@@ -1,0 +1,48 @@
+{
+  "template_code": "1",
+  "series": "C22TYA",
+  "number": "54010108304CBD0B5D66D2B5D06FFACE",
+  "issue_date": "2023-07-31",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "seller_tax_code": "0102775246",
+  "seller_address": "Số 18, ngách 41/82, phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+  "buyer_name": null,
+  "buyer_tax_code": null,
+  "buyer_address": null,
+  "payment_method": "CK / TM / Cấn trừ công nợ",
+  "currency": "VND",
+  "total_before_tax": 1095001.0,
+  "total_tax": 99546.0,
+  "total_discount": null,
+  "total_payment": 1095001.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "5%",
+      "taxable_amount": 995.455,
+      "tax_amount": 99.546
+    },
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 995.455,
+      "tax_amount": 99.546
+    },
+    {
+      "tax_rate": "10%",
+      "taxable_amount": 995.455,
+      "tax_amount": 99.546
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "Quạt sạc Sunhouse SHD7115 (imei)",
+      "unit": null,
+      "quantity": 1.0,
+      "unit_price": 1995.455,
+      "amount": 1995.455,
+      "tax_rate": "5%"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "template_code": "1K22TKL",
+  "series": "K22TKL",
+  "number": "00012450",
+  "issue_date": "2022-06-02",
+  "tax_authority_code": null,
+  "seller_name": "CÔNG TY CỔ PHẦN HÀNG KHÔNG TRE VIỆT",
+  "seller_tax_code": "0102775246",
+  "seller_address": "Số 18 ngách 41/82, Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội",
+  "buyer_name": "CÔNG TY TNHH TIN HỌC NHẤT NAM",
+  "buyer_tax_code": "0107867370",
+  "buyer_address": "Khu số 4, Khu du lịch biển Nhơn Lý - Cát Tiến, Xã Nhơn Lý, Thành phố Quy Nhơn, Tỉnh Bình Định, Việt Nam",
+  "payment_method": "CK,TM",
+  "currency": "VNĐ",
+  "total_before_tax": 13376000.0,
+  "total_tax": 1072000.0,
+  "total_discount": null,
+  "total_payment": 15528000.0,
+  "tax_breakdown": [
+    {
+      "tax_rate": "8%",
+      "taxable_amount": 13376000.0,
+      "tax_amount": 1072000.0
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "kind": 1,
+      "name": "BAXGC2",
+      "unit": "vé",
+      "quantity": 1.0,
+      "unit_price": 2772000.0,
+      "amount": 2772000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 2,
+      "kind": 1,
+      "name": "BAXGC2",
+      "unit": "vé",
+      "quantity": 1.0,
+      "unit_price": 2772000.0,
+      "amount": 2772000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 3,
+      "kind": 1,
+      "name": "BAXGC2",
+      "unit": "vé",
+      "quantity": 1.0,
+      "unit_price": 2772000.0,
+      "amount": 2772000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 4,
+      "kind": 1,
+      "name": "BAXGC2",
+      "unit": "vé",
+      "quantity": 1.0,
+      "unit_price": 2288000.0,
+      "amount": 2288000.0,
+      "tax_rate": "8%"
+    },
+    {
+      "line_no": 5,
+      "kind": 1,
+      "name": "BAXGC2",
+      "unit": "vé",
+      "quantity": 1.0,
+      "unit_price": 2772000.0,
+      "amount": 2772000.0,
+      "tax_rate": "8%"
+    }
+  ]
+}
