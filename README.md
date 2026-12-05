@@ -20,8 +20,6 @@ nên so sánh được trên cùng bộ nhãn và bộ độ đo.
 - Chia tập **theo người bán** (dev / test_seen / test_unseen) để đo khả năng tổng quát hóa sang người bán chưa gặp.
 - Ràng buộc kế toán (checksum MST, tổng tiền, thuế suất × tiền, Σ dòng hàng) dùng chung cho kiểm tra nhãn và định tuyến M4.
 
-> **Repo private, có dữ liệu hóa đơn thật** (MST, tên công ty, số tiền) trong `Hoadondauvaocac nam/` và
-> `invoice-extraction/data/`. Không chuyển repo sang public. Đổi thư mục dữ liệu gốc bằng biến môi trường `INVOICE_RAW_DIR`.
 
 ## Kết quả chính
 
